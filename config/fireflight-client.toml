@@ -1,0 +1,7 @@
+#Render torch projectile on a Bow/Crossbow. It will look like a regular arrow otherwise.
+#Default: true
+render_torch = true
+#Render torch as overlay on the bow model instead of a full replacement.
+#Can improve compatibility with resourcepacks that change bow model, but may introduce some flickering (z-fighting) on item model in hand.
+#Default: false
+render_torch_as_overlay = false

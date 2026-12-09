@@ -1,0 +1,13 @@
+name = "Drown Panic"
+filename = "drownpanic-1.0.0.jar"
+side = "both"
+
+[download]
+hash = "30291bc614ead373a7b522d4d3b2614c0b4c400bee7ecf1c4eddd218b80eebad9ff715cb22ca6733f10248f16bdc81ad6fae37020a187390ea44c974a1ec5d7f"
+hash-format = "sha512"
+mode = "url"
+url = "https://cdn.modrinth.com/data/cup8dsJw/versions/fKtby6qr/drownpanic-1.0.0.jar"
+
+[update.modrinth]
+mod-id = "cup8dsJw"
+version = "fKtby6qr"

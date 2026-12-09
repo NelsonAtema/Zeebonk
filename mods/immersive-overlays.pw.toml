@@ -1,0 +1,13 @@
+name = "Immersive Overlays"
+filename = "immersiveoverlays-1.8.7+1.21.1-neoforge.jar"
+side = "both"
+
+[download]
+hash = "f7ed263f581efc9cec00c4e810f2c19d9bc88a3dea0dd54740ac53df4320e056cfede6e886cbc4c725cd0dc03a9b56ecce1a5b5ec7ef6afb5ba622c8b8f3c6ae"
+hash-format = "sha512"
+mode = "url"
+url = "https://cdn.modrinth.com/data/PKoLkD98/versions/G9Y9CxGY/immersiveoverlays-1.8.7%2B1.21.1-neoforge.jar"
+
+[update.modrinth]
+mod-id = "PKoLkD98"
+version = "G9Y9CxGY"

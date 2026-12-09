@@ -1,0 +1,13 @@
+name = "Ruined Lighthouse"
+filename = "ruined_lighthouse-1.0.1-neoforge-1.21.1.jar"
+side = "both"
+
+[download]
+hash = "6f805817509fa5cd19e1a28d03f47514b0adc0792bb8cd4a76e8cbb027c3e9f8d3903239307be5e22804289fa8f690b63fcca014048909efac4f3e05bc125b8d"
+hash-format = "sha512"
+mode = "url"
+url = "https://cdn.modrinth.com/data/iL1XCFN3/versions/NrxrV48E/ruined_lighthouse-1.0.1-neoforge-1.21.1.jar"
+
+[update.modrinth]
+mod-id = "iL1XCFN3"
+version = "NrxrV48E"

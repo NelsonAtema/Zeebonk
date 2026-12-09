@@ -1,0 +1,13 @@
+name = "Exposure Catalog"
+filename = "exposure_catalog-neoforge-1.1.2.jar"
+side = "both"
+
+[download]
+hash = "06b7a9f4c2debc683952f16f01f4e06744c56947b14baa3a62836f8c2c84431b429e2a4bb511cb10a2d665038fa41cc5cbb34bcc08d0d20d5e3c5c231ee23407"
+hash-format = "sha512"
+mode = "url"
+url = "https://cdn.modrinth.com/data/PWcQ3kcp/versions/WvDm67vr/exposure_catalog-neoforge-1.1.2.jar"
+
+[update.modrinth]
+mod-id = "PWcQ3kcp"
+version = "WvDm67vr"

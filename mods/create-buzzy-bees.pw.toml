@@ -1,0 +1,13 @@
+name = "Create: Buzzy Bees"
+filename = "cbbees-1.6.2.jar"
+side = "both"
+
+[download]
+hash = "4869b0fdf2f7270e3e650178cc67841307cc8ce3e3913cc83c1f54d0a15002502823e4936fedff7cb742739f33190a87c9f94911bc0c99b026d25b2f37022987"
+hash-format = "sha512"
+mode = "url"
+url = "https://cdn.modrinth.com/data/eYbO4GyQ/versions/YV9hKWmP/cbbees-1.6.2.jar"
+
+[update.modrinth]
+mod-id = "eYbO4GyQ"
+version = "YV9hKWmP"

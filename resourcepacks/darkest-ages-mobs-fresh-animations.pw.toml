@@ -1,0 +1,12 @@
+name = "Darkest Ages Mobs + Fresh Animations"
+filename = "Darkest_Ages_Mobs+FA-1.21.1_1.2.1.zip"
+side = "both"
+
+[download]
+hash = "f7b119f8803fdc2d46f51a61db1b97df165d6e9d"
+hash-format = "sha1"
+mode = "metadata:curseforge"
+
+[update.curseforge]
+file-id = 8865151
+project-id = 1691922

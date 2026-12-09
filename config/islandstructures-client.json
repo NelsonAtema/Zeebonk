@@ -1,0 +1,5 @@
+{
+  "_comment": "pirateMinimap: dress Xaero\u0027s Minimap up as a sea chart (wood and brass frame, compass ring, parchment under the info lines). mapLabels: island names on Xaero\u0027s World Map.",
+  "pirateMinimap": true,
+  "mapLabels": true
+}

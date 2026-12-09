@@ -1,0 +1,19 @@
+{
+  "espalharMatoPraia": true,
+  "bonemealMatoPraia": true,
+  "densidadeCoqueiros": 100,
+  "densidadePalafitaGrande": 100,
+  "densidadePalafitaPequena": 100,
+  "densidadePalafitaSuspensa": 50,
+  "densidadeTemploRutia": 100,
+  "gaivotaRoubarComidaPlayer": true,
+  "gaivotaDefenderFilhote": true,
+  "tubaraoQuebrarBarcos": true,
+  "sereiaCantoAtrair": true,
+  "densidadeSardinha": 100,
+  "densidadeTubaraoAzul": 100,
+  "densidadeGaivota": 100,
+  "densidadeAlbatroz": 100,
+  "brilhoFeridosLiderCanibal": true,
+  "playerDroparCarneHumana": false
+}

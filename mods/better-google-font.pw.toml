@@ -1,0 +1,13 @@
+name = "I want a Better Font"
+filename = "i-want-a-better-font-1.4.1-mc1.21.1-neoforge.jar"
+side = "both"
+
+[download]
+hash = "2a84ecea060cc5e50be9986e58ac973f6ae77e6f11522f6080f4fdb32e7ded8c2c3b150b9c1787412892869ab03257b728ff176606bd416e28f6cc67fb16a0c7"
+hash-format = "sha512"
+mode = "url"
+url = "https://cdn.modrinth.com/data/uEXKGeSb/versions/NKHVnyxJ/i-want-a-better-font-1.4.1-mc1.21.1-neoforge.jar"
+
+[update.modrinth]
+mod-id = "uEXKGeSb"
+version = "NKHVnyxJ"

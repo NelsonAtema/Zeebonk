@@ -1,0 +1,13 @@
+name = "In Control!"
+filename = "incontrol-1.21-10.3.1.jar"
+side = "both"
+
+[download]
+hash = "01badad6c113df643759e1731b51a1fbb740e02cc160d2c1874f3b01fca471a0669cc3855952f69b6369530178fe0f5e9dce62cc9fdb26fd704a943567843b4d"
+hash-format = "sha512"
+mode = "url"
+url = "https://cdn.modrinth.com/data/KpICtuVx/versions/22Tx0R5U/incontrol-1.21-10.3.1.jar"
+
+[update.modrinth]
+mod-id = "KpICtuVx"
+version = "22Tx0R5U"

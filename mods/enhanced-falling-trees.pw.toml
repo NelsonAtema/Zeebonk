@@ -1,0 +1,13 @@
+name = "Enhanced Falling Trees"
+filename = "efallingtrees-0.7.0-1.21.1+neoforge.jar"
+side = "both"
+
+[download]
+hash = "158f96ebb6ef4e3b6364343662603e53299cf3784e29ca2b090b9e44cb9b5ae1e7a196ff6b404afeaa7a514812cf70c4bdc90b8eeb89c7e0805693d8a1338b7d"
+hash-format = "sha512"
+mode = "url"
+url = "https://cdn.modrinth.com/data/UJMd74i4/versions/dAWR6iLe/efallingtrees-0.7.0-1.21.1%2Bneoforge.jar"
+
+[update.modrinth]
+mod-id = "UJMd74i4"
+version = "dAWR6iLe"

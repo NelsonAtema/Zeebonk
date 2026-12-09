@@ -1,0 +1,33 @@
+[hud]
+	#FLASH: the weight bar replaces the XP bar for a moment when the weight changes and while stalled.
+	#ALWAYS: the weight bar permanently replaces the XP bar.
+	#ICON: a bag icon to the right of the hotbar shows the weight in percent, hold the show weight key for the exact numbers.
+	#OFF: never show the weight bar.
+	#Allowed Values: FLASH, ALWAYS, ICON, OFF
+	weightBar = "ICON"
+	#True once the weight icon was placed by hand from the Options menu of the inventory weight bar.
+	#While false the icon sits next to the hotbar and moves aside for the offhand slot, the attack indicator and the LSO body damage mannequin.
+	iconMoved = false
+	#Left edge of the weight icon, relative to the screen center. Used when iconMoved is true.
+	# Default: 0
+	# Range: -10000 ~ 10000
+	iconX = 0
+	#Top edge of the weight icon, relative to the screen bottom. Used when iconMoved is true.
+	# Default: -22
+	# Range: -10000 ~ 10000
+	iconY = -22
+	#Container screens that never show the inventory weight bar, search and scroll bar toggle.
+	#Each entry is matched against the full class name of the screen and of its menu, a partial name matches too.
+	weightBarHiddenScreens = ["net.minecraft.client.gui.screens.inventory.MerchantScreen", "Trading", "Merchant"]
+
+[tooltip]
+	#Show the weight number and icon next to the item name in item tooltips.
+	itemWeight = true
+
+[inventory]
+	#Show the scroll bar next to the extended inventory rows. Toggled in game with the button on the weight bar.
+	scrollBarVisible = false
+	#Show 9 inventory rows on the player inventory screen, covering the crafting and armor area. Toggled in game with the expand key.
+	inventoryExpanded = false
+	#Slide the extra rows in and out when the expand key is pressed instead of switching instantly.
+	expandAnimation = true

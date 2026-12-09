@@ -1,0 +1,1065 @@
+[general]
+	#Let every player use the commands that only read: /atmospherics info, forecast, almanac,
+	#event list and season query. Changing the weather, wind or season stays op-only.
+	openReadOnlyCommands = true
+
+[wind]
+	#Average baseline wind speed in m/s.
+	# Default: 6.0
+	# Range: 0.0 ~ 60.0
+	baseWindSpeed = 6.0
+	#Hard cap on instantaneous wind speed in m/s.
+	# Default: 55.0
+	# Range: 1.0 ~ 120.0
+	maxWindSpeed = 55.0
+	#Global multiplier applied to all computed wind forces.
+	# Default: 1.0
+	# Range: 0.0 ~ 5.0
+	windScaleFactor = 1.0
+	#Multiplier for simulated and external wind. Commands bypass this multiplier, while local ocean exposure still applies.
+	# Default: 1.1
+	# Range: 0.5 ~ 2.0
+	automaticWindSpeedMultiplier = 1.1
+	#Open-water exposure multiplier. Deep oceans receive a small additional boost.
+	# Default: 1.45
+	# Range: 1.0 ~ 3.0
+	oceanWindMultiplier = 1.45
+	#Y below which surface friction fully applies.
+	# Default: 64.0
+	# Range: -64.0 ~ 320.0
+	altitudeWindFloor = 64.0
+	#Y above which wind reaches its full free-stream strength.
+	# Default: 200.0
+	# Range: 64.0 ~ 400.0
+	altitudeWindCeiling = 200.0
+	#Y where occasional broad high-altitude wind bands begin to affect the sky.
+	# Default: 128.0
+	# Range: 64.0 ~ 384.0
+	highAltitudeWindStart = 128.0
+	#Y where high-altitude wind bands reach their complete strength.
+	# Default: 220.0
+	# Range: 96.0 ~ 512.0
+	highAltitudeWindFull = 220.0
+	#Maximum multiplier inside the strongest occasional upper-atmosphere wind bands.
+	# Default: 2.75
+	# Range: 1.0 ~ 6.0
+	highAltitudeWindMaxMultiplier = 2.75
+	#Fraction of free-stream wind at ground level (terrain drag).
+	# Default: 0.45
+	# Range: 0.0 ~ 1.0
+	surfaceWindFraction = 0.45
+	#How much wind strengthens/weakens across a day (0..1).
+	# Default: 0.35
+	# Range: 0.0 ~ 1.0
+	diurnalAmplitude = 0.35
+	#Vertical thermal/updraft strength in hot regions, m/s.
+	# Default: 3.0
+	# Range: 0.0 ~ 20.0
+	thermalStrength = 3.0
+	#How far the prevailing wind turns with the seasons, as a monsoon's does (0..1). At 1 it blows the world's
+	#own way at midsummer and the other way at midwinter, with light, shifting winds at the turn of spring and
+	#autumn; at 0.5 the winter wind only dies away; at 0 it blows the same way all year.
+	# Default: 1.0
+	# Range: 0.0 ~ 1.0
+	seasonalWinds = 1.0
+
+[ships]
+	#Enable opt-in windcatcher forces and restrained extreme-storm hull loads.
+	enableWindOnContraptions = true
+	#Server-authoritative mode: ambient wind applies shape drag to every Sable contraption instead of only Windcatcher-equipped vessels. Ordinary Create windmills stay unchanged.
+	globalWindAffectsAllContraptions = false
+	#Only aeronauticswinds:wind_sails blocks opt in; Create sails and propellers are excluded.
+	enableSailForces = true
+	# Default: 2.5
+	# Range: 0.0 ~ 5.0
+	sailForceMultiplier = 5.0
+	#Dedicated Windcatcher acceleration strength; does not affect hulls or projectiles.
+	# Default: 1.0
+	# Range: 0.1 ~ 8.0
+	windcatcherAccelerationMultiplier = 1.0
+	#Aligned Windcatcher area needed per 100 occupied ship blocks for full wind speed. Weight raises the requirement.
+	# Default: 3.5
+	# Range: 0.5 ~ 30.0
+	windcatcherFullSpeedAreaPercent = 3.5
+	#Hard cap on wind acceleration in m/s^2 at base wind speed. Scales dynamically with actual wind speed.
+	# Default: 4.0
+	# Range: 0.05 ~ 30.0
+	maxWindAcceleration = 4.0
+	#Maximum effective sail lever arm in blocks before torque is capped.
+	# Default: 5.0
+	# Range: 0.0 ~ 32.0
+	maxWindTorqueLever = 5.0
+	#Fraction of computed sail-position torque applied to ships.
+	# Default: 0.35
+	# Range: 0.0 ~ 1.0
+	windTorqueResponse = 0.35
+	#Shape-drag coefficient. Ambient hull drag is only 10% of this in global affect-everything mode.
+	# Default: 0.8
+	# Range: 0.0 ~ 4.0
+	hullDragCoefficient = 0.8
+	# Default: 256.0
+	# Range: 1.0 ~ 4096.0
+	hullAreaCap = 256.0
+	#Gentle ambient hull-drag share for Sable sublevels without Windcatchers. This gives balloons and bare contraptions slight drift and sway; zero disables it.
+	# Default: 0.025
+	# Range: 0.0 ~ 0.25
+	ambientNonSailWindFactor = 0.025
+	#Maximum extra no-sail hull response from presenting a large face to the wind. At 0.18, the largest exposed surfaces receive at most 18% more force.
+	# Default: 0.18
+	# Range: 0.0 ~ 1.0
+	largeSurfaceWindBonus = 0.18
+	#Extra hull drag in severe storms, including on ships without windcatchers.
+	# Default: 0.12
+	# Range: 0.0 ~ 1.0
+	stormHullWindFactor = 0.12
+	#Additional storm load on Sable bodies without Windcatchers, useful for aircraft and airships in tornadoes.
+	# Default: 0.22
+	# Range: 0.0 ~ 2.0
+	stormNonSailWindFactor = 0.22
+	#Natural wind speed in m/s where non-Windcatcher Sable hulls begin receiving an extreme-weather load. Ordinary wind remains opt-in.
+	# Default: 28.0
+	# Range: 5.0 ~ 100.0
+	extremeSableWindThreshold = 28.0
+	#Ticks between loaded-plot scans for dedicated windcatcher blocks.
+	# Default: 80
+	# Range: 20 ~ 600
+	sailRescanInterval = 80
+	#Enable passive water drag, directional keels, and shaft-steered rudders for Sable vessels.
+	enableHydrodynamicSailing = true
+	#Let the air inside a Sable hull float it, as real boats float, instead of only its solid blocks. Open hulls take water when their rim goes under.
+	enableHullAirBuoyancy = true
+	#Strength of the directional sideways water resistance supplied by each Keel.
+	# Default: 18.0
+	# Range: 0.0 ~ 100.0
+	keelLateralDrag = 18.0
+	#Steering authority of each Rudder while the hull is moving through water.
+	# Default: 5.0
+	# Range: 0.0 ~ 30.0
+	rudderControlStrength = 5.0
+	#General water drag applied to immersed hydrodynamic control surfaces.
+	# Default: 0.45
+	# Range: 0.0 ~ 4.0
+	waterHullDrag = 0.45
+	#Maximum cloth blocks in one Yard-selected sail rig. Prevents accidental server-sized selections.
+	# Default: 256
+	# Range: 4 ~ 4096
+	maxSailRigArea = 256
+	#Creative players cut sails at the Sail Loft without kits, sticks, string, banners or dye.
+	#Off by default: the loft asks everyone for the materials.
+	creativeFreeCutting = true
+	#Base integrity of a Cotton Sail rig before prolonged seawater exposure destroys it.
+	# Default: 2400
+	# Range: 100 ~ 100000
+	cottonSailDurability = 2400
+	#Base integrity of a Canvas Sail rig. Canvas is deliberately much more durable.
+	# Default: 12000
+	# Range: 100 ~ 500000
+	canvasSailDurability = 12000
+	#Server-side rate multiplier for sail wear while cloth touches ocean water.
+	# Default: 1.0
+	# Range: 0.0 ~ 20.0
+	seawaterRotMultiplier = 1.0
+	#Server-side rate multiplier for sail wear above each material's safe wind load. Set to 0 to disable aerodynamic degradation.
+	# Default: 1.0
+	# Range: 0.0 ~ 20.0
+	sailStressWearMultiplier = 1.0
+	#Enable high-altitude turbulence and gentle airframe shaking for aircraft constructed with Create mod sails.
+	enableSailTurbulence = true
+	#Y altitude where atmospheric turbulence begins to affect Create sail aircraft.
+	# Default: 120.0
+	# Range: 0.0 ~ 500.0
+	sailTurbulenceMinAltitude = 120.0
+	#Y altitude where atmospheric turbulence reaches its full strength.
+	# Default: 220.0
+	# Range: 64.0 ~ 600.0
+	sailTurbulenceFullAltitude = 220.0
+	#Multiplier for linear turbulence buffeting forces.
+	# Default: 1.0
+	# Range: 0.0 ~ 5.0
+	sailTurbulenceForceStrength = 1.0
+	#Multiplier for angular turbulence roll/pitch/yaw rocking torques.
+	# Default: 1.0
+	# Range: 0.0 ~ 5.0
+	sailTurbulenceTorqueStrength = 1.0
+	#Share of one normal Windcatcher's Create stress capacity. RPM still equals wind speed.
+	# Default: 0.55
+	# Range: 0.05 ~ 2.0
+	windmillSuPerWindcatcher = 0.55
+	#Hard SU capacity ceiling for a Windcatcher windmill. Prevents large sail arrays from producing runaway stress.
+	# Default: 8192.0
+	# Range: 256.0 ~ 65536.0
+	windmillMaxStressCapacity = 8192.0
+	#Keep the water out of a ship's hull: below the waterline her inside is air to walk, breathe and see in, not the water she floats in. A sealed space stays dry even sunk; an open boat's inside is dry while her rim stands clear of the water.
+	dryHulls = true
+	#Aboard a ship an open door, a ladder and an open hatch over a ladder are not collided with, so a heeling ship doesn't wedge a player in a doorway or a ladderway one block wide. They are still there to click, climb and shut; a shut door and a trapdoor used as a rail are solid as ever.
+	clearShipPassages = true
+	#The yards on one mast are braced together, as a ship's are: braced by hand, or brought round by the ropes on any one of them, the others follow.
+	linkYards = true
+	#How much a Rudder still steers with its blade in the air rather than the water, as a share of its
+	#steering in water: an airship's rudder turns her as a smaller helm would, and only as she moves through
+	#the air (a balloon drifting with the wind can't steer). Weaker in the thin air high up. 0 = water only.
+	# Default: 0.35
+	# Range: 0.0 ~ 1.0
+	rudderAirStrength = 0.35
+
+[ocean]
+	#Let the wind drift vanilla boats and rafts on open water. Disabled by default.
+	enableOceanSailing = false
+	#How strongly the wind drifts vanilla boats when enableOceanSailing is on.
+	# Default: 1.0
+	# Range: 0.0 ~ 5.0
+	boatWindFactor = 1.0
+	#Track a real sea state (significant height, peak period, direction, swell memory) per 64-block ocean cell.
+	enableSeaState = true
+	#Let the tracked sea state drive orbital wave forces on hulls, buoys and floating entities, and be offered to Physics Mod.
+	enableWavePhysics = true
+	#Multiplier on the Pierson-Moskowitz equilibrium wave height. 1.0 is physically honest; raise it for a dramatic ocean.
+	# Default: 1.0
+	# Range: 0.0 ~ 4.0
+	waveHeightGain = 1.0
+	#Seconds for the sea to close half the distance to a new equilibrium height while wind blows.
+	# Default: 20.0
+	# Range: 1.0 ~ 600.0
+	waveGrowthHalfLifeSeconds = 20.0
+	#How much longer swell survives than it took to grow. 12 means a swell raised in a minute lingers about twelve minutes.
+	# Default: 12.0
+	# Range: 1.0 ~ 100.0
+	waveSwellPersistence = 12.0
+	#How often a tracked ocean cell re-integrates its sea state, in ticks.
+	# Default: 4
+	# Range: 1 ~ 100
+	waveRefreshTicks = 4
+	#Open water upwind, in blocks, over which a fresh breeze (8 m/s) raises its full sea. Stronger
+	#winds need more (nearly three times the fetch for twice the wind), so bays stay small and only long
+	#stretches of open sea build a full storm sea.
+	# Default: 640.0
+	# Range: 16.0 ~ 20000.0
+	waveFetchReferenceBlocks = 640.0
+	#Seconds of steady wind after which the sea counts as fully developed for its fetch.
+	# Default: 90.0
+	# Range: 2.0 ~ 7200.0
+	waveDurationReferenceSeconds = 90.0
+	#How hard storms whip up the open sea. Storms, gales and hurricanes blow at least a real storm's
+	#wind over the water (this share of it), however light the wind round about. 0 leaves it to the wind alone.
+	# Default: 1.0
+	# Range: 0.0 ~ 2.0
+	stormSeas = 1.0
+	#Highest significant wave height the sea may reach, in blocks. Single waves in a big set run up to about twice that.
+	# Default: 14.0
+	# Range: 2.0 ~ 30.0
+	stormSeaCap = 14.0
+	#Real waves on the sea: one wave surface that ships, boats, items and the drawn water all follow.
+	oceanWaves = true
+	#Scales every wave on the sea, from ripples to storm seas.
+	# Default: 1.25
+	# Range: 0.0 ~ 3.0
+	oceanWaveScale = 1.25
+	#Long swell from distant storms, bigger in winter and different from one ocean region to the next.
+	# Default: 1.2
+	# Range: 0.0 ~ 3.0
+	oceanSwell = 1.2
+	#Waves steepen, break and run up the beach near the shore.
+	surfWaves = true
+	#The sea rises and falls twice a day, more at full and new moon.
+	tides = true
+	#Height between low and high water at spring tide, in blocks.
+	# Default: 1.2
+	# Range: 0.0 ~ 3.0
+	tideRange = 1.2
+	#Players, mobs, items and boats bob and drift with the waves and the tide.
+	wavesMoveFloatingThings = true
+	#Sable ships float on the wave surface, pitching and rolling over the swell.
+	shipsRideWaves = true
+	#Boats on the water are Sable bodies: they pitch and roll with the waves and bump into ships, docks and the shore.
+	boatPhysics = true
+	#The y of the sea's top layer of water blocks. -10000 asks the world: 62 in a normal one, the data pack's sea level in a custom one, the water layer of a superflat world made of water. Set it for a sea built by hand at another height. Water at any other height is a lake: it lies flat. Read when the world loads.
+	# Default: -10000
+	# Range: -10000 ~ 4000
+	seaSurfaceY = -10000
+	#With the Flowing Fluids mod installed: where a storm surge or a high spring tide stands over low land, the water it stands in is put there as real, finite water, which runs on inland and drains back by that mod's rules. Off unless asked for, since it changes the world. Does nothing without Flowing Fluids.
+	surgeFloodsWithFlowingFluids = false
+	#With the Flowing Fluids mod installed: heavy rain leaves real, finite water on open ground, which gathers in the hollows and dries as that mod has it, in place of this mod's own puddles. Off unless asked for. Does nothing without Flowing Fluids.
+	rainFillsWithFlowingFluids = false
+	#Rip currents: narrow gaps through the surf where the water runs back out to sea, a few blocks wide and some sixty apart. They carry swimmers and small boats out past the breakers; swim along the beach to get out of one. The breakers have a gap where one runs.
+	riptides = true
+	#How fast a rip runs out, against how fast it was made to (half a block a second in a small surf, two and a half in a big one).
+	# Default: 1.0
+	# Range: 0.0 ~ 3.0
+	riptideStrength = 1.0
+	#Beaches form: grass and dirt lying at the sea's level turn to sand where the waves wash over them, the first row beside the water in any sea, up to three rows where the sea runs high; a sheltered cove keeps its turf. Ground with a flower, a sapling, a crop or anything built on it is left alone. Which blocks count is the block tag aeronauticswinds:beach_soil.
+	beachFormation = true
+	#How fast the sea turns a shore to beach. At 1 a shore in an ordinary sea is sand in a day or two of game time, sooner in a storm.
+	# Default: 1.0
+	# Range: 0.0 ~ 20.0
+	beachFormationRate = 1.0
+
+[rivers]
+	#Carve river networks into new chunks: streams start in the hills, join and widen on the way
+	#down, fill deep basins into lakes, and always reach a bigger river, a lake that drains on or
+	#the sea. Only worlds created with this on get them, and only in chunks generated from then on.
+	enableRiverGeneration = true
+	#How many streams there are. Read once, when a world is created, so its rivers stay seamless.
+	# Default: 1.0
+	# Range: 0.25 ~ 4.0
+	riverDensity = 1.0
+	#River water flows downstream and carries players, mobs, items, boats and ships with it.
+	enableRiverCurrents = true
+	#How hard the current pushes. 1.0 drifts a raft at the river's own speed.
+	# Default: 1.0
+	# Range: 0.0 ~ 3.0
+	riverCurrentStrength = 1.0
+
+[weather]
+	enableWeatherRegions = true
+	# Default: 512
+	# Range: 128 ~ 16384
+	weatherRegionSize = 512
+	# Default: 0.5
+	# Range: 0.0 ~ 4.0
+	weatherChangeRate = 0.5
+	#Make rain, snow, and storm precipitation only fall directly beneath clouds and stop above cloud altitude.
+	rainOnlyBeneathClouds = true
+	#Let gales and hurricanes shove exposed players and scatter loose items, ice storms
+	#slow anyone on open ground, and hurricanes throw lightning. Shelter always protects.
+	#Deep freeze and scorcher work through temperature and are governed by its own switches.
+	enableExtremeWeatherHazards = true
+	#Allow intense sandstorms and blizzards to lift loose real blocks as falling blocks. Disabled by default.
+	enableStormBlockMovement = false
+	#Maximum real blocks lifted per player each weather-effects pass.
+	# Default: 2
+	# Range: 0 ~ 12
+	stormBlockMoveLimit = 2
+	#Allow severe hail, thunderstorms, sandstorms, and blizzards to damage exposed crops, flowers, and natural leaves.
+	enableStormVegetationDamage = true
+	#Maximum exposed vegetation blocks damaged per player each five-second weather pass.
+	# Default: 2
+	# Range: 0 ~ 12
+	stormVegetationDamageLimit = 2
+	#Rain leaves shallow puddles on open flat ground (grass, dirt, paths, stone, planks) that
+	#dry up once it stops: quickly in sun and heat, slowly in the cold, and they freeze over
+	#in frost. They never replace a block, block a path or touch farmland.
+	enablePuddles = true
+	#How many puddles rain leaves. 0 makes none.
+	# Default: 1.0
+	# Range: 0.0 ~ 3.0
+	puddleAmount = 1.0
+
+[rare_events]
+	#Rare weather events: tornadoes, waterspouts, rogue waves, maelstroms, haboobs, meteor
+	#showers and more. They start near players when the place, season and weather suit them.
+	enableRareEvents = true
+	#How often rare events happen. 1.0 is roughly one event per player every four in-game days.
+	# Default: 1.0
+	# Range: 0.0 ~ 20.0
+	rareEventFrequency = 1.0
+	#Let tornadoes strip leaves, flowers and crops in their path. Off by default.
+	rareEventBlockDamage = false
+	#Let F3 and stronger tornadoes tear blocks loose and fling them about (F5 takes nearly anything).
+	#Also needs the mobGriefing game rule.
+	tornadoBlockDamage = true
+	#Let a tsunami's wall of water and the debris in its flood kill. Off, it stops at one heart like
+	#every other weather hazard. Needs enableExtremeWeatherHazards for any harm at all.
+	tsunamiLethal = true
+	#Let a tsunami tear out plants, fences, doors, Create machinery and (the great ones) light
+	#buildings in its path, and break moving contraptions apart. Also needs the mobGriefing game rule.
+	tsunamiBlockDamage = true
+
+[seasons]
+	#Enable dynamic regional seasons (Spring, Summer, Autumn, Winter).
+	enableSeasons = true
+	#Duration of each season in in-game Minecraft days (default 6 = 24 days/year).
+	# Default: 6
+	# Range: 1 ~ 120
+	daysPerSeason = 6
+	#Long summer days and short winter ones: the sun is up for about 14.5 hours at midsummer
+	#and 9.5 at midwinter, instead of 12 all year.
+	seasonalDayLength = true
+	#Automatically synchronize with Serene Seasons, Ecliptic Seasons, Homeostatic Seasons, or Forge Seasons when installed.
+	preferExternalSeasons = true
+	#Block distance along Z axis for Northern/Southern hemisphere inversion.
+	# Default: 2000.0
+	# Range: 100.0 ~ 100000.0
+	hemisphereTransitionDistance = 2000.0
+	#The almanac: a dozen events that come round every year at their own point in the
+	#seasons (spring thaw, cherry blossom, the Perseids, the harvest moon, the halcyon
+	#days, frost fairs and more). Each changes the world a little and none does harm.
+	enableSeasonalEvents = true
+	#Modulate crop and sapling growth speed based on seasons and frost dormancy.
+	enableSeasonalCropEffects = true
+	#Allow sub-zero winter temperatures to freeze standing surface water and accumulate snow.
+	enableWinterFreezing = true
+	#Allow hot summer heat to dry unwatered farmland and melt winter snow/ice.
+	enableSummerDrying = true
+	#Allow trees to shed fallen leaf litter onto the ground in Autumn.
+	enableFallenLeaves = true
+	#Allow natural deciduous trees to enter winter dormancy and thin out outer leaves in sub-zero frost.
+	enableTreeDefoliation = true
+	#Allow trees to regrow full lush green canopies when Spring arrives.
+	enableTreeRegrowth = true
+	#Blocks the seasons leave alone: never recoloured, never shed in autumn, never grown back in spring.
+	#Each entry is a block id ("nomansland:yellow_birch_leaves"), a block tag ("#modid:some_leaves"),
+	#or a whole mod ("nomansland:*"). The block tag aeronauticswinds:seasonal_excluded does the same from a
+	#data pack. Colours are read from each player's own copy of this file, leaf fall from the server's.
+	seasonalExclusions = []
+	#A deciduous tree's leaves leave their bare twigs behind when they fall, so the crown keeps its
+	#shape through the winter; spring puts the same leaves back on them. Off: the leaves just go.
+	winterBareBranches = true
+
+[heat_and_steam]
+	#Enable player thermal comfort, cold breath condensation, and freezing risk.
+	enablePlayerTemperatureEffects = false
+	#Damage entities that stand in scalding (steaming) or very hot water. The chilling effect of hot fluids still applies while this is off.
+	enableScaldingDamage = true
+	#Damage entities that linger in freezing water, and expose them to frostbite.
+	enableHypothermiaDamage = true
+	#Enable glass-roofed and heated greenhouse climate protection for crops.
+	enableGreenhouses = true
+	#Players resting in a sealed greenhouse warmer than 30 C slowly regenerate, like in a sauna.
+	enableGreenhouseSauna = true
+	#Water has a temperature: heat and cooling sources turn nearby water into Boiling or Cold Water (sources and rates through the aeronauticswinds heat/cooling tags), tanks and basins over burners boil theirs, and a boiler's feed water cools it (boilerFeedCooling). Off, water is only ever plain water and Create's boilers work exactly as in Create.
+	enableThermalFluidConversion = true
+	#Ticks between thermal conversion passes. Each pass may move a position one step along the ladder, so this is how fast water heats or chills.
+	# Default: 40
+	# Range: 1 ~ 1200
+	thermalConversionIntervalTicks = 40
+	#Maximum positions examined per conversion pass. Keeps the cost bounded on busy servers no matter how many players are online.
+	# Default: 96
+	# Range: 1 ~ 4096
+	thermalConversionsPerPass = 96
+	#Radius in blocks around each player that a conversion pass will look at, and the distance a cauldron's banked heat reaches.
+	# Default: 3
+	# Range: 1 ~ 8
+	thermalConversionRadius = 3
+	#Make Create Aeronautics hot-air balloon lift respond to ambient and onboard temperature.
+	enableHeatBuoyancy = true
+	#Balloon temperature-response strength. 1.2 is physically scaled; 0 disables the temperature adjustment.
+	# Default: 1.2
+	# Range: 0.0 ~ 20.0
+	heatBuoyancyPerThousand = 1.2
+	#Newtons of reaction thrust a Steam Vent produces per spare boiler heat level.
+	#Spare levels are the boiler's heat level minus the Steam Engines already drawing on it,
+	#so a vent and an engine compete for the same steam exactly as two engines would.
+	# Default: 420.0
+	# Range: 0.0 ~ 5000.0
+	steamThrustPerHeatLevel = 420.0
+	#Multiplier for reaction thrust generated by venting steam on Sable ships.
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	steamThrustMultiplier = 1.0
+	#Whether high-velocity steam blasts from open pipes and flap valves push entities and deal scalding damage.
+	steamBlastEntityPush = true
+	#A boiler's burners must bring all the water piped in to the boil, at the temperature of the
+	#water round the boiler (the biome and season). Flood a small fire with cold sea water and it
+	#stops boiling and the steam falls away; off, Create's boiler ignores the feed's temperature.
+	boilerFeedCooling = true
+	#Let the Nether's heat and the End's cold wear a player down and hurt them as a heatwave or a deep freeze does. Off, only the weather, hot or cold water and fire do: nobody is burnt or frozen just for being in the Nether or the End.
+	dimensionAirHurts = false
+
+[flight]
+	#Enable wind glider aerodynamics for players using the Wind Rider item.
+	enableSkyEntityWind = true
+	# Default: 1.0
+	# Range: 0.0 ~ 5.0
+	skyEntityWindFactor = 1.0
+	#How rough the air is for gliders, elytra and flying ships: gusts, updrafts and downdrafts,
+	#and shear under cloud bases. Barely felt in fair weather, wild in squalls and hurricanes.
+	#0 turns it off.
+	# Default: 1.0
+	# Range: 0.0 ~ 3.0
+	flightTurbulence = 1.0
+	#Prevent Wind Rider gliders from being boosted or damaged by fireworks.
+	preventWindRiderFireworks = true
+	#Standard horizontal cruising speed for the Wind Rider in blocks/tick (~8.4 m/s).
+	# Default: 0.42
+	# Range: 0.1 ~ 1.5
+	gliderCruiseSpeed = 0.42
+	#Gentle descent sink rate for the Wind Rider in blocks/tick (~2.2 m/s).
+	# Default: 0.11
+	# Range: 0.02 ~ 0.5
+	gliderSinkRate = 0.11
+	#Maximum horizontal forward speed gained when pitching down into a glide dive in blocks/tick.
+	# Default: 0.65
+	# Range: 0.2 ~ 2.0
+	gliderDiveSpeed = 0.65
+	#Minimum speed when holding sneak to flare / air-brake for precision landing in blocks/tick.
+	# Default: 0.18
+	# Range: 0.05 ~ 0.5
+	gliderAirBrakeSpeed = 0.18
+	#Enable stamina drain while gliding (Zelda/Genshin style). Disabled by default for unrestricted flight.
+	enableGliderStamina = false
+	#Duration of a full stamina bar in seconds when stamina is enabled.
+	# Default: 25.0
+	# Range: 5.0 ~ 300.0
+	gliderStaminaDurationSeconds = 25.0
+	#Allow deploying the glider if the Wind Rider is anywhere in inventory or hands, without needing to occupy the chest armor slot.
+	allowInventoryGliderDeploy = true
+	#Allow campfires, lava, fire, and magma blocks to create ascending thermal updrafts for gliders.
+	enableCampfireUpdrafts = true
+	#Vertical height of the thermal updraft column above standard campfires/fires in blocks.
+	# Default: 24.0
+	# Range: 4.0 ~ 128.0
+	campfireUpdraftHeight = 24.0
+	#Vertical height of the thermal updraft column above hay-bale signal campfires in blocks.
+	# Default: 50.0
+	# Range: 8.0 ~ 256.0
+	signalFireUpdraftHeight = 50.0
+	#Upward vertical velocity applied by campfire thermal updrafts in blocks/tick.
+	# Default: 0.42
+	# Range: 0.05 ~ 1.5
+	campfireUpdraftStrength = 0.42
+	#Upward vertical velocity applied by lava thermal updrafts in blocks/tick.
+	# Default: 0.35
+	# Range: 0.05 ~ 1.5
+	lavaUpdraftStrength = 0.35
+	#The End's own air: wind circling the main island and drawing in towards it, rising air off
+	#every island's rim, the void throwing gliders back up, and weightless air by the gateways.
+	endAir = true
+	#Allow wind to deflect vanilla and modded projectiles using a restrained, capped model.
+	enableProjectileWind = true
+	#Crosswind strength for ordinary projectiles. One is still intentionally subtle.
+	# Default: 0.12
+	# Range: 0.0 ~ 5.0
+	projectileWindFactor = 0.12
+	#Fraction of vertical wind applied to projectiles. Zero prevents storms forcing arrows downward.
+	# Default: 0.0
+	# Range: 0.0 ~ 1.0
+	projectileVerticalWindFactor = 0.0
+	#Opt in to wind deflection for TaCZ bullets. Off by default so firearm aim remains exact.
+	enableTaczBulletWind = false
+	#TaCZ bullet crosswind multiplier when TaCZ bullet wind is enabled.
+	# Default: 0.02
+	# Range: 0.0 ~ 1.0
+	taczBulletWindFactor = 0.02
+
+[compatibility]
+	#Apply wind pushing to Immersive Aircraft vehicles. Disabled by default.
+	enableImmersiveAircraftWind = false
+	#Use ProtoManly Weather, Weather2, or Simple Clouds as the authoritative wind source when installed.
+	preferExternalWeatherWind = true
+	#Conversion from Weather2's normalized wind speed to m/s.
+	# Default: 20.0
+	# Range: 0.0 ~ 100.0
+	weather2WindScale = 20.0
+	#Conversion from Simple Clouds' cloud speed to m/s. Its cloud direction also becomes wind direction.
+	# Default: 6.0
+	# Range: 0.0 ~ 100.0
+	simpleCloudsWindScale = 6.0
+	#Mirror /atmospherics weather and wind changes into installed weather mods.
+	syncExternalWeatherCommands = true
+	#Continuously align Simple Clouds movement with the authoritative wind source.
+	syncExternalCloudMovement = true
+	#Ticks between external cloud movement synchronization passes.
+	# Default: 20
+	# Range: 5 ~ 200
+	externalWeatherSyncInterval = 20
+	#Recognize PMWeather supercells/cyclones and Weather2 tornado stages as local disasters.
+	enableExternalDisasterWind = true
+	#Vertical updraft added to external tornado-strength horizontal wind above the extreme threshold.
+	# Default: 0.16
+	# Range: 0.0 ~ 1.0
+	externalDisasterUpdraftStrength = 0.16
+	#Maximum bounded tornado updraft contributed by this compatibility layer, in m/s.
+	# Default: 7.0
+	# Range: 0.0 ~ 30.0
+	maxExternalDisasterUpdraft = 7.0
+	#With the Living Wind mod installed: its wind blows the way this mod's does where the players are, so its vanes, windmills and leaves, and the sails of Create: Deep Seas that it drives, face the same way as the sails and vanes here (and as hard, with livingWindFollowsStrength). Its gusts stay its own. Off, Living Wind blows its own way. Does nothing without Living Wind.
+	livingWindFollowsWind = true
+	#With Living Wind installed (and livingWindFollowsWind on), set its wind's strength from this mod's wind too,
+	#so its windmills, vanes and sails turn harder in this mod's storms and lie still in its calms.
+	livingWindFollowsStrength = true
+	#Conversion multiplier from ProtoManly Weather's wind to m/s. Its wind is in miles an hour, so 0.447 is true to it; 1.0 (the old default) made every wind over twice as strong.
+	# Default: 0.447
+	# Range: 0.0 ~ 20.0
+	pmWeatherWindFactor = 0.447
+	#With ProtoManly's Weather: its tornadoes take hold of Sable ships (drag them in and round, spin them, lift the light ones) and its lightning jolts the ships near where it lands. Off, its storms pass ships by, as they do without this mod.
+	pmWeatherStormsOnShips = true
+	#With ProtoManly's Weather: a tornado tears from a ship inside it what it would tear from a house (sailcloth, fences and doors first, planks from a strong one). Needs its own block damage setting and the mobGriefing game rule.
+	pmWeatherTearsShips = true
+	#With ProtoManly's Weather: take the air's temperature from it, so its instruments and this mod's read the same. Off, this mod keeps its own, by biome, season and weather.
+	pmWeatherTemperature = true
+	#With ProtoManly Weather pushing Sable ships itself (its 'Sable Wind Multiplier' over 0): leave the wind on bare hulls to it, so a ship is not blown along twice. Sails stay this mod's.
+	pmWeatherPushesHulls = true
+	#With Create: Skys installed, keep its own local storms: they then decide where it rains, and this mod's
+	#weather only when. Off, this mod's weather decides where it rains and Create: Skys draws its clouds from it
+	#(its storms are switched off for the session, its own file is left alone).
+	createSkysStorms = false
+
+[below_deck]
+	#Aboard a ship an open door's leaf is not collided with, so it can't wedge a player in a doorway one block wide when she heels. Under 'Open doors and ladders don't block aboard'.
+	openDoorsGiveWay = true
+	#Aboard a ship a ladder is not collided with (it is still climbed), so a ladderway one block square stays wide enough when she heels.
+	laddersGiveWay = true
+	#Aboard a ship an open trapdoor with a ladder under or over it (a hatch) is not collided with. Trapdoors used as rails or planking are never touched.
+	hatchesGiveWay = true
+	#Aboard a ship lying over, a player keeps their feet and is drawn in to the width they have standing square to the deck, so they walk her passages upright instead of crawling or sticking.
+	seaLegs = true
+	#How far over a ship lies [degrees] before a player aboard is drawn in. Lower helps in narrower places; higher leaves the player their full width for longer.
+	# Default: 11.0
+	# Range: 4.0 ~ 20.0
+	seaLegsFromDegrees = 11.0
+	#Past this [degrees] a player aboard is left as the game has them (on hands and knees). No higher than 23: beyond it a narrowed player is no longer held in by a ship's walls.
+	# Default: 23.0
+	# Range: 12.0 ~ 23.0
+	seaLegsToDegrees = 23.0
+
+[server_load]
+	#How many chunks round a thing are looked at for sea before anything more is asked about it. Lower is cheaper; 1 can miss the sea for something more than a chunk inland on a wide beach.
+	# Default: 2
+	# Range: 1 ~ 4
+	seaCheckChunks = 2
+	#Seconds between looks at a stretch of shore that nothing has changed on (a changed shore is looked at again at once). Higher is cheaper on servers with busy coasts.
+	# Default: 10
+	# Range: 2 ~ 60
+	shoreRouteSeconds = 10
+	#Ticks a server keeps its answer to 'is it raining on this column'. Higher is cheaper in storms; the edge of a rain area is then that much late for mobs and fire.
+	# Default: 16
+	# Range: 1 ~ 40
+	rainCheckTicks = 16
+	#The server reads the sea at nine points under every boat instead of five. Only the look of a boat on other players' screens can gain from it; costs server time for each boat afloat.
+	boatFullSeaSampling = false
+	#Spots round each player looked at every tick for leaves to fall, regrow or rot. Lower is cheaper with many players; the seasons then take longer to show in the trees. 0 stops it.
+	# Default: 16
+	# Range: 0 ~ 64
+	treeSeasonPasses = 16
+
+[sea_and_mods]
+	#Check the world generator's sea level against the open sea itself, and use the sea's own height where they differ (Tellus fills the block at its sea level). Off, the generator is believed.
+	readSeaLevelFromWater = true
+	#Clouds, the air cooling with height and the sights of the upper air keep their heights over the sea wherever the world has it. Off, they stay at a normal world's heights.
+	skyFollowsSeaLevel = true
+	#With Flowing Fluids and 'Storm surge floods with real water': how fast the surge's water is put down, against how fast that mod drains it away.
+	# Default: 1.0
+	# Range: 0.25 ~ 4.0
+	surgeFloodRate = 1.0
+	#With Flowing Fluids and 'Heavy rain leaves real water': how much of the rain is left standing.
+	# Default: 1.0
+	# Range: 0.25 ~ 4.0
+	rainPuddleRate = 1.0
+	#With Living Wind: seconds its heading takes to come round to this mod's wind. 0 follows every flicker of a gust; higher keeps its vanes steadier.
+	# Default: 1.5
+	# Range: 0.0 ~ 10.0
+	livingWindEaseSeconds = 1.5
+
+[weather_mix]
+	#How much of the natural weather is rain and storm. 1 is as made (fair and cloudy skies about seven tenths of the time); 2 about halves the fair weather; 0.5 makes rain and storms rare.
+	# Default: 1.0
+	# Range: 0.25 ~ 4.0
+	weatherStorminess = 1.0
+	#How often storms throw lightning to the ground, against how often they were made to. 0 leaves thunderstorms their flashes in the cloud and their thunder but strikes nothing.
+	# Default: 1.0
+	# Range: 0.0 ~ 4.0
+	lightningFrequency = 1.0
+	#Raises (or, negative, lowers) the clouds alone by this many blocks: every deck of them, the rain under them and the game's own cloud height. The cold and thin air aloft stay where they are (the sky height offset moves those too).
+	# Default: 0
+	# Range: -128 ~ 512
+	cloudHeightOffset = 0
+	#Raises (or, negative, lowers) the whole sky by this many blocks: the cloud decks, where rain starts under them, the air cooling and thinning with height and the sights of the upper air. For worlds built tall, or bases the clouds sit in.
+	# Default: 0
+	# Range: -64 ~ 512
+	skyHeightOffset = 0
+
+[weather_kinds]
+	#Let the natural weather turn to breeze. Off, the next milder kind comes in its place. Weather set by command is never held back.
+	breeze = true
+	#Let the natural weather turn to overcast. Off, the next milder kind comes in its place. Weather set by command is never held back.
+	overcast = true
+	#Let the natural weather turn to cloudy. Off, the next milder kind comes in its place. Weather set by command is never held back.
+	cloudy = true
+	#Let the natural weather turn to windy. Off, the next milder kind comes in its place. Weather set by command is never held back.
+	windy = true
+	#Let the natural weather turn to drizzle. Off, the next milder kind comes in its place. Weather set by command is never held back.
+	drizzle = true
+	#Let the natural weather turn to light rain. Off, the next milder kind comes in its place. Weather set by command is never held back.
+	light_rain = true
+	#Let the natural weather turn to rain. Off, the next milder kind comes in its place. Weather set by command is never held back.
+	rain = true
+	#Let the natural weather turn to storm. Off, the next milder kind comes in its place. Weather set by command is never held back.
+	storm = true
+	#Let the natural weather turn to fog. Off, the next milder kind comes in its place. Weather set by command is never held back.
+	fog = true
+	#Let the natural weather turn to heatwave. Off, the next milder kind comes in its place. Weather set by command is never held back.
+	heatwave = true
+	#Let the natural weather turn to snow. Off, the next milder kind comes in its place. Weather set by command is never held back.
+	snow = true
+	#Let the natural weather turn to blizzard. Off, the next milder kind comes in its place. Weather set by command is never held back.
+	blizzard = true
+	#Let the natural weather turn to thunderstorm. Off, the next milder kind comes in its place. Weather set by command is never held back.
+	thunderstorm = true
+	#Let the natural weather turn to hail. Off, the next milder kind comes in its place. Weather set by command is never held back.
+	hail = true
+	#Let the natural weather turn to mist. Off, the next milder kind comes in its place. Weather set by command is never held back.
+	mist = true
+	#Let the natural weather turn to sandstorm. Off, the next milder kind comes in its place. Weather set by command is never held back.
+	sandstorm = true
+	#Let the natural weather turn to monsoon. Off, the next milder kind comes in its place. Weather set by command is never held back.
+	monsoon = true
+	#Let the natural weather turn to gale. Off, the next milder kind comes in its place. Weather set by command is never held back.
+	gale = true
+	#Let the natural weather turn to hurricane. Off, the next milder kind comes in its place. Weather set by command is never held back.
+	hurricane = true
+	#Let the natural weather turn to ice storm. Off, the next milder kind comes in its place. Weather set by command is never held back.
+	ice_storm = true
+	#Let the natural weather turn to deep freeze. Off, the next milder kind comes in its place. Weather set by command is never held back.
+	deep_freeze = true
+	#Let the natural weather turn to scorcher. Off, the next milder kind comes in its place. Weather set by command is never held back.
+	scorcher = true
+	#Let the natural weather turn to squall. Off, the next milder kind comes in its place. Weather set by command is never held back.
+	squall = true
+
+[event_chances]
+	#How often a meteor shower comes, against how often it was made to: 0 never, 1 as made, 2 twice as readily. One started by command is never held back.
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	meteor_shower = 1.0
+	#How often a red sprites comes, against how often it was made to: 0 never, 1 as made, 2 twice as readily. One started by command is never held back.
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	red_sprites = 1.0
+	#How often a rainbow comes, against how often it was made to: 0 never, 1 as made, 2 twice as readily. One started by command is never held back.
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	rainbow = 1.0
+	#How often a sun halo comes, against how often it was made to: 0 never, 1 as made, 2 twice as readily. One started by command is never held back.
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	sun_halo = 1.0
+	#How often a geomagnetic storm comes, against how often it was made to: 0 never, 1 as made, 2 twice as readily. One started by command is never held back.
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	geomagnetic_storm = 1.0
+	#How often a tornado comes, against how often it was made to: 0 never, 1 as made, 2 twice as readily. One started by command is never held back.
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	tornado = 1.0
+	#How often a supercell comes, against how often it was made to: 0 never, 1 as made, 2 twice as readily. One started by command is never held back.
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	supercell = 1.0
+	#How often a downburst comes, against how often it was made to: 0 never, 1 as made, 2 twice as readily. One started by command is never held back.
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	downburst = 1.0
+	#How often a derecho comes, against how often it was made to: 0 never, 1 as made, 2 twice as readily. One started by command is never held back.
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	derecho = 1.0
+	#How often a haboob comes, against how often it was made to: 0 never, 1 as made, 2 twice as readily. One started by command is never held back.
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	haboob = 1.0
+	#How often a fire whirl comes, against how often it was made to: 0 never, 1 as made, 2 twice as readily. One started by command is never held back.
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	fire_whirl = 1.0
+	#How often a giant hail comes, against how often it was made to: 0 never, 1 as made, 2 twice as readily. One started by command is never held back.
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	giant_hail = 1.0
+	#How often a ball lightning comes, against how often it was made to: 0 never, 1 as made, 2 twice as readily. One started by command is never held back.
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	ball_lightning = 1.0
+	#How often a thundersnow comes, against how often it was made to: 0 never, 1 as made, 2 twice as readily. One started by command is never held back.
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	thundersnow = 1.0
+	#How often a polar vortex comes, against how often it was made to: 0 never, 1 as made, 2 twice as readily. One started by command is never held back.
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	polar_vortex = 1.0
+	#How often a heat burst comes, against how often it was made to: 0 never, 1 as made, 2 twice as readily. One started by command is never held back.
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	heat_burst = 1.0
+	#How often a ashfall comes, against how often it was made to: 0 never, 1 as made, 2 twice as readily. One started by command is never held back.
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	ashfall = 1.0
+	#How often a freezing fog comes, against how often it was made to: 0 never, 1 as made, 2 twice as readily. One started by command is never held back.
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	freezing_fog = 1.0
+	#How often a waterspout comes, against how often it was made to: 0 never, 1 as made, 2 twice as readily. One started by command is never held back.
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	waterspout = 1.0
+	#How often a rogue wave comes, against how often it was made to: 0 never, 1 as made, 2 twice as readily. One started by command is never held back.
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	rogue_wave = 1.0
+	#How often a rissaga comes, against how often it was made to: 0 never, 1 as made, 2 twice as readily. One started by command is never held back.
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	rissaga = 1.0
+	#How often a maelstrom comes, against how often it was made to: 0 never, 1 as made, 2 twice as readily. One started by command is never held back.
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	maelstrom = 1.0
+	#How often a white squall comes, against how often it was made to: 0 never, 1 as made, 2 twice as readily. One started by command is never held back.
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	white_squall = 1.0
+	#How often a sea smoke comes, against how often it was made to: 0 never, 1 as made, 2 twice as readily. One started by command is never held back.
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	sea_smoke = 1.0
+	#How often a bioluminescent tide comes, against how often it was made to: 0 never, 1 as made, 2 twice as readily. One started by command is never held back.
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	bioluminescent_tide = 1.0
+	#How often a fog bank comes, against how often it was made to: 0 never, 1 as made, 2 twice as readily. One started by command is never held back.
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	fog_bank = 1.0
+	#How often a st elmos fire comes, against how often it was made to: 0 never, 1 as made, 2 twice as readily. One started by command is never held back.
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	st_elmos_fire = 1.0
+	#How often a green flash comes, against how often it was made to: 0 never, 1 as made, 2 twice as readily. One started by command is never held back.
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	green_flash = 1.0
+	#How often a morning glory comes, against how often it was made to: 0 never, 1 as made, 2 twice as readily. One started by command is never held back.
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	morning_glory = 1.0
+	#How often a fata morgana comes, against how often it was made to: 0 never, 1 as made, 2 twice as readily. One started by command is never held back.
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	fata_morgana = 1.0
+	#How often a brocken spectre comes, against how often it was made to: 0 never, 1 as made, 2 twice as readily. One started by command is never held back.
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	brocken_spectre = 1.0
+	#How often a flying dutchman comes, against how often it was made to: 0 never, 1 as made, 2 twice as readily. One started by command is never held back.
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	flying_dutchman = 1.0
+	#How often a doldrums comes, against how often it was made to: 0 never, 1 as made, 2 twice as readily. One started by command is never held back.
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	doldrums = 1.0
+	#How often a foo fighters comes, against how often it was made to: 0 never, 1 as made, 2 twice as readily. One started by command is never held back.
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	foo_fighters = 1.0
+	#How often a lenticular clouds comes, against how often it was made to: 0 never, 1 as made, 2 twice as readily. One started by command is never held back.
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	lenticular_clouds = 1.0
+	#How often a moonbow comes, against how often it was made to: 0 never, 1 as made, 2 twice as readily. One started by command is never held back.
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	moonbow = 1.0
+	#How often a noctilucent clouds comes, against how often it was made to: 0 never, 1 as made, 2 twice as readily. One started by command is never held back.
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	noctilucent_clouds = 1.0
+	#How often a mammatus comes, against how often it was made to: 0 never, 1 as made, 2 twice as readily. One started by command is never held back.
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	mammatus = 1.0
+	#How often a heat lightning comes, against how often it was made to: 0 never, 1 as made, 2 twice as readily. One started by command is never held back.
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	heat_lightning = 1.0
+	#How often a fish rain comes, against how often it was made to: 0 never, 1 as made, 2 twice as readily. One started by command is never held back.
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	fish_rain = 1.0
+	#How often a will o the wisp comes, against how often it was made to: 0 never, 1 as made, 2 twice as readily. One started by command is never held back.
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	will_o_the_wisp = 1.0
+	#How often a wandering compass comes, against how often it was made to: 0 never, 1 as made, 2 twice as readily. One started by command is never held back.
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	wandering_compass = 1.0
+	#How often a fire rainbow comes, against how often it was made to: 0 never, 1 as made, 2 twice as readily. One started by command is never held back.
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	fire_rainbow = 1.0
+	#How often a solar eclipse comes, against how often it was made to: 0 never, 1 as made, 2 twice as readily. One started by command is never held back.
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	solar_eclipse = 1.0
+	#How often a great comet comes, against how often it was made to: 0 never, 1 as made, 2 twice as readily. One started by command is never held back.
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	great_comet = 1.0
+	#How often a light pillars comes, against how often it was made to: 0 never, 1 as made, 2 twice as readily. One started by command is never held back.
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	light_pillars = 1.0
+	#How often a crepuscular rays comes, against how often it was made to: 0 never, 1 as made, 2 twice as readily. One started by command is never held back.
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	crepuscular_rays = 1.0
+	#How often a nacreous clouds comes, against how often it was made to: 0 never, 1 as made, 2 twice as readily. One started by command is never held back.
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	nacreous_clouds = 1.0
+	#How often a milky sea comes, against how often it was made to: 0 never, 1 as made, 2 twice as readily. One started by command is never held back.
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	milky_sea = 1.0
+	#How often a derelict comes, against how often it was made to: 0 never, 1 as made, 2 twice as readily. One started by command is never held back.
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	derelict = 1.0
+	#How often a hy brasil comes, against how often it was made to: 0 never, 1 as made, 2 twice as readily. One started by command is never held back.
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	hy_brasil = 1.0
+	#How often a sea serpent comes, against how often it was made to: 0 never, 1 as made, 2 twice as readily. One started by command is never held back.
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	sea_serpent = 1.0
+	#How often a sargasso comes, against how often it was made to: 0 never, 1 as made, 2 twice as readily. One started by command is never held back.
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	sargasso = 1.0
+	#How often a red sky morning comes, against how often it was made to: 0 never, 1 as made, 2 twice as readily. One started by command is never held back.
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	red_sky_morning = 1.0
+	#How often a circumzenithal arc comes, against how often it was made to: 0 never, 1 as made, 2 twice as readily. One started by command is never held back.
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	circumzenithal_arc = 1.0
+	#How often a billow clouds comes, against how often it was made to: 0 never, 1 as made, 2 twice as readily. One started by command is never held back.
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	billow_clouds = 1.0
+	#How often a jet stream comes, against how often it was made to: 0 never, 1 as made, 2 twice as readily. One started by command is never held back.
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	jet_stream = 1.0
+	#How often a fallstreak hole comes, against how often it was made to: 0 never, 1 as made, 2 twice as readily. One started by command is never held back.
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	fallstreak_hole = 1.0
+	#How often a gigantic jet comes, against how often it was made to: 0 never, 1 as made, 2 twice as readily. One started by command is never held back.
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	gigantic_jet = 1.0
+	#How often a dust devils comes, against how often it was made to: 0 never, 1 as made, 2 twice as readily. One started by command is never held back.
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	dust_devils = 1.0
+	#How often a desert mirage comes, against how often it was made to: 0 never, 1 as made, 2 twice as readily. One started by command is never held back.
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	desert_mirage = 1.0
+	#How often a red dust storm comes, against how often it was made to: 0 never, 1 as made, 2 twice as readily. One started by command is never held back.
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	red_dust_storm = 1.0
+	#How often a monsoon burst comes, against how often it was made to: 0 never, 1 as made, 2 twice as readily. One started by command is never held back.
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	monsoon_burst = 1.0
+	#How often a foxfire comes, against how often it was made to: 0 never, 1 as made, 2 twice as readily. One started by command is never held back.
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	foxfire = 1.0
+	#How often a catatumbo lightning comes, against how often it was made to: 0 never, 1 as made, 2 twice as readily. One started by command is never held back.
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	catatumbo_lightning = 1.0
+	#How often a ice fog comes, against how often it was made to: 0 never, 1 as made, 2 twice as readily. One started by command is never held back.
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	ice_fog = 1.0
+	#How often a chinook comes, against how often it was made to: 0 never, 1 as made, 2 twice as readily. One started by command is never held back.
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	chinook = 1.0
+	#How often a petal storm comes, against how often it was made to: 0 never, 1 as made, 2 twice as readily. One started by command is never held back.
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	petal_storm = 1.0
+	#How often a sea of clouds comes, against how often it was made to: 0 never, 1 as made, 2 twice as readily. One started by command is never held back.
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	sea_of_clouds = 1.0
+	#How often a tsunami comes, against how often it was made to: 0 never, 1 as made, 2 twice as readily. One started by command is never held back.
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	tsunami = 1.0
+	#How often a rogue set comes, against how often it was made to: 0 never, 1 as made, 2 twice as readily. One started by command is never held back.
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	rogue_set = 1.0
+
+[storm_damage]
+	#How fast hail wears a sail that is set under it, against how fast it was made to. Furled sails and sails under a roof take none. 0 and hail leaves sails alone.
+	# Default: 1.0
+	# Range: 0.0 ~ 5.0
+	hailSailWear = 1.0
+	#Hard mode: a strong gale, a hurricane or a tornado tears the outer blocks off a ship, and seas breaking over her deck smash what stands on it, weakest first (glass, wool, fences and doors, then planks, in the worst storms stone). Over a long storm that can hole her and sink her. Chests, machines and anything that stands through events are spared. Needs the mobGriefing game rule.
+	stormsBreakShips = false
+	#How much a storm breaks a ship when that is on, against how much it was made to: blocks a second.
+	# Default: 1.0
+	# Range: 0.1 ~ 5.0
+	stormShipDamage = 1.0
+
+[altitude]
+	#How much colder the air gets for every hundred blocks of height [degrees C]. 8.5 as made: freezing some two hundred blocks over a temperate sea. Lower for a world with very tall terrain (2 keeps a plain at y 500 mild); 0 and height makes no difference.
+	# Default: 8.5
+	# Range: 0.0 ~ 50.0
+	altitudeCoolingPer100Blocks = 8.5
+	#Blocks over the sea below which height does not cool the air at all. Set it to where a tall world's ordinary ground lies, and only its mountains are colder.
+	# Default: 0.0
+	# Range: 0.0 ~ 4000.0
+	altitudeCoolingStartsAt = 0.0
+	#The most that height ever cools the air by [degrees C], however high. 300 is as good as no limit; 20 keeps the highest peak no more than twenty degrees colder than the sea.
+	# Default: 300.0
+	# Range: 0.0 ~ 300.0
+	altitudeCoolingMost = 300.0
+
+[dimensions]
+	#The air of other dimensions, for worlds that aren't the Overworld's kind of place: a moon with no air, a planet whose thin air blows fast and pushes at nothing. Entries are parted by semicolons, each 'dimension = key:value, key:value', and a * in the dimension's name stands for anything. Keys: air (none, thin, thick or normal: a ready-made set), wind_speed and wind_force (times the Overworld's; the force is how hard a wind of the same speed pushes), weather and seasons (true or false), temperature (a fixed reading, degrees C) and temperature_offset. For example 'mymod:moon = air:none; mymod:*_orbit = air:none; mymod:mars = wind_speed:1.6, wind_force:0.017, weather:false'. Data packs can say the same in data/<namespace>/aeronauticswinds/dimension_air/<name>.json, which is how the mod knows Create: Northstar's and Ad Astra's worlds already; what is written here wins. '/atmospherics info' tells what is in force where you stand.
+	dimensionAir = ""
+
+[masts]
+	#A mast carrying more sail than it will stand in the wind there is creaks, its crew is warned, and held there it breaks a third of the way up and everything above comes down. A thicker mast (2x2, 3x3) and stays and shrouds led from it to each quarter bear far more. Off, no mast ever breaks.
+	mastsCanSnap = true
+	#How much every mast will stand, against how much it was made to. 2 and a mast bears twice the sail in the same wind; 0.5 half.
+	# Default: 1.0
+	# Range: 0.1 ~ 20.0
+	mastStrength = 1.0
+	#Seconds a mast stands twice the load it can bear before it breaks. A tenth over takes ten times as long, so a gust is no danger and a held overload is.
+	# Default: 6.0
+	# Range: 1.0 ~ 120.0
+	mastSnapSeconds = 6.0
+
+[ship_handling]
+	#How fast an anchor's chain runs out and comes in, against how fast it was made to: let go, cranked by hand and wound by a shaft alike.
+	# Default: 1.0
+	# Range: 0.25 ~ 4.0
+	anchorChainSpeed = 1.0
+	#How hard a dug-in anchor holds a ship, against how hard it was made to. Lower and a gale drags her anchor sooner; higher and she rides out more on less chain.
+	# Default: 1.0
+	# Range: 0.25 ~ 4.0
+	anchorHoldStrength = 1.0
+	#How fast the sea comes in through an opening below a hull's waterline, against how fast it was made to. 0 and a holed hull never floods.
+	# Default: 1.0
+	# Range: 0.0 ~ 4.0
+	hullFloodRate = 1.0
+	#How fast a flooded hull empties once her openings are out of the water or stopped, against how fast it was made to.
+	# Default: 1.0
+	# Range: 0.0 ~ 8.0
+	hullBailRate = 1.0
+	#How fast ballast tanks fill and empty, against how fast they were made to.
+	# Default: 1.0
+	# Range: 0.25 ~ 4.0
+	ballastFlowRate = 1.0
+	#How hard the water checks a ship that is being thrown over fast (the brake that stops a hull flipping end over end off a wave). 0 leaves her to tumble; higher is steadier and less lively.
+	# Default: 1.0
+	# Range: 0.0 ~ 3.0
+	capsizeBrake = 1.0
+	#How hard the water checks a hull bobbing up and down, against how hard it was made to. Lower and she bounces on a sea; higher and she sits heavy in it.
+	# Default: 1.0
+	# Range: 0.25 ~ 3.0
+	heaveDamping = 1.0

@@ -1,0 +1,6 @@
+[
+  {"version":1},
+  {"ingredient":{"id":"nomansland:mashed_potatoes_with_mushrooms"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"soulscraft_tarnished_legacy:night_cavalry_insignia"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"soulscraft_tarnished_legacy:night_rider_helmet"},"type":"item_stack","bookmarkType":"INGREDIENT"}
+]

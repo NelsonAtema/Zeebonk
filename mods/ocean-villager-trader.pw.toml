@@ -1,0 +1,13 @@
+name = "Ocean Villager Trader"
+filename = "oceanvillagertrader-2.1.0-neoforge-1.21.1.jar"
+side = "both"
+
+[download]
+hash = "e073cfe0a5f5b616bb18896f81cd3bde756abc279178bc73a3383ecea20d5ac2fe894feee690fa4f61aa2438fdaac241bb4d43ed6cfa893325f21d7727718fd0"
+hash-format = "sha512"
+mode = "url"
+url = "https://cdn.modrinth.com/data/Ambs9VDJ/versions/mFaLh2HT/oceanvillagertrader-2.1.0-neoforge-1.21.1.jar"
+
+[update.modrinth]
+mod-id = "Ambs9VDJ"
+version = "mFaLh2HT"

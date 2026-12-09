@@ -1,0 +1,13 @@
+name = "Ocean Mermaid Statue"
+filename = "ocean_mermaid_statue-1.0.0-neoforge-1.21.1.jar"
+side = "both"
+
+[download]
+hash = "0d2bcfc91fc5c3b30756a7ffe81a88d38109e13394b76f8a08d0912b1c0b4a281a114001acdc7971618ccb1ec262160ea3baae82505cc8c69ac8e2d2c7c76366"
+hash-format = "sha512"
+mode = "url"
+url = "https://cdn.modrinth.com/data/n7rY4aAn/versions/eGoWQttk/ocean_mermaid_statue-1.0.0-neoforge-1.21.1.jar"
+
+[update.modrinth]
+mod-id = "n7rY4aAn"
+version = "eGoWQttk"

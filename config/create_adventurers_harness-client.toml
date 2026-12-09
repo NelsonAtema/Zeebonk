@@ -1,0 +1,9 @@
+[looks]
+	#Menus (Harness Inventory, Radial Menu, settings, guide, HUD) take Create's brass colors while you wear
+	#an Andesite or Brass Harness, or a Netherite or Warrior's Harness with a Backtank in it.
+	createMenuColours = true
+	#Draw the Backtank in a harness's Tank slot on the wearer's back.
+	showTankOnHarness = true
+	#A Warrior's Harness holding a Netherite Backtank looks like Create's Netherite Backtank armor
+	#(with the Nether Star core). Off: it keeps the Warrior's own look.
+	warriorEncasedLook = true

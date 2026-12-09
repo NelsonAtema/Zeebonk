@@ -1,0 +1,14 @@
+[
+  {
+    "dimension": "minecraft:overworld",
+    "hostile": true,
+    "maxspawndist": 1000,
+    "minheight": 30,
+    "result": "deny"
+  },
+  {
+    "dimension": "minecraft:overworld",
+    "mob": ["minecraft:creeper", "minecraft:phantom"],
+    "result": "deny"
+  }
+]

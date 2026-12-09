@@ -1,0 +1,13 @@
+name = "Hybrid Aquatic + Starcatcher Compatibility"
+filename = "hybrid_aquatic_starcatcher_compat-0.6.5.jar"
+side = "both"
+
+[download]
+hash = "1e74869e7541ba89dad2b5e6de98e9174ad01894b86dedeff3c1b130da06f7c562f2dafb654872e315603d151775ef736beb87f3b7847369cccb74fd23fa85e5"
+hash-format = "sha512"
+mode = "url"
+url = "https://cdn.modrinth.com/data/onrvj8TH/versions/TnI5dOlG/hybrid_aquatic_starcatcher_compat-0.6.5.jar"
+
+[update.modrinth]
+mod-id = "onrvj8TH"
+version = "TnI5dOlG"

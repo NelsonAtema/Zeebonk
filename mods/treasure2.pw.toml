@@ -1,0 +1,13 @@
+name = "Treasure2"
+filename = "treasure2-neoforge-1.21.1-5.2.0.jar"
+side = "both"
+
+[download]
+hash = "1f0a10a9f5c648e1e34d517420fae6cedebc30c250f74e8498589bd335c3428dc3ba15103cf98bbef92068dd3bd56b3db166f3ab364f1d6d288966b02de77eb3"
+hash-format = "sha512"
+mode = "url"
+url = "https://cdn.modrinth.com/data/kJtaoypK/versions/r8tV9hRc/treasure2-neoforge-1.21.1-5.2.0.jar"
+
+[update.modrinth]
+mod-id = "kJtaoypK"
+version = "r8tV9hRc"

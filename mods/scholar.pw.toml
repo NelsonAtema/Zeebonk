@@ -1,0 +1,13 @@
+name = "Scholar"
+filename = "scholar-neoforge-1.21.1-1.2.10.jar"
+side = "both"
+
+[download]
+hash = "f8d53a31d3c455b3279c42e403b7389e2f25a9937c04ddae2cf7d170f764595714140a1dc0a9a3e84b1b8606fb93491ae57304238433b618e834c1b7950f549f"
+hash-format = "sha512"
+mode = "url"
+url = "https://cdn.modrinth.com/data/fX4dIQCo/versions/ZIsoNOTJ/scholar-neoforge-1.21.1-1.2.10.jar"
+
+[update.modrinth]
+mod-id = "fX4dIQCo"
+version = "ZIsoNOTJ"

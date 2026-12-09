@@ -1,0 +1,190 @@
+["Treasures of the dead - Common Config!"]
+	#For big adventures you can set this parameter however you want.
+	# Default: 16
+	# Range: 6 ~ 128
+	randomAdventureItemDistanceInChunks = 16
+	#(For servers) Use the ready-made captain names for "en_us" or "ru_ru". OR, write "custom" and create your own captain names
+	captain_names_lang = "en_us"
+	#The damage depends on the distance from the center of the bomb explosion to the entity. The maximum damage is achieved in the very center.
+	# Default: 15.0
+	# Range: 0.0 ~ 1024.0
+	blunderBombAOEMaxDamage = 15.0
+	#Damage when the entity is hit directly. This is NOT additional damage! Please note that the highest damage is selected and dealt between AOE and on hit (by minecraft)
+	# Default: 15.0
+	# Range: 0.0 ~ 1024.0
+	blunderBombOnEntityHitDamage = 15.0
+	#Player Damage Modifier. Affects on all levels of difficulty
+	# Default: 0.5
+	# Range: 0.0 ~ 1024.0
+	blunderBombPlayerGetDamageMultiplier = 0.5
+	# Default: 10
+	# Range: 0 ~ 128
+	blunderBombCooldownTicks = 10
+
+	["Treasures of the dead - Common Config!"."Mobs stats"]
+		# Default: 26.0
+		# Range: 1.0 ~ 1024.0
+		pirateSkeletonHealth = 26.0
+		# Default: 3.0
+		# Range: 0.0 ~ 1024.0
+		pirateSkeletonDamage = 3.0
+		# Default: 70.0
+		# Range: 1.0 ~ 1024.0
+		captainSkeletonHealth = 70.0
+		# Default: 4.0
+		# Range: 0.0 ~ 1024.0
+		captainSkeletonDamage = 4.0
+		# Default: 26.0
+		# Range: 1.0 ~ 1024.0
+		bloomingSkeletonHealth = 26.0
+		# Default: 3.0
+		# Range: 0.0 ~ 1024.0
+		bloomingSkeletonDamage = 3.0
+		# Default: 70.0
+		# Range: 1.0 ~ 1024.0
+		captainBloomingSkeletonHealth = 70.0
+		# Default: 4.0
+		# Range: 0.0 ~ 1024.0
+		captainBloomingSkeletonDamage = 4.0
+		# Default: 22.0
+		# Range: 1.0 ~ 1024.0
+		shadowSkeletonHealth = 22.0
+		# Default: 4.5
+		# Range: 0.0 ~ 1024.0
+		shadowSkeletonDamage = 4.5
+		# Default: 60.0
+		# Range: 1.0 ~ 1024.0
+		captainShadowSkeletonHealth = 60.0
+		# Default: 5.5
+		# Range: 0.0 ~ 1024.0
+		captainShadowSkeletonDamage = 5.5
+		# Default: 26.0
+		# Range: 1.0 ~ 1024.0
+		goldenSkeletonHealth = 26.0
+		# Default: 3.0
+		# Range: 0.0 ~ 1024.0
+		goldenSkeletonDamage = 3.0
+		# Default: 70.0
+		# Range: 1.0 ~ 1024.0
+		captainGoldenSkeletonHealth = 70.0
+		# Default: 4.0
+		# Range: 0.0 ~ 1024.0
+		captainGoldenSkeletonDamage = 4.0
+
+		["Treasures of the dead - Common Config!"."Daggers characteristics"."Iron Dagger"]
+			# Default: 3.75
+			# Range: 0.0 ~ 128.0
+			ironDaggerDamageModifier = 3.75
+			# Default: 0.095
+			# Range: -1.0 ~ 128.0
+			ironDaggerBreakChance = 0.095
+			# Default: 48
+			# Range: 1 ~ 128
+			ironDaggerMaxStackSize = 48
+			# Default: 15
+			# Range: 1 ~ 128
+			ironDaggerMaxChargeTimeTicks = 15
+			# Default: 5
+			# Range: 0 ~ 128
+			ironDaggerCooldownTicks = 5
+			# Default: 0.125
+			# Range: 0.0 ~ 128.0
+			ironDaggerMinSpeed = 0.125
+			# Default: 2.5
+			# Range: 0.0 ~ 128.0
+			ironDaggerMaxSpeed = 2.5
+
+		["Treasures of the dead - Common Config!"."Daggers characteristics"."Golden Dagger"]
+			# Default: 2.6
+			# Range: 0.0 ~ 128.0
+			goldenDaggerDamageModifier = 2.6
+			# Default: 0.12
+			# Range: -1.0 ~ 128.0
+			goldenDaggerBreakChance = 0.12
+			# Default: 64
+			# Range: 1 ~ 128
+			goldenDaggerMaxStackSize = 64
+			# Default: 12
+			# Range: 1 ~ 128
+			goldenDaggerMaxChargeTimeTicks = 12
+			# Default: 2
+			# Range: 0 ~ 128
+			goldenDaggerCooldownTicks = 2
+			# Default: 0.25
+			# Range: 0.0 ~ 128.0
+			goldenDaggerMinSpeed = 0.25
+			# Default: 3.0
+			# Range: 0.0 ~ 128.0
+			goldenDaggerMaxSpeed = 3.0
+
+		["Treasures of the dead - Common Config!"."Daggers characteristics"."Diamond Dagger"]
+			# Default: 8.75
+			# Range: 0.0 ~ 128.0
+			diamondDaggerDamageModifier = 8.75
+			# Default: 0.03
+			# Range: -1.0 ~ 128.0
+			diamondDaggerBreakChance = 0.03
+			# Default: 24
+			# Range: 1 ~ 128
+			diamondDaggerMaxStackSize = 24
+			# Default: 20
+			# Range: 1 ~ 128
+			diamondDaggerMaxChargeTimeTicks = 20
+			# Default: 14
+			# Range: 0 ~ 128
+			diamondDaggerCooldownTicks = 14
+			# Default: 0.125
+			# Range: 0.0 ~ 128.0
+			diamondDaggerMinSpeed = 0.125
+			# Default: 2.5
+			# Range: 0.0 ~ 128.0
+			diamondDaggerMaxSpeed = 2.5
+
+		["Treasures of the dead - Common Config!"."Daggers characteristics"."Netherite Dagger"]
+			# Default: 11.5
+			# Range: 0.0 ~ 128.0
+			netheriteDaggerDamageModifier = 11.5
+			# Default: 0.02
+			# Range: -1.0 ~ 128.0
+			netheriteDaggerBreakChance = 0.02
+			# Default: 12
+			# Range: 1 ~ 128
+			netheriteDaggerMaxStackSize = 12
+			# Default: 26
+			# Range: 1 ~ 128
+			netheriteDaggerMaxChargeTimeTicks = 26
+			# Default: 20
+			# Range: 0 ~ 128
+			netheriteDaggerCooldownTicks = 20
+			# Default: 0.125
+			# Range: 0.0 ~ 128.0
+			netheriteDaggerMinSpeed = 0.125
+			# Default: 2.5
+			# Range: 0.0 ~ 128.0
+			netheriteDaggerMaxSpeed = 2.5
+
+	["Treasures of the dead - Common Config!"."Cutlass settings"]
+		# Default: 30
+		# Range: 0 ~ 128
+		cutlassDashCooldownTicks = 30
+		# Default: 70
+		# Range: 0 ~ 128
+		cutlassBlockCooldownTicks = 70
+		# Default: 0.775
+		# Range: 0.0 ~ 4.0
+		cutlassDashPower = 0.775
+		# Default: 0.275
+		# Range: 0.0 ~ 4.0
+		cutlassDashMultiplier = 0.275
+		# Default: 1.0
+		# Range: 0.0 ~ 4.0
+		cutlassBlockKnockbackDefenderPower = 1.0
+		# Default: 0.375
+		# Range: 0.0 ~ 4.0
+		cutlassBlockKnockbackDefenderVerticalPower = 0.375
+		# Default: 0.75
+		# Range: 0.0 ~ 4.0
+		cutlassBlockKnockbackAttackerPower = 0.75
+		# Default: 0.325
+		# Range: 0.0 ~ 4.0
+		cutlassBlockKnockbackAttackerVerticalPower = 0.325

@@ -1,0 +1,13 @@
+name = "Survival Island"
+filename = "survivalisland-forge-0.3.1.jar"
+side = "both"
+
+[download]
+hash = "a2ac915c17089a325f5bf886315261af21734e587f6448141ce9c6332fcead833b03b2d7ccf89241cde3ca40aab4c14694c547fd8cf79adf2b7ec7177ee1f3e8"
+hash-format = "sha512"
+mode = "url"
+url = "https://cdn.modrinth.com/data/PCWdPYQ6/versions/VGksh7ED/survivalisland-forge-0.3.1.jar"
+
+[update.modrinth]
+mod-id = "PCWdPYQ6"
+version = "VGksh7ED"

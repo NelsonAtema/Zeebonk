@@ -1,0 +1,70 @@
+#"Area Difficulty" HUD element (Dynamic Difficulty)
+[area_difficulty]
+	#Screen anchor the element is positioned relative to
+	#Allowed Values: TOP_LEFT, TOP_CENTER, TOP_RIGHT, CENTER_LEFT, CENTER, CENTER_RIGHT, BOTTOM_LEFT, BOTTOM_CENTER, BOTTOM_RIGHT
+	anchor = "TOP_LEFT"
+	#Horizontal offset from the anchor in GUI pixels (positive = right)
+	# Default: 4
+	# Range: -10000 ~ 10000
+	offsetX = 5
+	#Vertical offset from the anchor in GUI pixels (positive = down)
+	# Default: 4
+	# Range: -10000 ~ 10000
+	offsetY = 139
+	#Scale of the element
+	# Default: 1.0
+	# Range: 0.25 ~ 4.0
+	scale = 1.0
+	#Whether the element is shown
+	visible = true
+	#Draw the semi-transparent background behind the text
+	showBackground = true
+	#Frame around the text, tinted with the difficulty color (white if coloring is disabled)
+	#NONE, SIMPLE (flat outline), TOOLTIP (vanilla tooltip look), BEVEL (button / panel look),
+	#ORNATE (advancement frame look), PANEL (pixel art panel with an inset text field)
+	#Allowed Values: NONE, SIMPLE, TOOLTIP, BEVEL, ORNATE, PANEL
+	frameStyle = "NONE"
+	#Color the text by difficulty level (green = easy, red = hard)
+	colorByDifficulty = true
+	#Level that gets the hardest color, higher levels keep it
+	# Default: 80
+	# Range: 2 ~ 10000
+	colorMaxLevel = 80
+	#Show the structure and biome bonus next to the area level
+	showBonuses = true
+
+#"Dungeon Difficulty" HUD element (Dungeon Difficulty), only shown inside a difficulty zone
+[dungeon_difficulty]
+	#Screen anchor the element is positioned relative to
+	#Allowed Values: TOP_LEFT, TOP_CENTER, TOP_RIGHT, CENTER_LEFT, CENTER, CENTER_RIGHT, BOTTOM_LEFT, BOTTOM_CENTER, BOTTOM_RIGHT
+	anchor = "CENTER_LEFT"
+	#Horizontal offset from the anchor in GUI pixels (positive = right)
+	# Default: 4
+	# Range: -10000 ~ 10000
+	offsetX = 7
+	#Vertical offset from the anchor in GUI pixels (positive = down)
+	# Default: 21
+	# Range: -10000 ~ 10000
+	offsetY = -63
+	#Scale of the element
+	# Default: 1.0
+	# Range: 0.25 ~ 4.0
+	scale = 1.0
+	#Whether the element is shown
+	visible = true
+	#Draw the semi-transparent background behind the text
+	showBackground = true
+	#Frame around the text, tinted with the difficulty color (white if coloring is disabled)
+	#NONE, SIMPLE (flat outline), TOOLTIP (vanilla tooltip look), BEVEL (button / panel look),
+	#ORNATE (advancement frame look), PANEL (pixel art panel with an inset text field)
+	#Allowed Values: NONE, SIMPLE, TOOLTIP, BEVEL, ORNATE, PANEL
+	frameStyle = "NONE"
+	#Color the text by difficulty level (green = easy, red = hard)
+	colorByDifficulty = true
+	#Level that gets the hardest color, higher levels keep it
+	# Default: 6
+	# Range: 2 ~ 10000
+	colorMaxLevel = 6
+	#Zone types without danger (settlements, ruins ...), shown in green without a level.
+	#Use the last part of the type translation key, e.g. "settlement" for "difficulty.type.settlement"
+	safeTypes = ["settlement", "ruins"]

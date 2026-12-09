@@ -1,0 +1,4 @@
+[
+  {"version":2},
+  {"ingredient":{"id":"minecraft:paper","components":"{\"minecraft:item_name\":\u0027{\"translate\":\"islandstructures.deeprail.note.vague.name\"}\u0027,\"minecraft:lore\":[\u0027{\"color\":\"gray\",\"italic\":true,\"translate\":\"islandstructures.deeprail.note.vague.1\"}\u0027,\u0027{\"color\":\"gray\",\"italic\":true,\"translate\":\"islandstructures.deeprail.note.vague.2\"}\u0027]}"},"type":"item_stack","bookmarkType":"INGREDIENT"}
+]

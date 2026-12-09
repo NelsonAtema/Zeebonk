@@ -1,0 +1,13 @@
+name = "Brick & Mortar"
+filename = "brick_and_mortar-neoforge-1.21.1-1.3.1.jar"
+side = "both"
+
+[download]
+hash = "e688821f5b306b0792270cd2e8c6cf1657ae5b054f2d0e2e42d2dcae63d18c7b0976c0cdf7edf80f649dd57e3c0944190d9528f5159c6aaa0f16f390bd2b4f81"
+hash-format = "sha512"
+mode = "url"
+url = "https://cdn.modrinth.com/data/ntRJD9NS/versions/8wAguQz5/brick_and_mortar-neoforge-1.21.1-1.3.1.jar"
+
+[update.modrinth]
+mod-id = "ntRJD9NS"
+version = "8wAguQz5"

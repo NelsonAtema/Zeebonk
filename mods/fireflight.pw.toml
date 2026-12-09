@@ -1,0 +1,13 @@
+name = "Fireflight"
+filename = "fireflight-neoforge-1.21.1-1.0.0.jar"
+side = "both"
+
+[download]
+hash = "fbae6bfb19b6aa2d4e30332f468f92cc5795e85e5cccbb567f5fe7fa205b7234dd735627f23f6cef0280058aadcd53b0156575910f2ad8ef18a63dc91e05381e"
+hash-format = "sha512"
+mode = "url"
+url = "https://cdn.modrinth.com/data/1OU4ncvu/versions/Be8qMjF6/fireflight-neoforge-1.21.1-1.0.0.jar"
+
+[update.modrinth]
+mod-id = "1OU4ncvu"
+version = "Be8qMjF6"

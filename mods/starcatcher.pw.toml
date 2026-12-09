@@ -1,0 +1,13 @@
+name = "Starcatcher"
+filename = "starcatcher-4.2-NEOFORGE-1.21.1.jar"
+side = "both"
+
+[download]
+hash = "6e27c8bf5a6cc04e36c399d57a152327c0ba757a5dc84ca7f489a2147695902323dcfe9110ee83345e41c05c5ee4257841cce279c8698e00e9aaf0e068c8ce1c"
+hash-format = "sha512"
+mode = "url"
+url = "https://cdn.modrinth.com/data/h2jXvxNR/versions/9LV9ULJi/starcatcher-4.2-NEOFORGE-1.21.1.jar"
+
+[update.modrinth]
+mod-id = "h2jXvxNR"
+version = "9LV9ULJi"

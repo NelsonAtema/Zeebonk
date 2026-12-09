@@ -1,0 +1,13 @@
+name = "Item Descriptions"
+filename = "item_descriptions-2.8.0+1.21.1-neoforge.jar"
+side = "both"
+
+[download]
+hash = "395b5b1fdde9b0c2b02322118aae01f901dca624014db64c093e7d6fcada351a73d8c5039af202db3baf3e334a7d997991dad5acede8f30c26c8533aa68461b9"
+hash-format = "sha512"
+mode = "url"
+url = "https://cdn.modrinth.com/data/UaizcMKP/versions/OrkSfQ0u/item_descriptions-2.8.0%2B1.21.1-neoforge.jar"
+
+[update.modrinth]
+mod-id = "UaizcMKP"
+version = "OrkSfQ0u"
