@@ -6,7 +6,7 @@
 	#working with shader packs, Fast/Fancy clouds and resource packs. SMOOTH: this mod's
 	#soft volumetric sheet (not drawn while a shader pack is active).
 	#Allowed Values: VANILLA, SMOOTH
-	cloudStyle = "SMOOTH"
+	cloudStyle = "VANILLA"
 	#Stop rendering Aeronautics clouds above this camera Y; useful for space gameplay.
 	# Default: 512.0
 	# Range: 192.0 ~ 100000.0

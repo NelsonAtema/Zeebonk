@@ -30,7 +30,7 @@ hash = "edea082f1cc16fd1ceff50c9a7166ae98e8e1239346a47b157d5055355542af7"
 
 [[files]]
 file = "config/aeronauticswinds-client.toml"
-hash = "d6c43a6ae2fcd9396fb9144d04a71e349fed614f774b1aea30cfc7aa0c5c068d"
+hash = "a5ad8f8e5f6b72ffb416d9cd73b1c952cb425fa16eaf5a673a689b691db4e7f3"
 
 [[files]]
 file = "config/aeronauticswinds-client.toml.before-lso"
