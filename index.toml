@@ -662,7 +662,7 @@ hash = "04bb6d8a49b34188b987742c980ffa641574f98c363e735059c54fa7d085ec3e"
 
 [[files]]
 file = "config/fabric/indigo-renderer.properties"
-hash = "3b81f85e7afa0a100eae863a8e01fc13ab0fc31eeb44cfc3adb654ee40923731"
+hash = "8815a74d920dd5e6a2dbfa129131edeb19d808708eec86a100ac881d5cae4ffd"
 
 [[files]]
 file = "config/fancytabsections-client.toml"
@@ -878,7 +878,7 @@ hash = "4d3264b58c502afaeca3f44e8d2db0843c54b8ba957afd21a2d450fe10dafefb"
 
 [[files]]
 file = "config/iris.properties"
-hash = "862593e06d9824333eb97d59d003634637b8f32615ceb81222717b9720450162"
+hash = "8bc6a9914c3d09ad2bb7db3eb47de4c4a955de5d56039e2118243f8dbd52ab7a"
 
 [[files]]
 file = "config/irons_artifice-client.toml"
@@ -2238,7 +2238,7 @@ metafile = true
 
 [[files]]
 file = "mods/islandstructures-1.0.0.jar"
-hash = "c30dc32b5813a5725338245a47e89190674db3e313ca0eb69afe6b97388f26d3"
+hash = "f3eeac8c7c862b5a54df29f324e32a80dea03cc8be6e70f3bf404f339fbb24c6"
 
 [[files]]
 file = "mods/item-descriptions.pw.toml"
