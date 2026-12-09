@@ -662,7 +662,7 @@ hash = "04bb6d8a49b34188b987742c980ffa641574f98c363e735059c54fa7d085ec3e"
 
 [[files]]
 file = "config/fabric/indigo-renderer.properties"
-hash = "8815a74d920dd5e6a2dbfa129131edeb19d808708eec86a100ac881d5cae4ffd"
+hash = "092ec8f25693d22b20f51f436ac8a77d391e440d3b268b919e16c8a8c7890282"
 
 [[files]]
 file = "config/fancytabsections-client.toml"
@@ -710,7 +710,7 @@ hash = "a9329c60f1d78439442731ebf9d2b0ea114cdb9573234bc77fd626947e48ce72"
 
 [[files]]
 file = "config/flywheel-client.toml"
-hash = "4ae4bcb313f7215d1466a36e008e0f20805c98e1aa5b46b154a81dbfdb098e9d"
+hash = "74e45b09c28287f2c1bcf9ba833e21a3c394b65fca7608226a4f9ebd8f667d1d"
 
 [[files]]
 file = "config/fml.toml"
