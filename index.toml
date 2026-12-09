@@ -662,7 +662,7 @@ hash = "04bb6d8a49b34188b987742c980ffa641574f98c363e735059c54fa7d085ec3e"
 
 [[files]]
 file = "config/fabric/indigo-renderer.properties"
-hash = "092ec8f25693d22b20f51f436ac8a77d391e440d3b268b919e16c8a8c7890282"
+hash = "1c2f35a4216b377b8a0f98988429ebc119e2d53f18f762e9e30165c7cc23c76d"
 
 [[files]]
 file = "config/fancytabsections-client.toml"
@@ -1014,7 +1014,7 @@ hash = "db02c31a56cde14c34284e2cf292ba22f24bc7bd9008ef2d946cbb6c8601c1b3"
 
 [[files]]
 file = "config/jei/world/server/Minecraft Server (zeebonk_modded_fun)/lookupHistory.json"
-hash = "141e11ba1b73fff992c1f25936c487aed584c4e64418fa110233853b9afec428"
+hash = "bfeb732fc083f55b62f669389c47af382522cc4d9ae52ebdc3857388021c4640"
 
 [[files]]
 file = "config/jeresources-common.toml"
@@ -2234,7 +2234,7 @@ metafile = true
 
 [[files]]
 file = "mods/islandstructures-1.0.0.jar"
-hash = "4df1aa9f30515d3bb571dde4ca6b4bbee542c3d48a9d18fb96a20f098b4aedbd"
+hash = "85edf47fb2ab2b0cb51aaec4418ede189c211f7e33ea143f4cb678c22ef75558"
 
 [[files]]
 file = "mods/item-descriptions.pw.toml"
