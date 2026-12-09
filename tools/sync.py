@@ -14,10 +14,11 @@ PACKWIZ = os.path.expanduser(r"~\go\bin\packwiz.exe")
 CONTENT = ["mods", "resourcepacks", "shaderpacks"]
 COPIED = ["config", "defaultconfigs"]
 # never shipped: other people's caches and dumps, and files with generated secrets
-# and personal ones: voice chat's microphone, sensitivity and per-player volumes, and the shader choice (Iris) stay
+# and personal ones: voice chat's microphone, sensitivity and per-player volumes, the shader choice (Iris) and JEI's bookmarks stay
 # each player's own
 SKIP = re.compile(r"(^|/)(spark|backups?|logs?|cache)(/|$)|\.(hprof|log|bak|old)$|resourceful-config-web\.json$"
                   r"|^iris\.properties$"
+                  r"|^jei/world/"  # JEI's bookmarks and lookup history, per world and server
                   r"|(^|/)voicechat/(voicechat-client\.properties|player-volumes\.properties|category-volumes\.properties|username-cache\.json)$", re.I)
 MAX_CONFIG_FILE = 2 * 1024 * 1024
 

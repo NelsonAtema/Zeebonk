@@ -973,50 +973,6 @@ file = "config/jei/server/world/default/jei-server.ini"
 hash = "d143422ba3144d592e3627874cec2d980f4ce0e3c776bdbd109919dde3c5f4c2"
 
 [[files]]
-file = "config/jei/world/local/New World (1)/lookupHistory.json"
-hash = "e9bdf64fdfa4266749db8a0e4e38ed10b8df5b2678244d9424227b68dba904f3"
-
-[[files]]
-file = "config/jei/world/local/New World (2)/lookupHistory.json"
-hash = "1e4128b22947594622b3598cabd5d13cd144681aaa87a55d4877d964f6e2a1b1"
-
-[[files]]
-file = "config/jei/world/local/New World (3)/lookupHistory.json"
-hash = "7ca2d62a2e15f1084213ce0809530d25c5a427c66ca02f7acdcd07237a543ce0"
-
-[[files]]
-file = "config/jei/world/local/New World (4)/lookupHistory.json"
-hash = "fdc3b29cbbfec359651f5d385a0144b5e169d2e9e6bf42136f7055c29dc34e93"
-
-[[files]]
-file = "config/jei/world/local/New World (5)/lookupHistory.json"
-hash = "32fb48299feb4042780d1fc3e14eeedbf88266bf8c4313081c0721d74a2e34ed"
-
-[[files]]
-file = "config/jei/world/local/New World (8)/lookupHistory.json"
-hash = "2112d2d149f6924d5450f72780c73b68fe9d775508233b4cbe46c48aa9630d84"
-
-[[files]]
-file = "config/jei/world/local/New World/lookupHistory.json"
-hash = "eb8eb0489a5bb8af25d40db1ddcb782ea6bcc7212e7686ba5995ef28a492e357"
-
-[[files]]
-file = "config/jei/world/server/A Minecraft Server (LAN connection)/bookmarks.json"
-hash = "b4174dc6e985aa90be5002c14e94b956d8d586683c44b7b6710c44d08fb13648"
-
-[[files]]
-file = "config/jei/world/server/A Minecraft Server (LAN connection)/lookupHistory.json"
-hash = "6c8b546905a869e0f253c91c599d328fdc2e0d9a0a3ded2e142d1b3af5e8b4f9"
-
-[[files]]
-file = "config/jei/world/server/Minecraft Server (zeebonk_modded_fun)/bookmarks.json"
-hash = "db02c31a56cde14c34284e2cf292ba22f24bc7bd9008ef2d946cbb6c8601c1b3"
-
-[[files]]
-file = "config/jei/world/server/Minecraft Server (zeebonk_modded_fun)/lookupHistory.json"
-hash = "bfeb732fc083f55b62f669389c47af382522cc4d9ae52ebdc3857388021c4640"
-
-[[files]]
 file = "config/jeresources-common.toml"
 hash = "99cb20d7cd33b3b8cbf747fb026a02f11cec5d14463bd0e6cfa68f37526430f5"
 
