@@ -877,10 +877,6 @@ file = "config/iris-excluded.json"
 hash = "4d3264b58c502afaeca3f44e8d2db0843c54b8ba957afd21a2d450fe10dafefb"
 
 [[files]]
-file = "config/iris.properties"
-hash = "8bc6a9914c3d09ad2bb7db3eb47de4c4a955de5d56039e2118243f8dbd52ab7a"
-
-[[files]]
 file = "config/irons_artifice-client.toml"
 hash = "90183b6f1cf7f48e119e82ab297ce6eddfc3193987e6a39cfc095fd780a9f96d"
 
