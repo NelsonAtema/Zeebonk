@@ -662,7 +662,7 @@ hash = "04bb6d8a49b34188b987742c980ffa641574f98c363e735059c54fa7d085ec3e"
 
 [[files]]
 file = "config/fabric/indigo-renderer.properties"
-hash = "d085f89f1a4e6d7fb5b9e58fad07af5f06f1cb97624e0e0938114b4b38bcae4d"
+hash = "3b81f85e7afa0a100eae863a8e01fc13ab0fc31eeb44cfc3adb654ee40923731"
 
 [[files]]
 file = "config/fancytabsections-client.toml"
@@ -878,7 +878,7 @@ hash = "4d3264b58c502afaeca3f44e8d2db0843c54b8ba957afd21a2d450fe10dafefb"
 
 [[files]]
 file = "config/iris.properties"
-hash = "b9fac716e62118413e49722199fa0935808ddb04393aaf7eae305d30415cea79"
+hash = "862593e06d9824333eb97d59d003634637b8f32615ceb81222717b9720450162"
 
 [[files]]
 file = "config/irons_artifice-client.toml"
@@ -1637,24 +1637,8 @@ file = "config/vinery-common.toml"
 hash = "1af52fc7d463e3763763acac682490be99a155d81b2d3b3e480a689750e89287"
 
 [[files]]
-file = "config/voicechat/category-volumes.properties"
-hash = "94c1c4f70e5b995fbd71e86d4fa646030437fecae0685875b560a55fbd0d0e56"
-
-[[files]]
-file = "config/voicechat/player-volumes.properties"
-hash = "0332261861a5ace96f503e85b0d48a8df74ea6c2f3545cd229543a6afb55ad96"
-
-[[files]]
 file = "config/voicechat/translations.properties"
 hash = "693643b1d393cbb3ea7f062afc4474fcd66e4036c4f8d7c056434979cbf512d1"
-
-[[files]]
-file = "config/voicechat/username-cache.json"
-hash = "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
-
-[[files]]
-file = "config/voicechat/voicechat-client.properties"
-hash = "f24dc02cb91178d5fd3892368f5cc9cefdfd607bc1b43b9449d6608f08fcffd0"
 
 [[files]]
 file = "config/voicechat/voicechat-server.properties"

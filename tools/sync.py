@@ -14,7 +14,9 @@ PACKWIZ = os.path.expanduser(r"~\go\bin\packwiz.exe")
 CONTENT = ["mods", "resourcepacks", "shaderpacks"]
 COPIED = ["config", "defaultconfigs"]
 # never shipped: other people's caches and dumps, and files with generated secrets
-SKIP = re.compile(r"(^|/)(spark|backups?|logs?|cache)(/|$)|\.(hprof|log|bak|old)$|resourceful-config-web\.json$", re.I)
+# and personal ones: voice chat's microphone, sensitivity and per-player volumes stay each player's own
+SKIP = re.compile(r"(^|/)(spark|backups?|logs?|cache)(/|$)|\.(hprof|log|bak|old)$|resourceful-config-web\.json$"
+                  r"|(^|/)voicechat/(voicechat-client\.properties|player-volumes\.properties|category-volumes\.properties|username-cache\.json)$", re.I)
 MAX_CONFIG_FILE = 2 * 1024 * 1024
 
 
