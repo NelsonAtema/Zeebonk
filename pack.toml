@@ -1,12 +1,12 @@
 name = "Zeebonk Island Adventures"
 author = "NelsonAtema"
-version = "1.0.11"
+version = "1.0.12"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "a77ac9adcdda220dfe91fa3d5665e5c058484d2c4182715a4aa16c7e0f40c1a0"
+hash = "fe13c33bcf4757af5fca18cc002f57486f9f2e46a213e448e5b94d41fddfec24"
 
 [versions]
 minecraft = "1.21.1"

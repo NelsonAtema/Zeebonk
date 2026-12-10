@@ -2,6 +2,9 @@
 
 usage: python tools/sync.py            (rebuild only, to look at the changes)
        python tools/sync.py --publish  (rebuild, bump the patch version, commit and push)
+       python tools/sync.py --publish --message "Short title" [--message-file notes.txt]
+                                       (the same, with that title and notes in the commit; the files that changed
+                                        are always listed under them)
 
 Mods, resource packs and shader packs that Prism installed from Modrinth or CurseForge become download links; any
 other jar is looked up on Modrinth by its hash and, if not found there, copied into the pack itself.
@@ -113,6 +116,35 @@ def bump():
     return new
 
 
+def arg(name):
+    """The value after a command-line option, or None."""
+    a = sys.argv
+    return a[a.index(name) + 1] if name in a and a.index(name) + 1 < len(a) else None
+
+
+def commit_message(version):
+    """'Pack 1.0.12: title', the notes, then the files that changed (pack bookkeeping left out)."""
+    title = arg("--message")
+    lines = [f"Pack {version}" + (f": {title}" if title else "")]
+    notes_file = arg("--message-file")
+    if notes_file:
+        notes = open(notes_file, encoding="utf-8").read().strip()
+        if notes:
+            lines += ["", notes]
+    out = subprocess.run(["git", "diff", "--cached", "--name-status"], cwd=PACK, capture_output=True, text=True, check=True)
+    words = {"A": "added", "M": "updated", "D": "removed"}
+    changed = []
+    for row in out.stdout.splitlines():
+        parts = row.split("\t")
+        path = parts[-1]
+        if path in ("pack.toml", "index.toml"):
+            continue
+        changed.append(f"- {words.get(parts[0][:1], 'changed')} {path}")
+    if changed:
+        lines += ["", "Files:"] + changed
+    return "\n".join(lines) + "\n"
+
+
 def main():
     for d in CONTENT:
         sync_content(d)
@@ -120,7 +152,7 @@ def main():
         sync_copied(d)
     subprocess.run([PACKWIZ, "refresh"], cwd=PACK, check=True)
     if "--publish" in sys.argv:
-        git = lambda *a: subprocess.run(["git", *a], cwd=PACK, check=True)
+        git = lambda *a, **k: subprocess.run(["git", *a], cwd=PACK, check=True, **k)
         git("add", "-A")
         if subprocess.run(["git", "diff", "--cached", "--quiet"], cwd=PACK).returncode == 0:
             print("nothing changed: not published")
@@ -128,7 +160,7 @@ def main():
         v = bump()
         subprocess.run([PACKWIZ, "refresh"], cwd=PACK, check=True)
         git("add", "-A")
-        git("commit", "-q", "-m", f"Pack {v}")
+        git("commit", "-q", "-F", "-", input=commit_message(v).encode("utf-8"))
         git("push", "-q", "origin", "HEAD:main")
         print(f"published {v}: friends get it next time they start the game")
 
