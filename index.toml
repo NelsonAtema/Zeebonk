@@ -662,7 +662,7 @@ hash = "04bb6d8a49b34188b987742c980ffa641574f98c363e735059c54fa7d085ec3e"
 
 [[files]]
 file = "config/fabric/indigo-renderer.properties"
-hash = "95aa527f8310ad55c5f519f2c4205d637129b47e7d84f8621f49f4c86d52d025"
+hash = "d92f6c654b015bd63e023a5bf4c6ddf9be0faf4e94b2f65bbfae0b3b52203981"
 
 [[files]]
 file = "config/fancytabsections-client.toml"
@@ -2190,7 +2190,7 @@ metafile = true
 
 [[files]]
 file = "mods/islandstructures-1.0.0.jar"
-hash = "17be8914de306fc88cf1deb012f8cc1f57e1042b224361e8d61236c9eb57b17d"
+hash = "35c3b78ee0115c560ba6d0acfda921c00159cba6dd155f591d75a716bed0eb86"
 
 [[files]]
 file = "mods/item-descriptions.pw.toml"
