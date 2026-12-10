@@ -2190,7 +2190,7 @@ metafile = true
 
 [[files]]
 file = "mods/islandstructures-1.0.0.jar"
-hash = "85edf47fb2ab2b0cb51aaec4418ede189c211f7e33ea143f4cb678c22ef75558"
+hash = "17be8914de306fc88cf1deb012f8cc1f57e1042b224361e8d61236c9eb57b17d"
 
 [[files]]
 file = "mods/item-descriptions.pw.toml"
