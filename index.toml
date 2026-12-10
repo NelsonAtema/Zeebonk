@@ -662,7 +662,7 @@ hash = "04bb6d8a49b34188b987742c980ffa641574f98c363e735059c54fa7d085ec3e"
 
 [[files]]
 file = "config/fabric/indigo-renderer.properties"
-hash = "cef05b28e881b819471bce4e10331090c8bb1af927f7af5b996cb115a0609e22"
+hash = "1082c2ef78299ca6f81f7b0f6909d53abf9e84943162421352cec15f618a5831"
 
 [[files]]
 file = "config/fancytabsections-client.toml"
@@ -1674,7 +1674,7 @@ hash = "6773339ec09b5934faf3ae7019b3b8640f156f94a304c6a8941b690c8ff297b9"
 
 [[files]]
 file = "config/xaero/minimap/profiles/entity_radar_categories/default.cfg.json"
-hash = "8ec85ecdff2a7b60389a80cbffa420876fcf83b3a72120e3564076da50dc3fca"
+hash = "e25b29a5299926e7a3a67133cd87a866f853ad891d4cc3a7a5b020c58a18caec"
 
 [[files]]
 file = "config/xaero/minimap/profiles/info_display_config/default.cfg.txt"
@@ -1702,7 +1702,7 @@ hash = "d438aea41ca41e93697e059f523686935c0add482f6abe96b532bbf10c6ed80a"
 
 [[files]]
 file = "config/xaerohud.txt"
-hash = "07050d3c339501033f02b38b339f68a4c73c4b4c78759798e1b7395f4f491c46"
+hash = "0107d37b4c54dadc36a510646696ec1994c2e8a9865eaa0f0e74ac835ab19e4d"
 
 [[files]]
 file = "config/xaeropatreon.txt"
@@ -2190,7 +2190,7 @@ metafile = true
 
 [[files]]
 file = "mods/islandstructures-1.0.0.jar"
-hash = "de8df87c2ec873a96abaea501021668bbb4e9787d399b12441b778fb4afd66b0"
+hash = "98b97c3b93032809785e68122a209d37644203c88ccb32072bc7e9613c15cca0"
 
 [[files]]
 file = "mods/item-descriptions.pw.toml"
