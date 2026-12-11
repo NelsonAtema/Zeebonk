@@ -20793,6 +20793,18 @@
     "maxWaterDepth": 45,
     "implosionChance": 0.3497237
   },
+  "islandstructures:adventurer_trunk": {
+    "maxWaterDepth": 103,
+    "implosionChance": 0.05
+  },
+  "islandstructures:cook_trunk": {
+    "maxWaterDepth": 103,
+    "implosionChance": 0.05
+  },
+  "islandstructures:engineer_trunk": {
+    "maxWaterDepth": 163,
+    "implosionChance": 0.05
+  },
   "islandstructures:soil_analyzer": {
     "maxWaterDepth": 37,
     "implosionChance": 0.43337092

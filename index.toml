@@ -662,7 +662,7 @@ hash = "04bb6d8a49b34188b987742c980ffa641574f98c363e735059c54fa7d085ec3e"
 
 [[files]]
 file = "config/fabric/indigo-renderer.properties"
-hash = "1082c2ef78299ca6f81f7b0f6909d53abf9e84943162421352cec15f618a5831"
+hash = "4ddd01158bf5e4e5c6d5110286842db5bc860e2c9c5f7255647ff77e1c050c0e"
 
 [[files]]
 file = "config/fancytabsections-client.toml"
@@ -1502,7 +1502,7 @@ hash = "bce5bbcd805b8d3d11d574f7a615b8b518d6359e4efd0c60d01f72c8696eb85a"
 
 [[files]]
 file = "config/submarine_hull.json"
-hash = "cf77747ab0c6bc407377931443e0f21ecc96ab9fcf5953c7b9ebb825be17ef16"
+hash = "a3e56180da9a3253a6cad8edaeecdf87a5406d53e86b9fdcaf873f4a34cbdcea"
 
 [[files]]
 file = "config/survivalisland.json"
@@ -1674,7 +1674,7 @@ hash = "6773339ec09b5934faf3ae7019b3b8640f156f94a304c6a8941b690c8ff297b9"
 
 [[files]]
 file = "config/xaero/minimap/profiles/entity_radar_categories/default.cfg.json"
-hash = "e25b29a5299926e7a3a67133cd87a866f853ad891d4cc3a7a5b020c58a18caec"
+hash = "6f19e46eed5f2c2f4712c1d92065adfb2ff8f31385cd043075a360eb545f7d72"
 
 [[files]]
 file = "config/xaero/minimap/profiles/info_display_config/default.cfg.txt"
@@ -2190,7 +2190,7 @@ metafile = true
 
 [[files]]
 file = "mods/islandstructures-1.0.0.jar"
-hash = "98b97c3b93032809785e68122a209d37644203c88ccb32072bc7e9613c15cca0"
+hash = "1943b0df28557e5d384ec2bd459f4ac221262fab93232a5ec56b38851f505988"
 
 [[files]]
 file = "mods/item-descriptions.pw.toml"
