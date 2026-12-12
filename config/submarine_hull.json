@@ -11297,6 +11297,18 @@
     "maxWaterDepth": 167,
     "implosionChance": 0.05
   },
+  "createaerophysicsgantry:belt_wheel": {
+    "maxWaterDepth": 71,
+    "implosionChance": 0.31137055
+  },
+  "createaerophysicsgantry:physics_gantry_carriage": {
+    "maxWaterDepth": 68,
+    "implosionChance": 0.330409
+  },
+  "createaerophysicsgantry:physics_gantry_shaft": {
+    "maxWaterDepth": 68,
+    "implosionChance": 0.330409
+  },
   "createbigcannons:ap_shell": {
     "maxWaterDepth": 63,
     "implosionChance": 0.36137056
@@ -20803,6 +20815,10 @@
   },
   "islandstructures:engineer_trunk": {
     "maxWaterDepth": 163,
+    "implosionChance": 0.05
+  },
+  "islandstructures:medic_trunk": {
+    "maxWaterDepth": 115,
     "implosionChance": 0.05
   },
   "islandstructures:soil_analyzer": {
