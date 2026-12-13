@@ -662,7 +662,7 @@ hash = "04bb6d8a49b34188b987742c980ffa641574f98c363e735059c54fa7d085ec3e"
 
 [[files]]
 file = "config/fabric/indigo-renderer.properties"
-hash = "f0667a208844a1a5b454c933e1b49c4f265ae1bab7fe0692b6bf6e200d94ba63"
+hash = "320d5a4fec7f8802b142d1060ec6827c4652914790bc1b71ea0d066e2405d852"
 
 [[files]]
 file = "config/fancytabsections-client.toml"
@@ -706,7 +706,7 @@ hash = "9edf34bea5c2b80cd4243066759ac3a7d76785121de0e10add862eec513d8e09"
 
 [[files]]
 file = "config/flightboost.json"
-hash = "085266a8c411b9a64d80590d7cce22173d19c4117fc0d8e6ec47081dd98e70c8"
+hash = "de5daf14e6b39627d936429c6252ca2d7b282edbe1cfc8a457395173453d1dbd"
 
 [[files]]
 file = "config/flywheel-client.toml"
@@ -1002,7 +1002,7 @@ hash = "ff747cc96bd386b6e23300ccda51cbdd3d3bff2bfb142cafedcaa9d8570740aa"
 
 [[files]]
 file = "config/legendaryinventory/client.toml"
-hash = "ec4dcc906828231b5f5d267a1cec4ec3d72dcb15d6c2070e75fb35c2a07fdbc4"
+hash = "7d62054c74fc6029924334ef34cadddebe415669d8721783370f6c3dc7532937"
 
 [[files]]
 file = "config/legendaryinventory/common.toml"

@@ -26,7 +26,7 @@
 
 [inventory]
 	#Show the scroll bar next to the extended inventory rows. Toggled in game with the button on the weight bar.
-	scrollBarVisible = false
+	scrollBarVisible = true
 	#Show 9 inventory rows on the player inventory screen, covering the crafting and armor area. Toggled in game with the expand key.
 	inventoryExpanded = false
 	#Slide the extra rows in and out when the expand key is pressed instead of switching instantly.
