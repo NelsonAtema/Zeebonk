@@ -662,7 +662,7 @@ hash = "04bb6d8a49b34188b987742c980ffa641574f98c363e735059c54fa7d085ec3e"
 
 [[files]]
 file = "config/fabric/indigo-renderer.properties"
-hash = "3dadcc96aede5f573bded9d5ccdf8430d5c2f1134707a703e6078ffb6639293a"
+hash = "10c90da9ee2b754fc1b884575e5d9cdb1061856fd75d8617ffc8b3a961d7406a"
 
 [[files]]
 file = "config/fancytabsections-client.toml"
@@ -771,6 +771,14 @@ hash = "6509ae4ffdec69d81c54f5d52e42c6d7d507b68bd019e658486b37908c1a7ed8"
 [[files]]
 file = "config/gravestone-server.toml"
 hash = "d6bee13ae45904562fc651630ce48fa4e70cd3853fe2f488403c9b67d0c74c2a"
+
+[[files]]
+file = "config/handson_delight-book.properties"
+hash = "ef68a45aa12d052824f5d79b29e83c63ba5e554db6740038e6e1c27650b5f993"
+
+[[files]]
+file = "config/handson_delight.properties"
+hash = "fb415ee7c692fcd0394a70cd9adb37059825ecc10b18c0fe594c41e893b18bcc"
 
 [[files]]
 file = "config/herbalbrews-common.toml"
@@ -966,7 +974,7 @@ hash = "baeee86304457737bc6ba13260efcee90c28ba703b78c85d7f58385616904ee4"
 
 [[files]]
 file = "config/jei/client/recipe-category-sort-order.ini"
-hash = "45c8c452f54dcdd3245e58c828ea20502fd0d522f2497fe0be56c795ab2fea7a"
+hash = "8e0ceca6ecf0ffe6b3b1e6cf0765ad89c65061e919b41cd51d0794d37193bfb2"
 
 [[files]]
 file = "config/jei/server/world/default/jei-server.ini"
@@ -1002,7 +1010,7 @@ hash = "ff747cc96bd386b6e23300ccda51cbdd3d3bff2bfb142cafedcaa9d8570740aa"
 
 [[files]]
 file = "config/legendaryinventory/client.toml"
-hash = "8a6f6911ddb02f58b203536e4dc1e45c03fd8f6e549353e62a7da590db9a8943"
+hash = "7d62054c74fc6029924334ef34cadddebe415669d8721783370f6c3dc7532937"
 
 [[files]]
 file = "config/legendaryinventory/common.toml"
@@ -2029,6 +2037,11 @@ hash = "a62adceb25f2a34cc15be1ed961a20c4d924533e3bab177ed345e950b95cbd4c"
 metafile = true
 
 [[files]]
+file = "mods/diegesis-api.pw.toml"
+hash = "88d86f607a5f96dc8ef4c29c8ae5edcadb6a7de6770f4d562ed5c48c21682615"
+metafile = true
+
+[[files]]
 file = "mods/drown-panic.pw.toml"
 hash = "d9bf41f4f27da8c32a302eee0bbf50ae562fdd969e71584f9bc478ffd8386e94"
 metafile = true
@@ -2141,6 +2154,11 @@ metafile = true
 [[files]]
 file = "mods/gravestone-mod.pw.toml"
 hash = "c2ae1e68bd6ac7298930e2180244b233976773d429ce67628c262df61291bc29"
+metafile = true
+
+[[files]]
+file = "mods/handson-delight.pw.toml"
+hash = "e6fe596f8d08830ae033033f0743feab1a57624870d57151142bc812d7b7e10a"
 metafile = true
 
 [[files]]
