@@ -11,7 +11,7 @@
   "allow_blocks_distance": 3,
   "render_background": true,
   "hide_from_debug": true,
-  "compass_enable": true,
+  "compass_enable": false,
   "compass_vertical_position": 140,
   "compass_horizontal_position_left": false,
   "compass_direction": false,

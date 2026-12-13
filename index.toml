@@ -662,7 +662,7 @@ hash = "04bb6d8a49b34188b987742c980ffa641574f98c363e735059c54fa7d085ec3e"
 
 [[files]]
 file = "config/fabric/indigo-renderer.properties"
-hash = "320d5a4fec7f8802b142d1060ec6827c4652914790bc1b71ea0d066e2405d852"
+hash = "3dadcc96aede5f573bded9d5ccdf8430d5c2f1134707a703e6078ffb6639293a"
 
 [[files]]
 file = "config/fancytabsections-client.toml"
@@ -818,7 +818,7 @@ hash = "a6c9d147a51c9e432c5c74c00285cfc5ba8b6fa4a0c6686051a7168b158d0d7a"
 
 [[files]]
 file = "config/immersiveoverlays.json"
-hash = "3826b8194178be63494585a155157030b568798ef3751109ae9148ba30171fbb"
+hash = "df4553f41dc9bdfc1160f285689f30cde8abc02e25abcffbf63c2002892bab5c"
 
 [[files]]
 file = "config/incontrol-server.toml"
@@ -1002,7 +1002,7 @@ hash = "ff747cc96bd386b6e23300ccda51cbdd3d3bff2bfb142cafedcaa9d8570740aa"
 
 [[files]]
 file = "config/legendaryinventory/client.toml"
-hash = "7d62054c74fc6029924334ef34cadddebe415669d8721783370f6c3dc7532937"
+hash = "8a6f6911ddb02f58b203536e4dc1e45c03fd8f6e549353e62a7da590db9a8943"
 
 [[files]]
 file = "config/legendaryinventory/common.toml"
@@ -2195,7 +2195,7 @@ metafile = true
 
 [[files]]
 file = "mods/islandstructures-1.0.0.jar"
-hash = "8cc7b118e68b551bb1660d442f3d2294afb4af595036aed24cc9cf3e7828fa04"
+hash = "bc6de343104785afe8b65a441ccd5e9ceff2e0b32d812b9f6fb567eea445e2d8"
 
 [[files]]
 file = "mods/item-descriptions.pw.toml"
@@ -2430,6 +2430,11 @@ metafile = true
 [[files]]
 file = "mods/playeranimator.pw.toml"
 hash = "ee402be5c558804197c3d76f37d92a5b41fc4cdfcb173521a0655e6a6b169ce9"
+metafile = true
+
+[[files]]
+file = "mods/polymorph.pw.toml"
+hash = "3e33759e4738d715d5fef5aa911eb325e0172dbe0676ddc44b121b98abdf7012"
 metafile = true
 
 [[files]]
