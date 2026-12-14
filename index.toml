@@ -513,6 +513,10 @@ file = "config/deployer-server.toml"
 hash = "87e58dc3ae8c940fcb2775fdc70f35c2882aed771b117e9d610402ebd266df60"
 
 [[files]]
+file = "config/diegesis-book.properties"
+hash = "bb4ef73e57ed2b6df68268341a2e672ca1d1ca5a8567cc18aeab6dd6c3d782f7"
+
+[[files]]
 file = "config/dndecor-server.toml"
 hash = "c1048c2d0455dbc9510aee18da9ad728cf21ca7307aaea4c3a5490ac90f3bb2d"
 
@@ -670,7 +674,7 @@ hash = "04bb6d8a49b34188b987742c980ffa641574f98c363e735059c54fa7d085ec3e"
 
 [[files]]
 file = "config/fabric/indigo-renderer.properties"
-hash = "1d8fbd69cbb1c4398065242794a934cb7587626d033e894f386ccd351f8d8a45"
+hash = "f911049406c31168a7e4dc00ee23e231f2303edb12aa1ec7c7a04f79d34f18d7"
 
 [[files]]
 file = "config/fancytabsections-client.toml"
@@ -782,11 +786,23 @@ hash = "d6bee13ae45904562fc651630ce48fa4e70cd3853fe2f488403c9b67d0c74c2a"
 
 [[files]]
 file = "config/handson_delight-book.properties"
-hash = "6aab1985fa905a8c9a0f994d37043156b2bab3870cc518b3a4e3cf02d4844fd8"
+hash = "de6ae68469589dbeb3fb94168cc38ba40e215fa85898cda585c87759757c1713"
 
 [[files]]
 file = "config/handson_delight.properties"
-hash = "3fe1924f67ba0c1b8de2971a0203be13f0c062260ddd8e1ed60c6e5bb7b3c4b7"
+hash = "1adf125dc6cbe33e157ec678f1a356e3609ea98cc4ad058efcb9cf7558d44694"
+
+[[files]]
+file = "config/handson_fishing-client.toml"
+hash = "23e3606af9e42ee936cfd1e21fcfa76472f8172d778306f31d34029841826418"
+
+[[files]]
+file = "config/handson_letsdo-book.properties"
+hash = "60bb03c065eba9683eba5003d3574a96a40f75295186b104141ea1d090f6b895"
+
+[[files]]
+file = "config/handson_letsdo.properties"
+hash = "02db1de8cc18db2c0ef496ea3df4d7d61661716b43317d7608a6402c5b5ef904"
 
 [[files]]
 file = "config/herbalbrews-common.toml"
@@ -974,7 +990,7 @@ hash = "2e5119684366f75bc8a6df871381c6094a812cadd0d5ed0547405b5f1353f9e1"
 
 [[files]]
 file = "config/jei/client/ingredient-list-mod-sort-order.ini"
-hash = "2760ed576377981707442e990de7871a3bca6825752d65781f5b086f8d732ff1"
+hash = "a77d3ce18991f8b6ebe6f5c67c857617c7a28c1c4028591da8c58f0f8eee38b4"
 
 [[files]]
 file = "config/jei/client/ingredient-list-type-sort-order.ini"
@@ -1231,6 +1247,10 @@ hash = "d9a6d7cadb6d473cf087602d9866840d2bb7f2c16915267eb3f6fbf68d5d774d"
 [[files]]
 file = "config/perilscope-client.toml"
 hash = "bd56ab7bbaa867616d599bd7b11814dec32e5b5318887d769d79f616cb4296f2"
+
+[[files]]
+file = "config/pickupnotifier/pickupnotifier-client.toml"
+hash = "079be54b7b6059b2864b3ed140dc1e20219589f6afba32dc4ff203c981ea6a4e"
 
 [[files]]
 file = "config/pipeorgans-client.toml"
@@ -1518,7 +1538,7 @@ hash = "30c8c13be767a047321aa24e950aaa998e49944c6c943d048dc892b7d638f777"
 
 [[files]]
 file = "config/submarine_hull.json"
-hash = "2d16675edcb3002a33df2c6b5a579f74b338206211c1947cd6b3a337a8df745d"
+hash = "e08d8ba24d818c0f50dd02af7cedf0d936d7b494acb125750a470e5ab2138fd0"
 
 [[files]]
 file = "config/survivalisland.json"
@@ -2170,6 +2190,11 @@ hash = "c2ae1e68bd6ac7298930e2180244b233976773d429ce67628c262df61291bc29"
 metafile = true
 
 [[files]]
+file = "mods/hands-on-fishing.pw.toml"
+hash = "e811cbc2bd36215e78442bf447627b04be969abad4f4285286d7ad0843254098"
+metafile = true
+
+[[files]]
 file = "mods/handson-delight.pw.toml"
 hash = "e6fe596f8d08830ae033033f0743feab1a57624870d57151142bc812d7b7e10a"
 metafile = true
@@ -2454,6 +2479,11 @@ hash = "3d99fa0d3705c673e84703a6165d50bee55671caed40fb870798f9db29aa6bbe"
 metafile = true
 
 [[files]]
+file = "mods/pick-up-notifier.pw.toml"
+hash = "12abb55bba55eb31da91eeac3e38e29c3eb76e7ba58ca01a50f0a8c7ef175ad4"
+metafile = true
+
+[[files]]
 file = "mods/placebo.pw.toml"
 hash = "517c437560ae82c763238642c444453747150686ffaf49e974633e9fbb0a6473"
 metafile = true
@@ -2476,6 +2506,11 @@ metafile = true
 [[files]]
 file = "mods/power-grid.pw.toml"
 hash = "74c95ca5f8bd7b110b5da93671c0b7780f947f4957dc8bcf65088c83be51d9b4"
+metafile = true
+
+[[files]]
+file = "mods/puzzles-lib.pw.toml"
+hash = "7eb1d9950430c1dd14beb0047c60cbd8fd5167ec26a7fa0dc214215bcec5adeb"
 metafile = true
 
 [[files]]
@@ -2555,7 +2590,7 @@ metafile = true
 
 [[files]]
 file = "mods/starcatcher.pw.toml"
-hash = "8c2cbde3691c20772e6a6f9bc3189734fbb10dc1f69485b093690b39ecc1da35"
+hash = "2159d3763ebd0b61205fbfe4884ba8804cccf3bc5a3b45f3e7ecb0b2ea6bfa14"
 metafile = true
 
 [[files]]

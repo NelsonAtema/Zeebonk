@@ -35269,6 +35269,10 @@
     "maxWaterDepth": 30,
     "implosionChance": 0.5
   },
+  "starcatcher:fish_of_the_day_calendar": {
+    "maxWaterDepth": 25,
+    "implosionChance": 0.55
+  },
   "starcatcher:fisherman_hat_black": {
     "maxWaterDepth": 15,
     "implosionChance": 0.6

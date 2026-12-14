@@ -1,0 +1,2 @@
+#Darken the world behind the rod while it is built in the hands (Shift + use). Off: the world stays as it is, for packs whose other mods hide the rod behind the dark backdrop in first person.
+rod_backdrop = true
