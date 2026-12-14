@@ -301,6 +301,14 @@ file = "config/clientsort.json"
 hash = "de4ed1b35d5968e34d7bb0193cdd39ecb063e82e1c2e46f0914e2ae067d593e2"
 
 [[files]]
+file = "config/comforts-common.toml"
+hash = "1f21c10bfce9cd25aea641046a79df88867f68ba8ba3838a5e1662521f9f06a2"
+
+[[files]]
+file = "config/comforts-server.toml"
+hash = "f6df47d3f1002fde8d9e59c8068acbc39e976b3392e8fd528dc9b38b2856c5a0"
+
+[[files]]
 file = "config/contraptionlights-client.toml"
 hash = "54157cc75851bbdd5d3cc58b87114eb55484530754487c9661cc39db825b4add"
 
@@ -662,7 +670,7 @@ hash = "04bb6d8a49b34188b987742c980ffa641574f98c363e735059c54fa7d085ec3e"
 
 [[files]]
 file = "config/fabric/indigo-renderer.properties"
-hash = "10c90da9ee2b754fc1b884575e5d9cdb1061856fd75d8617ffc8b3a961d7406a"
+hash = "1d8fbd69cbb1c4398065242794a934cb7587626d033e894f386ccd351f8d8a45"
 
 [[files]]
 file = "config/fancytabsections-client.toml"
@@ -774,11 +782,11 @@ hash = "d6bee13ae45904562fc651630ce48fa4e70cd3853fe2f488403c9b67d0c74c2a"
 
 [[files]]
 file = "config/handson_delight-book.properties"
-hash = "ef68a45aa12d052824f5d79b29e83c63ba5e554db6740038e6e1c27650b5f993"
+hash = "6aab1985fa905a8c9a0f994d37043156b2bab3870cc518b3a4e3cf02d4844fd8"
 
 [[files]]
 file = "config/handson_delight.properties"
-hash = "fb415ee7c692fcd0394a70cd9adb37059825ecc10b18c0fe594c41e893b18bcc"
+hash = "3fe1924f67ba0c1b8de2971a0203be13f0c062260ddd8e1ed60c6e5bb7b3c4b7"
 
 [[files]]
 file = "config/herbalbrews-common.toml"
@@ -966,7 +974,7 @@ hash = "2e5119684366f75bc8a6df871381c6094a812cadd0d5ed0547405b5f1353f9e1"
 
 [[files]]
 file = "config/jei/client/ingredient-list-mod-sort-order.ini"
-hash = "61bac884f0a63f81cee65f89a159035d3002a0acbc4f6b517a28536247cea6b0"
+hash = "2760ed576377981707442e990de7871a3bca6825752d65781f5b086f8d732ff1"
 
 [[files]]
 file = "config/jei/client/ingredient-list-type-sort-order.ini"
@@ -1510,7 +1518,7 @@ hash = "30c8c13be767a047321aa24e950aaa998e49944c6c943d048dc892b7d638f777"
 
 [[files]]
 file = "config/submarine_hull.json"
-hash = "d78b7fba6a967b8d2ee9404b53bf4b1848c9465386119b7dad9aaf007d2b63e5"
+hash = "2d16675edcb3002a33df2c6b5a579f74b338206211c1947cd6b3a337a8df745d"
 
 [[files]]
 file = "config/survivalisland.json"
@@ -1873,6 +1881,11 @@ hash = "b8a26467b5f62ca1e430242af9b836f1042bf0e07828b81b273ab2644c39dbc8"
 metafile = true
 
 [[files]]
+file = "mods/comforts.pw.toml"
+hash = "3a93de3d3c354cd8961fdb624325981938b7080aa8373212d090fb5055500f39"
+metafile = true
+
+[[files]]
 file = "mods/contraption-lights.pw.toml"
 hash = "d5a9ed887c419a9e2f0ab2058669fc97cf600d40f1d5a13bc625e51a44ee1f2d"
 metafile = true
@@ -2159,6 +2172,11 @@ metafile = true
 [[files]]
 file = "mods/handson-delight.pw.toml"
 hash = "e6fe596f8d08830ae033033f0743feab1a57624870d57151142bc812d7b7e10a"
+metafile = true
+
+[[files]]
+file = "mods/handson-letsdo.pw.toml"
+hash = "9f6ec75d70c73f72c33d1ded24167b3211221831225a7c9e0c19d06adf00cd2c"
 metafile = true
 
 [[files]]

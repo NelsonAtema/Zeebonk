@@ -7105,6 +7105,138 @@
     "maxWaterDepth": 15,
     "implosionChance": 0.6
   },
+  "comforts:hammock_black": {
+    "maxWaterDepth": 17,
+    "implosionChance": 0.585469
+  },
+  "comforts:hammock_blue": {
+    "maxWaterDepth": 17,
+    "implosionChance": 0.585469
+  },
+  "comforts:hammock_brown": {
+    "maxWaterDepth": 17,
+    "implosionChance": 0.585469
+  },
+  "comforts:hammock_cyan": {
+    "maxWaterDepth": 17,
+    "implosionChance": 0.585469
+  },
+  "comforts:hammock_gray": {
+    "maxWaterDepth": 17,
+    "implosionChance": 0.585469
+  },
+  "comforts:hammock_green": {
+    "maxWaterDepth": 17,
+    "implosionChance": 0.585469
+  },
+  "comforts:hammock_light_blue": {
+    "maxWaterDepth": 17,
+    "implosionChance": 0.585469
+  },
+  "comforts:hammock_light_gray": {
+    "maxWaterDepth": 17,
+    "implosionChance": 0.585469
+  },
+  "comforts:hammock_lime": {
+    "maxWaterDepth": 17,
+    "implosionChance": 0.585469
+  },
+  "comforts:hammock_magenta": {
+    "maxWaterDepth": 17,
+    "implosionChance": 0.585469
+  },
+  "comforts:hammock_orange": {
+    "maxWaterDepth": 17,
+    "implosionChance": 0.585469
+  },
+  "comforts:hammock_pink": {
+    "maxWaterDepth": 17,
+    "implosionChance": 0.585469
+  },
+  "comforts:hammock_purple": {
+    "maxWaterDepth": 17,
+    "implosionChance": 0.585469
+  },
+  "comforts:hammock_red": {
+    "maxWaterDepth": 17,
+    "implosionChance": 0.585469
+  },
+  "comforts:hammock_white": {
+    "maxWaterDepth": 17,
+    "implosionChance": 0.585469
+  },
+  "comforts:hammock_yellow": {
+    "maxWaterDepth": 17,
+    "implosionChance": 0.585469
+  },
+  "comforts:rope_and_nail": {
+    "maxWaterDepth": 35,
+    "implosionChance": 0.57176787
+  },
+  "comforts:sleeping_bag_black": {
+    "maxWaterDepth": 17,
+    "implosionChance": 0.585469
+  },
+  "comforts:sleeping_bag_blue": {
+    "maxWaterDepth": 17,
+    "implosionChance": 0.585469
+  },
+  "comforts:sleeping_bag_brown": {
+    "maxWaterDepth": 17,
+    "implosionChance": 0.585469
+  },
+  "comforts:sleeping_bag_cyan": {
+    "maxWaterDepth": 17,
+    "implosionChance": 0.585469
+  },
+  "comforts:sleeping_bag_gray": {
+    "maxWaterDepth": 17,
+    "implosionChance": 0.585469
+  },
+  "comforts:sleeping_bag_green": {
+    "maxWaterDepth": 17,
+    "implosionChance": 0.585469
+  },
+  "comforts:sleeping_bag_light_blue": {
+    "maxWaterDepth": 17,
+    "implosionChance": 0.585469
+  },
+  "comforts:sleeping_bag_light_gray": {
+    "maxWaterDepth": 17,
+    "implosionChance": 0.585469
+  },
+  "comforts:sleeping_bag_lime": {
+    "maxWaterDepth": 17,
+    "implosionChance": 0.585469
+  },
+  "comforts:sleeping_bag_magenta": {
+    "maxWaterDepth": 17,
+    "implosionChance": 0.585469
+  },
+  "comforts:sleeping_bag_orange": {
+    "maxWaterDepth": 17,
+    "implosionChance": 0.585469
+  },
+  "comforts:sleeping_bag_pink": {
+    "maxWaterDepth": 17,
+    "implosionChance": 0.585469
+  },
+  "comforts:sleeping_bag_purple": {
+    "maxWaterDepth": 17,
+    "implosionChance": 0.585469
+  },
+  "comforts:sleeping_bag_red": {
+    "maxWaterDepth": 17,
+    "implosionChance": 0.585469
+  },
+  "comforts:sleeping_bag_white": {
+    "maxWaterDepth": 17,
+    "implosionChance": 0.585469
+  },
+  "comforts:sleeping_bag_yellow": {
+    "maxWaterDepth": 17,
+    "implosionChance": 0.585469
+  },
   "copycats:copycat_base": {
     "maxWaterDepth": 85,
     "implosionChance": 0.25540897
