@@ -108,6 +108,10 @@
   "islandstructures": {
     "fertility": true
   },
+  "createthrusters": {
+    "smart_battery_energy": true,
+    "thruster_resources": true
+  },
   "item_descriptions": {
     "block_descriptions": true,
     "entity_descriptions": true

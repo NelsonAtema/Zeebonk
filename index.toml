@@ -477,6 +477,18 @@ file = "config/createlazytick-server.toml"
 hash = "e0ba18a7ab5ebfb14435890ad1f4441c70fcbfa0a18bd68117468df6222bf3fd"
 
 [[files]]
+file = "config/createthrusters-client.toml"
+hash = "4a441805b78d52d81d8e3212b1025b5bd210092821a9341f38d792fa73af1c55"
+
+[[files]]
+file = "config/createthrusters-common.toml"
+hash = "c29bad34bb5fe428bed9d228134701f40e5281a4ac5c0a082bebe526c6dfa655"
+
+[[files]]
+file = "config/createthrusters-ship-map-client.toml"
+hash = "17a789440aa626d0673141cd47ac43f5b9ca4f361d0c058b6735545c41239d69"
+
+[[files]]
 file = "config/creatorsword-common.toml"
 hash = "d2d84be9a759efcd88d52fbd5ea74f5e3806f2d03a6e1b3b9a45cb8454eb51a1"
 
@@ -514,7 +526,7 @@ hash = "87e58dc3ae8c940fcb2775fdc70f35c2882aed771b117e9d610402ebd266df60"
 
 [[files]]
 file = "config/diegesis-book.properties"
-hash = "bb4ef73e57ed2b6df68268341a2e672ca1d1ca5a8567cc18aeab6dd6c3d782f7"
+hash = "a100229c22a7699811769ce8f177dda56c680f4b3cd717f8a974581ddad65791"
 
 [[files]]
 file = "config/dndecor-server.toml"
@@ -674,7 +686,7 @@ hash = "04bb6d8a49b34188b987742c980ffa641574f98c363e735059c54fa7d085ec3e"
 
 [[files]]
 file = "config/fabric/indigo-renderer.properties"
-hash = "f911049406c31168a7e4dc00ee23e231f2303edb12aa1ec7c7a04f79d34f18d7"
+hash = "a3840ed3edd10795c032dfbb24a5bc88122e93bd60e9b6f5c6d59b2f64ac19d1"
 
 [[files]]
 file = "config/fancytabsections-client.toml"
@@ -761,6 +773,22 @@ file = "config/fzzy_config/search.toml"
 hash = "103317c4c1c5ae1421946c921428cbfbd9b2a17ee37115d9778d0b22e3b64e19"
 
 [[files]]
+file = "config/gadgetsngizmos-camera-client.toml"
+hash = "9b27418680769eb93da260952274e209bbb40f37b36a8408ad01ca7072a14f07"
+
+[[files]]
+file = "config/gadgetsngizmos-lua-common.toml"
+hash = "9571138e1b18662f6d883a060399fa369933cefec7ef3db9ff576dfb45f010b1"
+
+[[files]]
+file = "config/gadgetsngizmos-overlay-client.toml"
+hash = "41f1a4ec850b852bf8c71d423cbfd239f7511bb6fa669b3c28653de78e499392"
+
+[[files]]
+file = "config/gadgetsngizmos/versioned_popups.json"
+hash = "7aca07bb3f87a40aa09de64f12b2ab5baf598e24e8076040528ba1358a4c949b"
+
+[[files]]
 file = "config/galosphere-common.toml"
 hash = "411eb40bc5b24496d2523fc9ec041abcbe85ea45153dc6b5f5bb7bb7c4fb1760"
 
@@ -786,11 +814,11 @@ hash = "d6bee13ae45904562fc651630ce48fa4e70cd3853fe2f488403c9b67d0c74c2a"
 
 [[files]]
 file = "config/handson_delight-book.properties"
-hash = "de6ae68469589dbeb3fb94168cc38ba40e215fa85898cda585c87759757c1713"
+hash = "0ffd5c6bbbef97a20440e74aabaab9634b692f003014a16e2a71916b7dca9982"
 
 [[files]]
 file = "config/handson_delight.properties"
-hash = "1adf125dc6cbe33e157ec678f1a356e3609ea98cc4ad058efcb9cf7558d44694"
+hash = "0998d62e8f26a5a8e18873ebda7b03c2b1e2406cca8d2c14dc4ec171125e91b0"
 
 [[files]]
 file = "config/handson_fishing-client.toml"
@@ -798,11 +826,11 @@ hash = "23e3606af9e42ee936cfd1e21fcfa76472f8172d778306f31d34029841826418"
 
 [[files]]
 file = "config/handson_letsdo-book.properties"
-hash = "60bb03c065eba9683eba5003d3574a96a40f75295186b104141ea1d090f6b895"
+hash = "4da1fef09e64a605fa7d18af6c92311465faab0d92cd76ef76a96f9a3a354c2c"
 
 [[files]]
 file = "config/handson_letsdo.properties"
-hash = "02db1de8cc18db2c0ef496ea3df4d7d61661716b43317d7608a6402c5b5ef904"
+hash = "73ee15bdf8baeeaad8bbc3a452ee067a4fd9f4fdb06d8f32c80893384b1fabc5"
 
 [[files]]
 file = "config/herbalbrews-common.toml"
@@ -962,11 +990,11 @@ hash = "f9f68a1557cdfab8394d2f4b54a2756d96451dcdddea4f5e04cb912b516ffa05"
 
 [[files]]
 file = "config/jade/plugins.json"
-hash = "d0e1b192c63eb2e49a5216db393742f8a082f460d3b14e5239a5ea628fabc85f"
+hash = "f9ec3b39269525c8b2ae72e480b95b52ebd4f3e7401b3d4df09da353dcf7d18b"
 
 [[files]]
 file = "config/jade/sort-order.json"
-hash = "9ce0b457bd9cd6cbbe314a01767107c9b20744ca4d49819e4fe93d00d2112d48"
+hash = "358bd44903aaba4805e311e149ee7de50b75f455a50220fa7c495a556ba8ca7f"
 
 [[files]]
 file = "config/jei/blacklist.json"
@@ -990,7 +1018,7 @@ hash = "2e5119684366f75bc8a6df871381c6094a812cadd0d5ed0547405b5f1353f9e1"
 
 [[files]]
 file = "config/jei/client/ingredient-list-mod-sort-order.ini"
-hash = "a77d3ce18991f8b6ebe6f5c67c857617c7a28c1c4028591da8c58f0f8eee38b4"
+hash = "6ae8d648fa40673be9775e3a9b02b5d6ed64414a019167dee78288ada8e56bc0"
 
 [[files]]
 file = "config/jei/client/ingredient-list-type-sort-order.ini"
@@ -998,7 +1026,7 @@ hash = "baeee86304457737bc6ba13260efcee90c28ba703b78c85d7f58385616904ee4"
 
 [[files]]
 file = "config/jei/client/recipe-category-sort-order.ini"
-hash = "8e0ceca6ecf0ffe6b3b1e6cf0765ad89c65061e919b41cd51d0794d37193bfb2"
+hash = "18b0e2e8e4db3e52967858338b2ce1c592bad7d7c68431b4dc213763aa3df95e"
 
 [[files]]
 file = "config/jei/server/world/default/jei-server.ini"
@@ -1066,7 +1094,7 @@ hash = "90314f94a26e8dbd8910021a76891563c0680bf998d5e806781cb5a6ea3a59e6"
 
 [[files]]
 file = "config/libtooltips-client.toml"
-hash = "16f3c870c09819d23fdf138f630852ed523a8a92c0101ab215d78fa38f3412a0"
+hash = "3d22c035f212734ebac6ce02312424a0e16a075a9e0b6d1a46d4cf17ff580b36"
 
 [[files]]
 file = "config/lithium.properties"
@@ -1530,7 +1558,7 @@ hash = "697766868cb4e9665943fdd2343a727fadc9ce013b85213985260c1dd51c91fb"
 
 [[files]]
 file = "config/starcatcher-client.toml"
-hash = "5ba2d3e0170f957bf94c8dc06f83a1a92e0b256fd7e04011c0f57a6d32cdf2c8"
+hash = "183f7bcbc15af22fb2aa882af16da9299f333e9c87f04aa25679112adb309590"
 
 [[files]]
 file = "config/starcatcher-server.toml"
@@ -1538,7 +1566,7 @@ hash = "30c8c13be767a047321aa24e950aaa998e49944c6c943d048dc892b7d638f777"
 
 [[files]]
 file = "config/submarine_hull.json"
-hash = "e08d8ba24d818c0f50dd02af7cedf0d936d7b494acb125750a470e5ab2138fd0"
+hash = "04ef08dd3d2404675054ea6ba248812594f7451e4efc478b0b0080eade2be954"
 
 [[files]]
 file = "config/survivalisland.json"
@@ -1918,6 +1946,11 @@ metafile = true
 [[files]]
 file = "mods/copycats.pw.toml"
 hash = "63413cddecf2b2184d5dade4845b5798d822919b53c7cd77441c1faa81a103e4"
+metafile = true
+
+[[files]]
+file = "mods/create-aeronautics-gadgets-and-gizmos.pw.toml"
+hash = "fb6272c7cc1dbcec17a6684dfc81d20e3993cb1bd2dfca2709c6d665ee756304"
 metafile = true
 
 [[files]]
@@ -2590,7 +2623,7 @@ metafile = true
 
 [[files]]
 file = "mods/starcatcher.pw.toml"
-hash = "2159d3763ebd0b61205fbfe4884ba8804cccf3bc5a3b45f3e7ecb0b2ea6bfa14"
+hash = "f179032cdce1f4633b67b95367ff26f430ecf3dbdbbf5943610a0ba6e01703f2"
 metafile = true
 
 [[files]]

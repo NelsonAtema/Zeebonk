@@ -13833,6 +13833,270 @@
     "maxWaterDepth": 85,
     "implosionChance": 0.25540897
   },
+  "createthrusters:acc_display": {
+    "maxWaterDepth": 65,
+    "implosionChance": 0.3497237
+  },
+  "createthrusters:acc_display_block": {
+    "maxWaterDepth": 65,
+    "implosionChance": 0.3497237
+  },
+  "createthrusters:acc_display_half_panel": {
+    "maxWaterDepth": 65,
+    "implosionChance": 0.3497237
+  },
+  "createthrusters:acc_display_panel": {
+    "maxWaterDepth": 65,
+    "implosionChance": 0.3497237
+  },
+  "createthrusters:acc_display_slab": {
+    "maxWaterDepth": 65,
+    "implosionChance": 0.3497237
+  },
+  "createthrusters:advanced_contraption_controller": {
+    "maxWaterDepth": 65,
+    "implosionChance": 0.3497237
+  },
+  "createthrusters:advanced_navigation_table": {
+    "maxWaterDepth": 65,
+    "implosionChance": 0.3497237
+  },
+  "createthrusters:aileron_bearing": {
+    "maxWaterDepth": 77,
+    "implosionChance": 0.27459225
+  },
+  "createthrusters:aileron_bearing_link": {
+    "maxWaterDepth": 77,
+    "implosionChance": 0.27459225
+  },
+  "createthrusters:alternator": {
+    "maxWaterDepth": 71,
+    "implosionChance": 0.31137055
+  },
+  "createthrusters:analogue_contraption_controller": {
+    "maxWaterDepth": 65,
+    "implosionChance": 0.3497237
+  },
+  "createthrusters:analogue_joystick": {
+    "maxWaterDepth": 59,
+    "implosionChance": 0.39013878
+  },
+  "createthrusters:andesite_cable": {
+    "maxWaterDepth": 35,
+    "implosionChance": 0.5344535
+  },
+  "createthrusters:bi_directional_gearshift": {
+    "maxWaterDepth": 71,
+    "implosionChance": 0.31137055
+  },
+  "createthrusters:bidirectional_gearbox": {
+    "maxWaterDepth": 71,
+    "implosionChance": 0.31137055
+  },
+  "createthrusters:blackstone_alloy_block": {
+    "maxWaterDepth": 105,
+    "implosionChance": 0.13027754
+  },
+  "createthrusters:blackstone_casing": {
+    "maxWaterDepth": 47,
+    "implosionChance": 0.330409
+  },
+  "createthrusters:blackstone_encased_cogwheel": {
+    "maxWaterDepth": 68,
+    "implosionChance": 0.330409
+  },
+  "createthrusters:blackstone_encased_large_cogwheel": {
+    "maxWaterDepth": 68,
+    "implosionChance": 0.330409
+  },
+  "createthrusters:blackstone_encased_shaft": {
+    "maxWaterDepth": 68,
+    "implosionChance": 0.330409
+  },
+  "createthrusters:blackstone_pipe": {
+    "maxWaterDepth": 44,
+    "implosionChance": 0.4806853
+  },
+  "createthrusters:camera": {
+    "maxWaterDepth": 64,
+    "implosionChance": 0.39013878
+  },
+  "createthrusters:celebration_thruster": {
+    "maxWaterDepth": 71,
+    "implosionChance": 0.31137055
+  },
+  "createthrusters:claw": {
+    "maxWaterDepth": 71,
+    "implosionChance": 0.31137055
+  },
+  "createthrusters:compute_module": {
+    "maxWaterDepth": 71,
+    "implosionChance": 0.31137055
+  },
+  "createthrusters:contraption_network_linker_plane": {
+    "maxWaterDepth": 25,
+    "implosionChance": 0.6
+  },
+  "createthrusters:copycat_double_button": {
+    "maxWaterDepth": 59,
+    "implosionChance": 0.39013878
+  },
+  "createthrusters:creative_advanced_contraption_controller": {
+    "maxWaterDepth": 65,
+    "implosionChance": 0.3497237
+  },
+  "createthrusters:creative_rcs_thruster": {
+    "maxWaterDepth": 76,
+    "implosionChance": 0.31137055
+  },
+  "createthrusters:diagnostic_tablet": {
+    "maxWaterDepth": 57,
+    "implosionChance": 0.43337092
+  },
+  "createthrusters:double_button": {
+    "maxWaterDepth": 59,
+    "implosionChance": 0.39013878
+  },
+  "createthrusters:entity_launcher_anchor": {
+    "maxWaterDepth": 71,
+    "implosionChance": 0.31137055
+  },
+  "createthrusters:fuel_oxidizer": {
+    "maxWaterDepth": 71,
+    "implosionChance": 0.31137055
+  },
+  "createthrusters:gyroscope_link": {
+    "maxWaterDepth": 59,
+    "implosionChance": 0.39013878
+  },
+  "createthrusters:industrial_motor": {
+    "maxWaterDepth": 71,
+    "implosionChance": 0.31137055
+  },
+  "createthrusters:large_ratchet_cogwheel": {
+    "maxWaterDepth": 71,
+    "implosionChance": 0.31137055
+  },
+  "createthrusters:launcher_endpoint": {
+    "maxWaterDepth": 25,
+    "implosionChance": 0.6
+  },
+  "createthrusters:physics_gantry_belt_wheel": {
+    "maxWaterDepth": 71,
+    "implosionChance": 0.31137055
+  },
+  "createthrusters:physics_gantry_carriage": {
+    "maxWaterDepth": 71,
+    "implosionChance": 0.31137055
+  },
+  "createthrusters:physics_gantry_shaft": {
+    "maxWaterDepth": 71,
+    "implosionChance": 0.31137055
+  },
+  "createthrusters:physics_staff_anchor": {
+    "maxWaterDepth": 44,
+    "implosionChance": 0.4806853
+  },
+  "createthrusters:plume_light": {
+    "maxWaterDepth": 25,
+    "implosionChance": 0.6
+  },
+  "createthrusters:powered_zipline": {
+    "maxWaterDepth": 71,
+    "implosionChance": 0.31137055
+  },
+  "createthrusters:ratchet_cogwheel": {
+    "maxWaterDepth": 71,
+    "implosionChance": 0.31137055
+  },
+  "createthrusters:rcs_thruster": {
+    "maxWaterDepth": 76,
+    "implosionChance": 0.31137055
+  },
+  "createthrusters:rope_knot": {
+    "maxWaterDepth": 30,
+    "implosionChance": 0.57176787
+  },
+  "createthrusters:scissor_piston": {
+    "maxWaterDepth": 77,
+    "implosionChance": 0.27459225
+  },
+  "createthrusters:scissor_piston_arm": {
+    "maxWaterDepth": 35,
+    "implosionChance": 0.5344535
+  },
+  "createthrusters:scissor_piston_link": {
+    "maxWaterDepth": 77,
+    "implosionChance": 0.27459225
+  },
+  "createthrusters:ship_control_module": {
+    "maxWaterDepth": 71,
+    "implosionChance": 0.31137055
+  },
+  "createthrusters:ship_coupler": {
+    "maxWaterDepth": 97,
+    "implosionChance": 0.18027754
+  },
+  "createthrusters:ship_dock": {
+    "maxWaterDepth": 71,
+    "implosionChance": 0.31137055
+  },
+  "createthrusters:shipping_manifest": {
+    "maxWaterDepth": 35,
+    "implosionChance": 0.5344535
+  },
+  "createthrusters:smart_battery": {
+    "maxWaterDepth": 71,
+    "implosionChance": 0.31137055
+  },
+  "createthrusters:smart_tank": {
+    "maxWaterDepth": 71,
+    "implosionChance": 0.31137055
+  },
+  "createthrusters:smart_vault": {
+    "maxWaterDepth": 71,
+    "implosionChance": 0.31137055
+  },
+  "createthrusters:speaker": {
+    "maxWaterDepth": 57,
+    "implosionChance": 0.43337092
+  },
+  "createthrusters:thruster": {
+    "maxWaterDepth": 71,
+    "implosionChance": 0.31137055
+  },
+  "createthrusters:thruster_bearing": {
+    "maxWaterDepth": 77,
+    "implosionChance": 0.27459225
+  },
+  "createthrusters:thruster_bearing_link": {
+    "maxWaterDepth": 77,
+    "implosionChance": 0.27459225
+  },
+  "createthrusters:universal_display_adapter": {
+    "maxWaterDepth": 65,
+    "implosionChance": 0.3497237
+  },
+  "createthrusters:variable_transmission": {
+    "maxWaterDepth": 71,
+    "implosionChance": 0.31137055
+  },
+  "createthrusters:vector_bearing": {
+    "maxWaterDepth": 77,
+    "implosionChance": 0.27459225
+  },
+  "createthrusters:vector_bearing_link": {
+    "maxWaterDepth": 77,
+    "implosionChance": 0.27459225
+  },
+  "createthrusters:worker_pod": {
+    "maxWaterDepth": 65,
+    "implosionChance": 0.3497237
+  },
+  "createthrusters:world_hologram_projector": {
+    "maxWaterDepth": 70,
+    "implosionChance": 0.3497237
+  },
   "delicate_dyes:blurple_jack_o_straw": {
     "maxWaterDepth": 23,
     "implosionChance": 0.5344535
