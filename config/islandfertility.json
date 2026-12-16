@@ -1,0 +1,246 @@
+{
+  "_comment": "Every island is fertile, poor or barren for each crop group below, like in Anno. 'fertileGroups' gives the chances of an island being fertile for 1, 2, 3... groups, and 'poorGroups' the chances of it being poor for 0, 1, 2, 3... groups; every other group is barren. 'near' applies right by the starter island, 'far' from 'bestOddsDistance' islands out (island grid cells), with a smooth blend in between. The starter island is fertile only for 'starterIslandFertile' and, with 'starterIslandRestBarren', barren for everything else, so players set sail to farm. 'growthSpeed' scales how fast crops grow (1 = vanilla, 0 = never); 'bonemealChance' is the chance bone meal does anything. A group lists block ids, or block tags as '#namespace:path'; crops in no group grow as normal everywhere. Changing groups or chances reshuffles every island. 'wildPlants' lists each group's wild plants: newly generated land keeps them only where the group is fertile or poor, and 'wildPatchChance' is the chance per chunk of island land to get an extra patch of a fertile (3x as likely) or poor group's wild plant. On the starter island, 'starterIslandTrees' trees are tried per chunk and 'starterIslandSugarCane' patches along the water, and 'starterIslandWildCotton' is the chance per chunk of a patch of wild cotton (Create Atmospherics' sail cloth). 'starterIslandBlockTiers' sets single crops apart from their group on the starter island (block id to fertile, poor or barren).",
+  "configVersion": 6,
+  "enabled": true,
+  "growthSpeed": {
+    "fertile": 1.25,
+    "poor": 0.35,
+    "barren": 0.0
+  },
+  "bonemealChance": {
+    "fertile": 1.0,
+    "poor": 0.35,
+    "barren": 0.0
+  },
+  "fertileGroups": {
+    "near": [
+      0.75,
+      0.22,
+      0.03
+    ],
+    "far": [
+      0.45,
+      0.4,
+      0.15
+    ]
+  },
+  "poorGroups": {
+    "near": [
+      0.0,
+      0.0,
+      0.6,
+      0.4
+    ],
+    "far": [
+      0.0,
+      0.0,
+      0.3,
+      0.5,
+      0.2
+    ]
+  },
+  "bestOddsDistance": 10.0,
+  "starterIslandFertile": [
+    "berries"
+  ],
+  "starterIslandRestBarren": true,
+  "groups": {
+    "grains": [
+      "minecraft:wheat",
+      "farm_and_charm:barley_crop",
+      "farm_and_charm:oat_crop",
+      "farm_and_charm:corn_crop",
+      "farmersdelight:rice",
+      "farmersdelight:rice_panicles",
+      "bountifulfares:maize_crop",
+      "bygone:amaranth_crop",
+      "create_bic_bit:sunflower_seeds"
+    ],
+    "roots": [
+      "minecraft:carrots",
+      "minecraft:potatoes",
+      "minecraft:beetroots",
+      "farmersdelight:onions",
+      "farm_and_charm:onion_crop",
+      "bountifulfares:leeks",
+      "bygone:plaga_crop"
+    ],
+    "vegetables": [
+      "farmersdelight:cabbages",
+      "farmersdelight:budding_tomatoes",
+      "farmersdelight:tomatoes",
+      "farm_and_charm:lettuce_crop",
+      "farm_and_charm:tomato_crop",
+      "farm_and_charm:tomato_crop_body",
+      "farmersdelight:tomatoes_on_rope"
+    ],
+    "berries": [
+      "minecraft:sweet_berry_bush",
+      "farm_and_charm:strawberry_crop",
+      "minecraft:cave_vines",
+      "minecraft:cave_vines_plant",
+      "bountifulfares:gooseberries",
+      "bygone:cave_vines",
+      "bygone:cave_vines_plant",
+      "bountifulfares:hanging_apple",
+      "bountifulfares:hanging_hoary_apple",
+      "bountifulfares:hanging_golden_apple",
+      "bountifulfares:hanging_lemon",
+      "bountifulfares:hanging_orange",
+      "bountifulfares:hanging_plum",
+      "bountifulfares:hanging_walnuts",
+      "bountifulfares:coconut",
+      "bountifulfares:hoary_apple_sapling_crop",
+      "bountifulpears:hanging_pear",
+      "nomansland:apple",
+      "nomansland:pear",
+      "vinery:apple_leaves",
+      "vinery:dark_cherry_leaves"
+    ],
+    "grapes": [
+      "vinery:red_grape_bush",
+      "vinery:white_grape_bush",
+      "vinery:jungle_grape_bush_red",
+      "vinery:jungle_grape_bush_white",
+      "vinery:savanna_grape_bush_red",
+      "vinery:savanna_grape_bush_white",
+      "vinery:taiga_grape_bush_red",
+      "vinery:taiga_grape_bush_white",
+      "vinery:grapevine_stem"
+    ],
+    "gourds": [
+      "minecraft:melon_stem",
+      "minecraft:pumpkin_stem",
+      "bountifulfares:scorchkin_stem",
+      "bountifulfares:spongekin_stem",
+      "bygone:glow_gourd_beige",
+      "bygone:glow_gourd_mauve",
+      "bygone:glow_gourd_verdant"
+    ],
+    "tea_and_herbs": [
+      "herbalbrews:tea_plant",
+      "herbalbrews:coffee_plant",
+      "herbalbrews:rooibos_plant",
+      "herbalbrews:yerba_mate_plant",
+      "brewery:hops_crop",
+      "brewery:hops_crop_body",
+      "bountifulfares:tea_shrub"
+    ],
+    "cane_and_cocoa": [
+      "minecraft:sugar_cane",
+      "minecraft:cocoa"
+    ]
+  },
+  "wildPlants": {
+    "grains": [
+      "bountifulfares:wild_wheat",
+      "bountifulfares:wild_maize",
+      "farmersdelight:wild_rice",
+      "farm_and_charm:wild_barley",
+      "farm_and_charm:wild_oat",
+      "farm_and_charm:wild_emmer",
+      "farm_and_charm:wild_corn",
+      "minecraft:sunflower",
+      "nomansland:oat_grass"
+    ],
+    "roots": [
+      "farmersdelight:wild_carrots",
+      "farmersdelight:wild_potatoes",
+      "farmersdelight:wild_beetroots",
+      "farmersdelight:wild_onions",
+      "bountifulfares:wild_carrots",
+      "bountifulfares:wild_potatoes",
+      "bountifulfares:wild_beetroots",
+      "bountifulfares:wild_leeks",
+      "farm_and_charm:wild_carrots",
+      "farm_and_charm:wild_potatoes",
+      "farm_and_charm:wild_beetroots",
+      "farm_and_charm:wild_onions"
+    ],
+    "vegetables": [
+      "farmersdelight:wild_cabbages",
+      "farmersdelight:wild_tomatoes",
+      "farm_and_charm:wild_lettuce",
+      "farm_and_charm:wild_tomatoes"
+    ],
+    "berries": [
+      "minecraft:sweet_berry_bush",
+      "bountifulfares:gooseberries",
+      "farm_and_charm:wild_strawberries",
+      "bountifulfares:wild_elderberry_vine",
+      "bountifulfares:wild_passion_fruit_vine"
+    ],
+    "grapes": [
+      "vinery:red_grape_bush",
+      "vinery:white_grape_bush",
+      "vinery:jungle_grape_bush_red",
+      "vinery:jungle_grape_bush_white",
+      "vinery:savanna_grape_bush_red",
+      "vinery:savanna_grape_bush_white",
+      "vinery:taiga_grape_bush_red",
+      "vinery:taiga_grape_bush_white"
+    ],
+    "gourds": [
+      "minecraft:pumpkin",
+      "minecraft:melon"
+    ],
+    "tea_and_herbs": [
+      "bountifulfares:tea_shrub",
+      "herbalbrews:wild_coffee_plant",
+      "herbalbrews:wild_rooibos_plant",
+      "herbalbrews:wild_yerba_mate_plant",
+      "brewery:wild_hops"
+    ],
+    "cane_and_cocoa": [
+      "minecraft:sugar_cane",
+      "minecraft:cocoa"
+    ]
+  },
+  "wildPatchChance": 0.35,
+  "starterIslandTrees": 5,
+  "starterIslandSugarCane": 1,
+  "starterIslandWildCotton": 0.15,
+  "starterIslandBlockTiers": {
+    "minecraft:sugar_cane": "poor"
+  },
+  "_grassSeedsComment": "With 'grassSeeds', the seeds that grass and ferns drop ('grassSeedBlocks'; No Man's Land only drops them when broken with a hoe) are no longer always wheat seeds: each seed from 'grassSeedReplaces' becomes one of 'grassSeedItems' that grows on that island. Every fertile crop group is equally likely, a poor group 'grassSeedPoorWeight' times as likely (0.25: four times rarer), and barren groups never drop. Away from the islands the drops stay as they were.",
+  "grassSeeds": true,
+  "grassSeedBlocks": [
+    "minecraft:short_grass",
+    "minecraft:tall_grass",
+    "minecraft:fern",
+    "minecraft:large_fern",
+    "alpinewhispers:hoarfrost_grass",
+    "alpinewhispers:tall_hoarfrost_grass",
+    "nomansland:oat_grass",
+    "nomansland:grass_sprouts",
+    "nomansland:frosted_grass",
+    "nomansland:fiddlehead"
+  ],
+  "grassSeedReplaces": [
+    "minecraft:wheat_seeds",
+    "bountifulfares:grass_seeds"
+  ],
+  "grassSeedPoorWeight": 0.25,
+  "grassSeedItems": [
+    "minecraft:wheat_seeds",
+    "farm_and_charm:barley_seeds",
+    "farm_and_charm:oat_seeds",
+    "farm_and_charm:kernels",
+    "farmersdelight:rice",
+    "bountifulfares:maize_seeds",
+    "create_bic_bit:sunflower_seeds",
+    "minecraft:beetroot_seeds",
+    "bountifulfares:leek_seeds",
+    "farmersdelight:cabbage_seeds",
+    "farmersdelight:tomato_seeds",
+    "farm_and_charm:lettuce_seeds",
+    "farm_and_charm:tomato_seeds",
+    "farm_and_charm:strawberry_seeds",
+    "vinery:red_grape_seeds",
+    "vinery:white_grape_seeds",
+    "minecraft:pumpkin_seeds",
+    "minecraft:melon_seeds",
+    "herbalbrews:coffee_beans"
+  ]
+}

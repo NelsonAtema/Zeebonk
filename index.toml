@@ -1,6 +1,10 @@
 hash-format = "sha256"
 
 [[files]]
+file = "config/CT_tablet_apps.json"
+hash = "2ad4414185df13191b8e9247bacfa39d0a19d7c6b10769b03dc4d7fd8a456685"
+
+[[files]]
 file = "config/DistantHorizons.toml"
 hash = "b74f52874b992fa9c724b5921d7ec9151cfce77cdc6b362449ed1fdebba6857f"
 
@@ -66,7 +70,7 @@ hash = "2150a9e5f1bf77a33843d3a9d290efad799e7aaf338b1f6d0bedfae190864aa8"
 
 [[files]]
 file = "config/apotheosis/enchantments.cfg"
-hash = "fd8e8c578ccc0785325110bdeb31ef8ffa760f24869eaee8c7b5958156d7a9c5"
+hash = "37b3ac9621bc4f6b40bee414c8c7414d577866f5f83da07b9ff7ced0ed520bda"
 
 [[files]]
 file = "config/apotheosis/name_generation.cfg"
@@ -338,7 +342,7 @@ hash = "2e77b1d93b40ce3f381ad7eb2a9e6d7148de917518be5c2616939a4369c4b140"
 
 [[files]]
 file = "config/create-server.toml"
-hash = "36216a05f3ed63106ba587c8c24ed6315385829e7f3dae695dcf545aba41a270"
+hash = "95425493bda11325a67f0ab087327d6bc849242d909f7f6fcf058e1bd9952df2"
 
 [[files]]
 file = "config/create_adventurers_harness-client.toml"
@@ -441,6 +445,10 @@ file = "config/create_submarine_client_state.json"
 hash = "a066e64228fb23c64792498aef801f6a89cf21fe79d339bbc51d2f2b7b8ac24c"
 
 [[files]]
+file = "config/createaerophysicsgantry-server.toml"
+hash = "ecf148a0ce313ac98e48a1a4ec27e05771cb71b9d6a5cd67da87b5e869737fdf"
+
+[[files]]
 file = "config/createbigcannons-client.toml"
 hash = "2d14d343a8fb8130c42d1b7bc9116d1646f74d9a0877d796892c6ec3b666b2b6"
 
@@ -485,8 +493,20 @@ file = "config/createthrusters-common.toml"
 hash = "c29bad34bb5fe428bed9d228134701f40e5281a4ac5c0a082bebe526c6dfa655"
 
 [[files]]
+file = "config/createthrusters-fuels.json"
+hash = "b5765ea3ea2836a920e0a0085d0d8765f0a4d20dc3d574829b89f343bfcb5ae8"
+
+[[files]]
+file = "config/createthrusters-server.toml"
+hash = "0fc60f0cae90e16e7c593ec6cf0465c0758a706fa56cd6f7279d12b22cdf2765"
+
+[[files]]
 file = "config/createthrusters-ship-map-client.toml"
 hash = "17a789440aa626d0673141cd47ac43f5b9ca4f361d0c058b6735545c41239d69"
+
+[[files]]
+file = "config/createthrusters-tablet-apps-server.toml"
+hash = "bae863653ce11ee9ab21cebf33049e854fb560a05a74be07be33c68cf2615b1e"
 
 [[files]]
 file = "config/creatorsword-common.toml"
@@ -686,7 +706,7 @@ hash = "04bb6d8a49b34188b987742c980ffa641574f98c363e735059c54fa7d085ec3e"
 
 [[files]]
 file = "config/fabric/indigo-renderer.properties"
-hash = "a3840ed3edd10795c032dfbb24a5bc88122e93bd60e9b6f5c6d59b2f64ac19d1"
+hash = "91e72fdc7cda31bdf07f6847298bb52099ea3cea9cfb487cf1777b72b6e716bb"
 
 [[files]]
 file = "config/fancytabsections-client.toml"
@@ -773,6 +793,10 @@ file = "config/fzzy_config/search.toml"
 hash = "103317c4c1c5ae1421946c921428cbfbd9b2a17ee37115d9778d0b22e3b64e19"
 
 [[files]]
+file = "config/gadgetsandgizmos_mob_haunting.json"
+hash = "726985bc36cf7d7b94244fb171d110feb91f0b05187ed881b53ed4bd7be8c349"
+
+[[files]]
 file = "config/gadgetsngizmos-camera-client.toml"
 hash = "9b27418680769eb93da260952274e209bbb40f37b36a8408ad01ca7072a14f07"
 
@@ -781,8 +805,16 @@ file = "config/gadgetsngizmos-lua-common.toml"
 hash = "9571138e1b18662f6d883a060399fa369933cefec7ef3db9ff576dfb45f010b1"
 
 [[files]]
+file = "config/gadgetsngizmos-lua-server.toml"
+hash = "70a6b90ea2759cc4f6c07ea7128116cd00a3e064de4db224c7ac4150f4f1e27d"
+
+[[files]]
 file = "config/gadgetsngizmos-overlay-client.toml"
 hash = "41f1a4ec850b852bf8c71d423cbfd239f7511bb6fa669b3c28653de78e499392"
+
+[[files]]
+file = "config/gadgetsngizmos-server.toml"
+hash = "3f96ab4c4e282ebdb5b79eea7f513df8a72b05e5046494c75c64fef0e8bd9b31"
 
 [[files]]
 file = "config/gadgetsngizmos/versioned_popups.json"
@@ -818,11 +850,15 @@ hash = "0ffd5c6bbbef97a20440e74aabaab9634b692f003014a16e2a71916b7dca9982"
 
 [[files]]
 file = "config/handson_delight.properties"
-hash = "0998d62e8f26a5a8e18873ebda7b03c2b1e2406cca8d2c14dc4ec171125e91b0"
+hash = "c1d476df3af867b1ac16b156869007f00ce373e032b1c269bc20c2c03276ba76"
 
 [[files]]
 file = "config/handson_fishing-client.toml"
 hash = "23e3606af9e42ee936cfd1e21fcfa76472f8172d778306f31d34029841826418"
+
+[[files]]
+file = "config/handson_fishing-server.toml"
+hash = "92daac065918204963de90da66096ea2a75cc79916b52883f19cb9f110a9c72f"
 
 [[files]]
 file = "config/handson_letsdo-book.properties"
@@ -830,7 +866,7 @@ hash = "4da1fef09e64a605fa7d18af6c92311465faab0d92cd76ef76a96f9a3a354c2c"
 
 [[files]]
 file = "config/handson_letsdo.properties"
-hash = "73ee15bdf8baeeaad8bbc3a452ee067a4fd9f4fdb06d8f32c80893384b1fabc5"
+hash = "01748aebeb6a8d8ef49ee7480ca283bf8acc361e5ba64a0bff45eb27d9d858e2"
 
 [[files]]
 file = "config/herbalbrews-common.toml"
@@ -961,8 +997,24 @@ file = "config/irons_spellbooks_spell_config/irons_spellbooks/example.txt"
 hash = "3d3c7988569350c0645c8dac8b62bc1e39a0ac4732d92895a6b20823a177d5b0"
 
 [[files]]
+file = "config/islandbosses.json"
+hash = "6c234b8812ec2eb418f290c7bdb4f6fc7fc5fb40b8c437eb2a51a801331baeb6"
+
+[[files]]
+file = "config/islandfertility.json"
+hash = "4fdbd6061cd2c5a3181741142d6352690a9518edf535dd9ec6ba891ba927d46c"
+
+[[files]]
+file = "config/islandlivestock.json"
+hash = "edd22864cee3a9dddfd52f95a206a3a18132e28980fb63f2ddfae1050c1de43a"
+
+[[files]]
 file = "config/islandstructures-client.json"
 hash = "c5e71455c756118de7e6466c3d9daf295ed15f1f7f25fccfb2ad441bb2f1915a"
+
+[[files]]
+file = "config/islandstructures.json"
+hash = "43fb2521591f65dacea75010b46bd31a8c47defcbbdba7b6854e0a29444bc15f"
 
 [[files]]
 file = "config/item_descriptions.toml"
@@ -1023,6 +1075,10 @@ hash = "6ae8d648fa40673be9775e3a9b02b5d6ed64414a019167dee78288ada8e56bc0"
 [[files]]
 file = "config/jei/client/ingredient-list-type-sort-order.ini"
 hash = "baeee86304457737bc6ba13260efcee90c28ba703b78c85d7f58385616904ee4"
+
+[[files]]
+file = "config/jei/client/jei-client.ini"
+hash = "e5eee38c6aca547bcba7b9fe8eeb9b83f02d3713e228012ec079d47e91b320f2"
 
 [[files]]
 file = "config/jei/client/recipe-category-sort-order.ini"
@@ -1111,6 +1167,10 @@ hash = "7b4511666c59569d069406bf10cc7c70006dfb1632aa76fe560b25b989f1830d"
 [[files]]
 file = "config/loconautics-experimental.toml"
 hash = "bbf6784af03b256ae4ab06fb5de4b7985b5603d304c7314abb7ba084f19df657"
+
+[[files]]
+file = "config/loconautics-server.toml"
+hash = "c7dd6b6f3e52f8dde6522499421dad52d3487c3d240d512e5c30c1d781a83a29"
 
 [[files]]
 file = "config/mezz_config/client/default/settings.ini"
@@ -1279,6 +1339,10 @@ hash = "bd56ab7bbaa867616d599bd7b11814dec32e5b5318887d769d79f616cb4296f2"
 [[files]]
 file = "config/pickupnotifier/pickupnotifier-client.toml"
 hash = "079be54b7b6059b2864b3ed140dc1e20219589f6afba32dc4ff203c981ea6a4e"
+
+[[files]]
+file = "config/pickupnotifier/pickupnotifier-server.toml"
+hash = "f307605d2e9622fcb9290a02a28c37febfe87676faebe600899c339c1f9453e4"
 
 [[files]]
 file = "config/pipeorgans-client.toml"
@@ -1562,7 +1626,7 @@ hash = "183f7bcbc15af22fb2aa882af16da9299f333e9c87f04aa25679112adb309590"
 
 [[files]]
 file = "config/starcatcher-server.toml"
-hash = "30c8c13be767a047321aa24e950aaa998e49944c6c943d048dc892b7d638f777"
+hash = "d6be823f61e1883371de110ed8614ea4d4ac89e8a226794fdd6eabbddaac652f"
 
 [[files]]
 file = "config/submarine_hull.json"
@@ -2289,7 +2353,7 @@ metafile = true
 
 [[files]]
 file = "mods/islandstructures-1.0.0.jar"
-hash = "bc6de343104785afe8b65a441ccd5e9ceff2e0b32d812b9f6fb567eea445e2d8"
+hash = "b4d99c7723179369755af43c1c7ee301d4eabe9e4d6d7f53696a8795ca2e999e"
 
 [[files]]
 file = "mods/item-descriptions.pw.toml"

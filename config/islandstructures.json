@@ -1,0 +1,124 @@
+{
+  "_comment": "Every island gets exactly one structure, from one group in 'groups'; islands next to each other always get different groups. Mountainous islands get an underground (cave) structure, flat islands a surface one. The island players start on gets 'starterStructure' (underground, near spawn) and nothing else; No Man's Land's Meeting Point goes on the nearest flat neighbouring island. Modded structures never generate on their own any more, except the mods in 'alwaysAllowed' (ocean-floor things that are not on islands). Vanilla structures are unchanged. Changes only affect chunks that have not been generated yet.",
+  "starterGroup": "nomansland",
+  "starterStructure": "nomansland:alchemist_ruins",
+  "_entranceComment": "When the starter structure is underground, a stairwell leads down to it from the surface (No Man's Land's deep well, with as many flights of stairs as it takes, and a short tunnel at the bottom). Worlds made before this get it the next time the server starts.",
+  "starterStructureEntrance": true,
+  "_starterCookComment": "The cook, the first quest giver (he teaches how islands differ in soil), waits in the treeline along one of the starter island's beaches, looking out to sea; he is put there once per world, soon after the first player joins (if he is killed or moved he is not put back; /islandquest placecook looks for a spot again, /islandquest spawn cook places one where you stand).",
+  "starterCook": true,
+  "_starterChestComment": "A chest in the starter structure's first room holds these items ('item id' or 'item id count'). The blaze burners let players make brass (for Create, and Create Atmospherics' instruments) without going to the Nether. Worlds made before this get the chest the next time the server starts; an empty list means no chest.",
+  "starterChest": [
+    "create:blaze_burner 2"
+  ],
+  "_appleTreesComment": "Oak and dark oak leaves drop no apples; instead 'starterAppleTrees' apple trees ('starterAppleTree', a tree feature: Bountiful Fares' apple tree, whose apples hang under the leaves and grow back) are planted on grass 10 to 40 blocks from world spawn, once per world. Worlds made before this get them the next time the server starts; 0 plants none.",
+  "starterAppleTrees": 3,
+  "starterAppleTree": "bountifulfares:apple",
+  "_seasonTemperatureComment": "Legendary Survival Overhaul only knows the seasons of Serene Seasons and Ecliptic Seasons. With 'seasonTemperatureToLSO', Create Atmospherics' seasons count towards LSO's temperature: Atmospherics' seasonal shift of the air where the player stands (about +18 C at midsummer, -24 C at midwinter, less in the tropics) times 'seasonTemperatureScale' (0.5 gives about +7 and -10, close to LSO's own season settings), fading out underground. Takes effect when the server starts.",
+  "seasonTemperatureToLSO": true,
+  "seasonTemperatureScale": 0.5,
+  "_starterSpringComment": "With 'starterIslandSpring', Create Atmospherics' seasons skip the starter island and the sea round it (as far as the island's own area reaches): it stays in mid spring all year while the rest of the world has its seasons (crops, frost, snow, leaves, colours and temperature all follow). A season forced by command still counts there too. Takes effect when the server starts.",
+  "starterIslandSpring": true,
+  "_starterDrainComment": "Hunger and thirst (Legendary Survival Overhaul) drain at 'starterIslandDrainScale' of their usual speed while a player is on the starter island or the sea round it (0.6: 40% slower, 1: as elsewhere). Works out the same area as 'starterIslandSpring', even with that off.",
+  "starterIslandDrainScale": 0.6,
+  "_starterBerryComment": "With 'starterIslandBerryBushesHarmless', berry bushes do not hurt anyone on the starter island or the sea round it (they still slow you down).",
+  "starterIslandBerryBushesHarmless": true,
+  "_starterOreComment": "With 'starterIslandNoInfectedOre', Born in Chaos' infected diamond ore is turned back into stone (or deepslate) on the starter island and under its sea, as each chunk there loads.",
+  "starterIslandNoInfectedOre": true,
+  "_starterNoSpawnComment": "Mobs in 'starterIslandNoSpawn' (entity ids) do not spawn by themselves on the starter island or in the sea round it; spawn eggs, spawners and /summon still work, and ones already there stay.",
+  "starterIslandNoSpawn": [
+    "hybrid_aquatic:orca",
+    "hybrid_aquatic:whale_shark",
+    "whaleborne:hullback"
+  ],
+  "_climateComment": "With 'climateBands', the climate depends on how far north or south of the starter island you are, counted in islands (Survival Island's spacing between island centres; north is towards negative Z). Up to 'coldNorthFromIslands' islands north and 'hotSouthFromIslands' islands south there are only cold and temperate biomes. Further north it is mostly frozen (snowy land, frozen oceans; 'northTemperatureShift', higher is colder), further south only warm and hot biomes (jungle, desert, savanna, warm oceans; 'southTemperatureShift', higher is hotter). 'climateTransitionIslands' is how wide the change-over is. Only land generated from now on is affected; restart the server after changing these.",
+  "climateBands": true,
+  "coldNorthFromIslands": 10.0,
+  "hotSouthFromIslands": 10.0,
+  "climateTransitionIslands": 1.0,
+  "northTemperatureShift": 0.95,
+  "southTemperatureShift": 0.6,
+  "_climateBiomesComment": "On top of that, the biomes themselves are sorted: winter biomes (snow and ice) only appear past 'coldNorthFromIslands' islands north, warm ones (sunny and summery: jungle, desert, savanna, badlands, warm oceans...) only past 'hotSouthFromIslands' islands south, wherever their own mod places them. Coral reefs stay out of the north. Biomes are sorted by their tags, temperature and name; 'warmBiomes', 'winterBiomes', 'notNorthBiomes' and 'neutralBiomes' (anywhere) take biome ids and overrule that for biomes that are sorted wrongly.",
+  "warmBiomes": [],
+  "winterBiomes": [],
+  "notNorthBiomes": [],
+  "neutralBiomes": [
+    "minecraft:mushroom_fields",
+    "minecraft:stony_peaks",
+    "hybrid_aquatic:sulfuric_caves",
+    "hybrid_aquatic:tide_pools"
+  ],
+  "meetingPointOnNeighbourIsland": true,
+  "_mountainComment": "An island counts as mountainous when its highest tenth of land is at least this many blocks above sea level.",
+  "mountainHeight": 40,
+  "_terrainComment": "Keeps island terrain solid: no hollow mountains, arches, thin rock needles or rock floating in the air. Those come from big caves carved out of the islands above the sea and from the terrain noise taking over the surface. Caves fade out between 'caveFadeFrom' and 'caveFadeTo' (Y), so there are no caves above about sea level; 'terrainFactorFloor' is how firmly the land keeps a normal surface (higher: steadier); 'terrainJaggedness' scales the sharp mountain peaks (1: unchanged). Set 'smoothTerrain' to false for Survival Island's own terrain. Changes only affect chunks that have not been generated yet; next to land generated before, they can leave a visible step.",
+  "smoothTerrain": true,
+  "terrainFactorFloor": 4.0,
+  "terrainJaggedness": 1.0,
+  "caveFadeFrom": 50,
+  "caveFadeTo": 66,
+  "groups": {
+    "nomansland": [
+      "nomansland"
+    ],
+    "mowziesmobs": [
+      "mowziesmobs"
+    ],
+    "apotheosis": [
+      "apotheosis"
+    ],
+    "ec_ad": [
+      "ec_ad"
+    ],
+    "cult_of_azazel": [
+      "netherman"
+    ],
+    "holyhell": [
+      "holyhell"
+    ],
+    "galosphere": [
+      "galosphere"
+    ],
+    "bygone": [
+      "bygone"
+    ],
+    "envelope": [
+      "envelope"
+    ],
+    "letsdo": [
+      "bakery",
+      "brewery"
+    ],
+    "loconautics": [
+      "loconautics"
+    ],
+    "lighthouses": [
+      "oceanvillagertrader",
+      "ruined_lighthouse"
+    ]
+  },
+  "alwaysAllowed": [
+    "betteroceanmonuments",
+    "hybrid_aquatic",
+    "ocean_mermaid_statue"
+  ],
+  "_beachComment": "Sand beaches along island coasts, not on cliff coasts. The walkable (dry) beach changes width along the coast: often about 'beachWidth' blocks, in stretches up to 'beachMaxWidth', sometimes narrower. It rises gently from the water until it meets the island's land at the same height; where the island is too steep it is built out into the sea. Under water it keeps sloping gently down. Beaches are beach biome, so palm trees grow there. 'beachSandDepth' is how deep the sand goes (sandstone below). Where a beach faces the open sea (not in bays, lagoons or rivers), the sand level with the water is made 'beachOpenWidth' to 'beachOpenMaxWidth' blocks wide, built out into the sea where the land is too high; cliff coasts keep no beach. Changes only affect chunks that have not been generated yet.",
+  "beaches": true,
+  "beachWidth": 10,
+  "beachMaxWidth": 20,
+  "beachSandDepth": 6,
+  "beachOpenWidth": 20,
+  "beachOpenMaxWidth": 30,
+  "_dropsComment": "Sea creatures only drop items when a player or a player's pet kills them (or hits them shortly before they die). When other mobs eat them, or they die some other way (stranded on a beach, for example), they drop nothing, so the sea does not fill up with items. This also covers Hybrid Aquatic fish such as herring and mackerel, which drop a fish every time they are hurt.",
+  "noDropsFromSeaPredatorKills": true,
+  "_guideComment": "If true, every player gets an Island Survey Notebook the first time they join the server. Off: Basil the cook hands it out with his quest.",
+  "giveGuideOnFirstJoin": false,
+  "_startItemsComment": "Items every new player gets the first time they join the server (item ids; 'mod:item' or 'mod:item*count'). Players who joined before this list was added do not get them.",
+  "firstJoinItems": [],
+  "_farOnlyComment": "Mods whose structures and mobs stay far from the starter island: the number is the distance in blocks from world spawn. Their structures generate the mod's own way (not one per island), only that far out; their mobs do not spawn closer (natural spawns, structure and camp spawns, reinforcements). Spawn eggs, spawners and /summon still work everywhere. Structures only change in chunks that have not been generated yet.",
+  "farOnlyMods": {
+    "treasures_of_the_dead": 5000
+  },
+  "_discoveryComment": "The first player to step ashore on an island discovers it: everyone hears 'discoverySound' (a sound id; empty for a goat horn) and the discoverer names the island. Players who land there later see its name and who discovered it.",
+  "islandDiscovery": true,
+  "discoverySound": "islandstructures:foghorn"
+}

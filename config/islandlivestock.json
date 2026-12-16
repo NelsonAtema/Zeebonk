@@ -1,0 +1,48 @@
+{
+  "_comment": "Farm animals by island, like crop fertility: every island raises a few livestock groups and their animals only spawn by themselves there (spawn eggs, spawners, breeding and thrown eggs work anywhere). The starter island raises none; its neighbours always raise 'neighbourGroup' and at least 'neighbourMinGroups' groups. Animals not in any group (deer, foxes, rabbits, llamas...) spawn as they always did.",
+  "enabled": true,
+  "_groupsComment": "Livestock groups: entity ids. An id of a mod that is not installed is skipped.",
+  "groups": {
+    "cattle": [
+      "minecraft:cow"
+    ],
+    "pigs": [
+      "minecraft:pig"
+    ],
+    "sheep": [
+      "minecraft:sheep",
+      "alpinewhispers:alpine_sheep"
+    ],
+    "poultry": [
+      "minecraft:chicken",
+      "bygone:duck",
+      "nomansland:goose"
+    ],
+    "goats": [
+      "minecraft:goat"
+    ],
+    "horses": [
+      "minecraft:horse",
+      "minecraft:donkey"
+    ]
+  },
+  "_countComment": "How many groups an island raises: the chance of each number (they need not add up to 1).",
+  "groupsPerIsland": {
+    "1": 0.35,
+    "2": 0.45,
+    "3": 0.2
+  },
+  "neighbourGroup": "poultry",
+  "neighbourMinGroups": 2,
+  "_herdComment": "On an island that raises livestock, round each player now and then a small herd of one of its animals appears on grass ('herdEverySeconds', 'herdChance'), between 'herdMinDistance' and 'herdMaxDistance' blocks away, unless 'herdCap' farm animals are already within 'herdCapRadius' blocks.",
+  "herdEverySeconds": 30,
+  "herdChance": 0.5,
+  "herdMinSize": 2,
+  "herdMaxSize": 4,
+  "herdMinDistance": 24,
+  "herdMaxDistance": 56,
+  "herdCap": 10,
+  "herdCapRadius": 64,
+  "_starterComment": "With 'removeWildOnStarter', farm animals that roam the starter island by themselves are taken away. Named, leashed, tamed, saddled, ridden and bred ones, young ones, and ones in a pen (fences round them) stay.",
+  "removeWildOnStarter": true
+}

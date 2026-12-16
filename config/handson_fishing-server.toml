@@ -1,0 +1,8 @@
+#Every landed fish keeps its weight and stars, and is drawn in the world by its weight. Off: fish stay plain and stack.
+trophy_weights = true
+#Tell each player once, on the action bar, what their first casts teach: bait, the strike, a fish too strong for the rod, fillets.
+hints = true
+#A hooked fish gets away when the angler cranks on long at the line's top, or leaves the line slack for seconds. Off: a hooked fish is never lost.
+lose_fish = true
+#Fish live in the water: schools, air gulps, bottom feeding, leaps and hunts near players, and quiet lakes get a few fish. Off: fish swim as their own mods make them (takes effect for fish loaded after the change).
+fish_life = true
