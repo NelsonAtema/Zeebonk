@@ -706,7 +706,7 @@ hash = "04bb6d8a49b34188b987742c980ffa641574f98c363e735059c54fa7d085ec3e"
 
 [[files]]
 file = "config/fabric/indigo-renderer.properties"
-hash = "91e72fdc7cda31bdf07f6847298bb52099ea3cea9cfb487cf1777b72b6e716bb"
+hash = "842a4af0b20cee5a78a6f7b7627757aa01200277bd70bb15c217db10526ff92c"
 
 [[files]]
 file = "config/fancytabsections-client.toml"
@@ -850,7 +850,7 @@ hash = "0ffd5c6bbbef97a20440e74aabaab9634b692f003014a16e2a71916b7dca9982"
 
 [[files]]
 file = "config/handson_delight.properties"
-hash = "c1d476df3af867b1ac16b156869007f00ce373e032b1c269bc20c2c03276ba76"
+hash = "ac6641efb3bb51a73f563d8e248d2e39c45e3c3e7bb0288ea1c3fec0b5218dff"
 
 [[files]]
 file = "config/handson_fishing-client.toml"
@@ -866,7 +866,7 @@ hash = "4da1fef09e64a605fa7d18af6c92311465faab0d92cd76ef76a96f9a3a354c2c"
 
 [[files]]
 file = "config/handson_letsdo.properties"
-hash = "01748aebeb6a8d8ef49ee7480ca283bf8acc361e5ba64a0bff45eb27d9d858e2"
+hash = "6546c33a7894cbe8690679c439f57220e6694e54765829fe3901f8102d579fab"
 
 [[files]]
 file = "config/herbalbrews-common.toml"
@@ -1011,6 +1011,10 @@ hash = "edd22864cee3a9dddfd52f95a206a3a18132e28980fb63f2ddfae1050c1de43a"
 [[files]]
 file = "config/islandstructures-client.json"
 hash = "c5e71455c756118de7e6466c3d9daf295ed15f1f7f25fccfb2ad441bb2f1915a"
+
+[[files]]
+file = "config/islandstructures-satchel-order.txt"
+hash = "b2c28850262b1bfd6f5487f7a39a34b6635f89778a879bce85cdd23e019762a1"
 
 [[files]]
 file = "config/islandstructures.json"
@@ -1802,7 +1806,7 @@ hash = "6773339ec09b5934faf3ae7019b3b8640f156f94a304c6a8941b690c8ff297b9"
 
 [[files]]
 file = "config/xaero/minimap/profiles/entity_radar_categories/default.cfg.json"
-hash = "6f19e46eed5f2c2f4712c1d92065adfb2ff8f31385cd043075a360eb545f7d72"
+hash = "764730b9344a8f634c7f5fe6dc490f7a9e4a73c156d9391a58b3b7c8b28e038d"
 
 [[files]]
 file = "config/xaero/minimap/profiles/info_display_config/default.cfg.txt"
@@ -2353,7 +2357,7 @@ metafile = true
 
 [[files]]
 file = "mods/islandstructures-1.0.0.jar"
-hash = "b4d99c7723179369755af43c1c7ee301d4eabe9e4d6d7f53696a8795ca2e999e"
+hash = "8acec1f47b5e54dffad04061dd0e52a1cd3805bc724935bad0fbb00e0a22d875"
 
 [[files]]
 file = "mods/item-descriptions.pw.toml"
