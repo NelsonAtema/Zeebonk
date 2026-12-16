@@ -1,0 +1,4 @@
+- Picked-up items now go to your main inventory first, then the Legendary Inventory extra rows, and only then the hotbar (existing stacks still get topped up).
+- With the inventory expanded (Tab), clicking where the crafting arrow was no longer opens JEI's "Show all recipes".
+- Cotton seeds count as seeds.
+- The pack no longer overwrites your Diegesis book size/position setting.
