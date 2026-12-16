@@ -20,7 +20,11 @@
       "whitelistedBlockTags": [
         "minecraft:leaves"
       ],
-      "whitelistedBlocks": [],
+      "whitelistedBlocks": [
+        "bountifulfares:palm_crown",
+        "bountifulfares:palm_frond",
+        "bountifulfares:wall_palm_frond"
+      ],
       "blacklistedBlocks": []
     }
   },

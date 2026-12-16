@@ -618,7 +618,7 @@ hash = "e3d77311435b43fba8fc7688d3314b694edf06f46ef2f8e05cb42e0d07acb445"
 
 [[files]]
 file = "config/efallingtrees_common.json"
-hash = "ebfdbf46f00e9361bb5e127da87d3da0807e2a7699254863357c5a26a6382356"
+hash = "d37906622e1d6a8f2c536799aeb3c7a5444e408cefa47f721a9804c16bdfbe74"
 
 [[files]]
 file = "config/elemental_wizards_rpg/effects_v2.json"
@@ -706,7 +706,7 @@ hash = "04bb6d8a49b34188b987742c980ffa641574f98c363e735059c54fa7d085ec3e"
 
 [[files]]
 file = "config/fabric/indigo-renderer.properties"
-hash = "30b38010f0cb4e89679f5cfd64cc0be16079fea641006ac0def04d913cc0ab6b"
+hash = "7ad90c41a5cfa0ff64816bf9bf47873bcea013f77b5cf7c68aa713c7911cf929"
 
 [[files]]
 file = "config/fancytabsections-client.toml"
@@ -850,7 +850,7 @@ hash = "0ffd5c6bbbef97a20440e74aabaab9634b692f003014a16e2a71916b7dca9982"
 
 [[files]]
 file = "config/handson_delight.properties"
-hash = "ed3af663709f40d884e9c4b6b4021f8f94a807895417f04b64490c573a3ab4f3"
+hash = "e048ce644df78496583f8db5305b3b6f51345fe2a4f880af41d31afc914c025d"
 
 [[files]]
 file = "config/handson_fishing-client.toml"
@@ -866,7 +866,7 @@ hash = "4da1fef09e64a605fa7d18af6c92311465faab0d92cd76ef76a96f9a3a354c2c"
 
 [[files]]
 file = "config/handson_letsdo.properties"
-hash = "9f357a069017561d8df339f680f3a9bc56f4ce73f4e17da37d410fabd83759ba"
+hash = "d09058889b2034a7a45798a3d82ffa5d6888430b3e9a1d88349b7e7b1e329399"
 
 [[files]]
 file = "config/herbalbrews-common.toml"
@@ -2353,7 +2353,7 @@ metafile = true
 
 [[files]]
 file = "mods/islandstructures-1.0.0.jar"
-hash = "8acec1f47b5e54dffad04061dd0e52a1cd3805bc724935bad0fbb00e0a22d875"
+hash = "da4156208cd4136fd87326c18f7fadbf9d6f639b8b91fd948a1758d96f5ea2ba"
 
 [[files]]
 file = "mods/item-descriptions.pw.toml"
