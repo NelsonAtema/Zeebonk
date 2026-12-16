@@ -21,6 +21,7 @@ COPIED = ["config", "defaultconfigs"]
 # each player's own
 SKIP = re.compile(r"(^|/)(spark|backups?|logs?|cache)(/|$)|\.(hprof|log|bak|old)$|resourceful-config-web\.json$"
                   r"|^iris\.properties$"
+                  r"|^islandstructures-satchel-order\.txt$"  # each player's own satchel order (Z-014)
                   r"|^jei/world/"  # JEI's bookmarks and lookup history, per world and server
                   r"|(^|/)voicechat/(voicechat-client\.properties|player-volumes\.properties|category-volumes\.properties|username-cache\.json)$", re.I)
 MAX_CONFIG_FILE = 2 * 1024 * 1024

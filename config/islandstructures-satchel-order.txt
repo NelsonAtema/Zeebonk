@@ -1,8 +1,0 @@
-# Satchel wheel order, one item per line (first seen first). Reorder lines to reorder the wheel; delete the file to start over.
-minecraft:apple
-chalk:chalk
-nomansland:hardtack
-minecraft:potion#minecraft:healing
-minecraft:cooked_beef
-legendarysurvivaloverhaul:bandage
-legendarysurvivaloverhaul:purified_water_bottle
