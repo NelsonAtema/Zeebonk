@@ -2762,10 +2762,6 @@ hash = "76d5d02f763396b0277ed4497cba7d93a065eb73c6a3c4277c4c4c26db0ab743"
 metafile = true
 
 [[files]]
-file = "notes.txt"
-hash = "7218064d09d1714883667f62fc331ab485954a96f7c9e537b780d36f92f6f725"
-
-[[files]]
 file = "resourcepacks/darkest-ages-mobs-fresh-animations.pw.toml"
 hash = "9fb38ee8e075b2e0f4bb086751047fdb91116154b535a102e2de7273eb9be2aa"
 metafile = true
