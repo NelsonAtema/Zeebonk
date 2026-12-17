@@ -23,9 +23,12 @@ SKIP = re.compile(r"(^|/)(spark|backups?|logs?|cache)(/|$)|\.(hprof|log|bak|old)
                   r"|^iris\.properties$"
                   r"|^islandstructures-satchel-order\.txt$"  # each player's own satchel order (Z-014)
                   r"|^diegesis-book\.properties$"  # where each player left the Diegesis 3D book (written by the game)
+                  r"|(^|/)worldedit(/|$)"  # WorldEdit is the user's own tool (LOCAL_ONLY)
                   r"|^jei/world/"  # JEI's bookmarks and lookup history, per world and server
                   r"|(^|/)voicechat/(voicechat-client\.properties|player-volumes\.properties|category-volumes\.properties|username-cache\.json)$", re.I)
 MAX_CONFIG_FILE = 2 * 1024 * 1024
+# the user's own tools, never shipped to friends (mods and their config folders)
+LOCAL_ONLY = re.compile(r"^worldedit", re.I)
 
 
 def q(v):
@@ -73,13 +76,16 @@ def sync_content(d):
         with open(m, "rb") as f:
             t = tomllib.load(f)
         fn = t["filename"]
+        if LOCAL_ONLY.search(fn):
+            covered.add(fn)
+            continue
         if not os.path.isfile(os.path.join(src, fn)):
             continue  # disabled or removed
         covered.add(fn)
         stem = os.path.basename(m)[: -len(".pw.toml")] if m.endswith(".pw.toml") else os.path.basename(m)[: -len(".toml")]
         write_meta(os.path.join(dst, stem + ".pw.toml"), t.get("name", fn), fn, t["download"], t.get("update", {}))
     raw = [f for f in os.listdir(src) if os.path.isfile(os.path.join(src, f)) and f not in covered
-           and not f.endswith((".disabled", ".pw.toml")) and f.lower().endswith((".jar", ".zip"))]
+           and not f.endswith((".disabled", ".pw.toml")) and f.lower().endswith((".jar", ".zip")) and not LOCAL_ONLY.search(f)]
     hashes = {sha1(os.path.join(src, f)): f for f in raw}
     found = modrinth("version_files", {"algorithm": "sha1", "hashes": list(hashes)}) if hashes else {}
     for h, f in hashes.items():
