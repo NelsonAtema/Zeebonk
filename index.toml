@@ -702,7 +702,7 @@ hash = "04bb6d8a49b34188b987742c980ffa641574f98c363e735059c54fa7d085ec3e"
 
 [[files]]
 file = "config/fabric/indigo-renderer.properties"
-hash = "1700436457c2d13c9d77be084dc309df90d471ef879d1377b6e4333ea080af67"
+hash = "795b1deb68ff1d506025f20479cd0df41c0ab71d66f3cc0a7811e3276cafd94b"
 
 [[files]]
 file = "config/fancytabsections-client.toml"
@@ -842,11 +842,11 @@ hash = "d6bee13ae45904562fc651630ce48fa4e70cd3853fe2f488403c9b67d0c74c2a"
 
 [[files]]
 file = "config/handson_delight-book.properties"
-hash = "0ffd5c6bbbef97a20440e74aabaab9634b692f003014a16e2a71916b7dca9982"
+hash = "6b4c60cd7bda07b8b151d9f2293454024b7a9ba719069a888d33769c09b2e372"
 
 [[files]]
 file = "config/handson_delight.properties"
-hash = "d5ca9f4580d5b0ab7efb00a9fbfade2800e4f195126928c7a918fa2cbb91d5b3"
+hash = "0ef2326a6a657c7b1f46ad9b3e6c49e7795e6fa164a6cd6e4b2d75301f4f81e5"
 
 [[files]]
 file = "config/handson_fishing-client.toml"
@@ -858,11 +858,11 @@ hash = "92daac065918204963de90da66096ea2a75cc79916b52883f19cb9f110a9c72f"
 
 [[files]]
 file = "config/handson_letsdo-book.properties"
-hash = "4da1fef09e64a605fa7d18af6c92311465faab0d92cd76ef76a96f9a3a354c2c"
+hash = "44744ee6ea22a7175c2bd52ce6f019994ef45337bc87e436526f1b8ca02d250c"
 
 [[files]]
 file = "config/handson_letsdo.properties"
-hash = "b81dd86f11ff9138893460c470625ceea01da547fedecb422af7a27f342120fd"
+hash = "4f050acdcb4d87336e5f63d91f5d931c01dda6f69fb59582968c9a7a1deda987"
 
 [[files]]
 file = "config/herbalbrews-common.toml"
@@ -1146,7 +1146,7 @@ hash = "90314f94a26e8dbd8910021a76891563c0680bf998d5e806781cb5a6ea3a59e6"
 
 [[files]]
 file = "config/libtooltips-client.toml"
-hash = "3d22c035f212734ebac6ce02312424a0e16a075a9e0b6d1a46d4cf17ff580b36"
+hash = "16f3c870c09819d23fdf138f630852ed523a8a92c0101ab215d78fa38f3412a0"
 
 [[files]]
 file = "config/lithium.properties"
@@ -1618,11 +1618,11 @@ hash = "697766868cb4e9665943fdd2343a727fadc9ce013b85213985260c1dd51c91fb"
 
 [[files]]
 file = "config/starcatcher-client.toml"
-hash = "183f7bcbc15af22fb2aa882af16da9299f333e9c87f04aa25679112adb309590"
+hash = "5ba2d3e0170f957bf94c8dc06f83a1a92e0b256fd7e04011c0f57a6d32cdf2c8"
 
 [[files]]
 file = "config/starcatcher-server.toml"
-hash = "d6be823f61e1883371de110ed8614ea4d4ac89e8a226794fdd6eabbddaac652f"
+hash = "226681316073734a0fb4c2b4772f1b89d0640a9fecc87c5daa6e3c5aa4ae1338"
 
 [[files]]
 file = "config/submarine_hull.json"
@@ -2349,7 +2349,7 @@ metafile = true
 
 [[files]]
 file = "mods/islandstructures-1.0.0.jar"
-hash = "720d4f912f1fffd210760cf0765631c732ac2e48dabef82e3d98bf75b83884f9"
+hash = "993b565b6c479a25fd6fc8fa0f56c1ceb4c9b817f6e82da68f15a69e2fc30177"
 
 [[files]]
 file = "mods/item-descriptions.pw.toml"
@@ -2683,7 +2683,7 @@ metafile = true
 
 [[files]]
 file = "mods/starcatcher.pw.toml"
-hash = "f179032cdce1f4633b67b95367ff26f430ecf3dbdbbf5943610a0ba6e01703f2"
+hash = "2159d3763ebd0b61205fbfe4884ba8804cccf3bc5a3b45f3e7ecb0b2ea6bfa14"
 metafile = true
 
 [[files]]
