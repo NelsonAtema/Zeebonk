@@ -29,6 +29,8 @@ SKIP = re.compile(r"(^|/)(spark|backups?|logs?|cache)(/|$)|\.(hprof|log|bak|old)
 MAX_CONFIG_FILE = 2 * 1024 * 1024
 # the user's own tools, never shipped to friends (mods and their config folders)
 LOCAL_ONLY = re.compile(r"^worldedit", re.I)
+# config files the pack keeps as they are in the pack: the user's own Prism copy is not synced over them
+PINNED = re.compile(r"^flightboost\.json$", re.I)  # the pack ships multiplier 3.0; the user plays with their own value
 
 
 def q(v):
@@ -65,6 +67,12 @@ def sha1(p):
 
 def sync_content(d):
     src, dst = os.path.join(SRC, d), os.path.join(PACK, d)
+    pinned = {}
+    for root, _, files in os.walk(dst):
+        for f in files:
+            r = os.path.relpath(os.path.join(root, f), dst).replace("\\", "/")
+            if PINNED.search(r):
+                pinned[r] = open(os.path.join(root, f), "rb").read()
     shutil.rmtree(dst, ignore_errors=True)
     if not os.path.isdir(src):
         return
@@ -103,16 +111,25 @@ def sync_content(d):
 
 def sync_copied(d):
     src, dst = os.path.join(SRC, d), os.path.join(PACK, d)
+    pinned = {}
+    for root, _, files in os.walk(dst):
+        for f in files:
+            r = os.path.relpath(os.path.join(root, f), dst).replace("\\", "/")
+            if PINNED.search(r):
+                pinned[r] = open(os.path.join(root, f), "rb").read()
     shutil.rmtree(dst, ignore_errors=True)
     for root, dirs, files in os.walk(src):
         rel = os.path.relpath(root, src).replace("\\", "/")
         dirs[:] = [x for x in dirs if not SKIP.search(f"{rel}/{x}/")]
         for f in files:
             p, r = os.path.join(root, f), f"{rel}/{f}".lstrip("./")
-            if SKIP.search(r) or os.path.getsize(p) > MAX_CONFIG_FILE:
+            if SKIP.search(r) or PINNED.search(r) or os.path.getsize(p) > MAX_CONFIG_FILE:
                 continue
             os.makedirs(os.path.join(dst, os.path.dirname(r)), exist_ok=True)
             shutil.copy2(p, os.path.join(dst, r))
+    for r, data in pinned.items():
+        os.makedirs(os.path.join(dst, os.path.dirname(r)), exist_ok=True)
+        open(os.path.join(dst, r), "wb").write(data)
 
 
 def bump():
