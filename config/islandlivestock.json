@@ -44,5 +44,7 @@
   "herdCap": 10,
   "herdCapRadius": 64,
   "_starterComment": "With 'removeWildOnStarter', farm animals that roam the starter island by themselves are taken away. Named, leashed, tamed, saddled, ridden and bred ones, young ones, and ones in a pen (fences round them) stay.",
-  "removeWildOnStarter": true
+  "removeWildOnStarter": true,
+  "_starterRabbitsComment": "Rabbits live on the starter island: while a player is near spawn they are topped up to 'starterRabbits' (0: none are placed).",
+  "starterRabbits": 6
 }
