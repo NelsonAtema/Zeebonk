@@ -1,0 +1,8 @@
+#Fluid Tanks holding lava warm the area around them, like a lit Blaze Burner.
+factoryHeat = true
+#Chests in any structure can hold a few ice or sun fern leaves.
+fernLeafLoot = true
+#Chance, in percent, that a chest holds fern leaves.
+# Default: 21
+# Range: 0 ~ 100
+fernLeafChance = 21

@@ -21205,6 +21205,10 @@
     "maxWaterDepth": 103,
     "implosionChance": 0.05
   },
+  "islandstructures:camp_embers": {
+    "maxWaterDepth": 29,
+    "implosionChance": 0.4806853
+  },
   "islandstructures:cook_trunk": {
     "maxWaterDepth": 103,
     "implosionChance": 0.05
@@ -27756,6 +27760,10 @@
   "minecraft:zombie_wall_head": {
     "maxWaterDepth": 44,
     "implosionChance": 0.4806853
+  },
+  "moonlight:spawn_box": {
+    "maxWaterDepth": 267,
+    "implosionChance": 0.05
   },
   "mowziesmobs:clawed_log": {
     "maxWaterDepth": 44,
@@ -35532,10 +35540,6 @@
   "starcatcher:display": {
     "maxWaterDepth": 30,
     "implosionChance": 0.5
-  },
-  "starcatcher:fish_of_the_day_calendar": {
-    "maxWaterDepth": 25,
-    "implosionChance": 0.55
   },
   "starcatcher:fisherman_hat_black": {
     "maxWaterDepth": 15,

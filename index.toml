@@ -549,6 +549,14 @@ file = "config/dndecor-server.toml"
 hash = "c1048c2d0455dbc9510aee18da9ad728cf21ca7307aaea4c3a5490ac90f3bb2d"
 
 [[files]]
+file = "config/dummmmmmy-client.toml"
+hash = "ca39ea621add2f88bc72245f8c69046c783ac4b90d4b102459722ab3945abdc0"
+
+[[files]]
+file = "config/dummmmmmy-common.toml"
+hash = "9867888efe0d40714c8ba340f7310a7a5b7bcfcc2e31ebb9d299bbae86a68b51"
+
+[[files]]
 file = "config/dungeon_difficulty/client_settings.json"
 hash = "7a1fa28792c72a61f7fb5fe97152802a5be79d94bd6e395a6e311e04b301d035"
 
@@ -702,7 +710,7 @@ hash = "04bb6d8a49b34188b987742c980ffa641574f98c363e735059c54fa7d085ec3e"
 
 [[files]]
 file = "config/fabric/indigo-renderer.properties"
-hash = "42055ef38a3c168f2f697edb8d281094bfc412fb1e070621d8f6b7ee89061aab"
+hash = "34f149a8113e3af02383bf19a62175920ac7459f9f29fae6a19c55bbc136e751"
 
 [[files]]
 file = "config/fancytabsections-client.toml"
@@ -846,7 +854,7 @@ hash = "6b4c60cd7bda07b8b151d9f2293454024b7a9ba719069a888d33769c09b2e372"
 
 [[files]]
 file = "config/handson_delight.properties"
-hash = "94f8feb1dd90da8426359ecbfbf02117e3aaea6da95b133288189c8713e805b3"
+hash = "059c265365f8a89eb34f3ba93eb266c15f007b5ac9a9d9ea329def656d201e2e"
 
 [[files]]
 file = "config/handson_fishing-client.toml"
@@ -862,7 +870,7 @@ hash = "44744ee6ea22a7175c2bd52ce6f019994ef45337bc87e436526f1b8ca02d250c"
 
 [[files]]
 file = "config/handson_letsdo.properties"
-hash = "14fc6b7e08d1af401e3e59503143e1ea70659e20b9327a2fb6c51293e558de85"
+hash = "7c38f1e088a1c7a0ded42b504a583d3c43d12f410991f7c30431d3507813ef61"
 
 [[files]]
 file = "config/herbalbrews-common.toml"
@@ -1066,7 +1074,7 @@ hash = "2e5119684366f75bc8a6df871381c6094a812cadd0d5ed0547405b5f1353f9e1"
 
 [[files]]
 file = "config/jei/client/ingredient-list-mod-sort-order.ini"
-hash = "6ae8d648fa40673be9775e3a9b02b5d6ed64414a019167dee78288ada8e56bc0"
+hash = "ba320b5374887e9d18ae28a5499a4b7ff3fc61e528159006ac089e8a7f33de65"
 
 [[files]]
 file = "config/jei/client/ingredient-list-type-sort-order.ini"
@@ -1194,7 +1202,11 @@ hash = "cda1de84880f439d9c8a025861a483d51972e76b8a5a6a253dd0196aec821ac5"
 
 [[files]]
 file = "config/moonlight-client.toml"
-hash = "70bf06a1baa99b6c6edbe9a324ccfe5f92536ba4eebee90523dfddd22554d07a"
+hash = "ff882ce9fa798be0764a564b0cdfd753b6d0dd0a8307700a34569bfd998a3adf"
+
+[[files]]
+file = "config/moonlight-common.toml"
+hash = "a6d5e783dc1469e925d4cf62f17a94ee2dff4ff025d9ed9e61b129581019cdf3"
 
 [[files]]
 file = "config/more_relics/effects_v1.json"
@@ -1493,6 +1505,10 @@ file = "config/serilum/wanderingtradermayleave.json"
 hash = "e7a5e854cd887ac9baffadf99da0b1e3eacb82b29af431e3c757b32f6c28c444"
 
 [[files]]
+file = "config/shodslsointegration-common.toml"
+hash = "52fd541bdfdaf54035ab5939a590dfd956b2e5c9c9621de84f50f45f8a16fe3e"
+
+[[files]]
 file = "config/simplebedrockmodel-client.toml"
 hash = "c70883fb0c920dac43a7ba14702b39471209930b4359fb2c65a9705855da645d"
 
@@ -1626,7 +1642,7 @@ hash = "226681316073734a0fb4c2b4772f1b89d0640a9fecc87c5daa6e3c5aa4ae1338"
 
 [[files]]
 file = "config/submarine_hull.json"
-hash = "04ef08dd3d2404675054ea6ba248812594f7451e4efc478b0b0080eade2be954"
+hash = "16e5b166044ee321765b4e9a4724dbee93280021fd9d1a0f4fa6fc1791b3411c"
 
 [[files]]
 file = "config/survivalisland.json"
@@ -2349,7 +2365,7 @@ metafile = true
 
 [[files]]
 file = "mods/islandstructures-1.0.0.jar"
-hash = "e121ad9cfb508835b003229889c99067656fd4016753fb36a8ae4be667d2787d"
+hash = "ef4d3bf295b3b971ed7ceb57dc382577798481a94d5d17b71cb8349661aa1ab1"
 
 [[files]]
 file = "mods/item-descriptions.pw.toml"
@@ -2507,8 +2523,18 @@ hash = "d25a0b085c9102bfb4a92c60e879415d4b2755af9e4327e5ccdb00d6c2e4785a"
 metafile = true
 
 [[files]]
+file = "mods/mmmmmmmmmmmm.pw.toml"
+hash = "5b831c95dd3ba28d1d4c4f1d2c0aa297d76e916d231d611625a8bee20dc2ec59"
+metafile = true
+
+[[files]]
 file = "mods/modernfix.pw.toml"
 hash = "75659e976a2e2b0ea2c5c6c75bb8b2bb7e125522396fb6a219f5181c9168b559"
+metafile = true
+
+[[files]]
+file = "mods/moonlight.pw.toml"
+hash = "2bf2cbd5c448b3d1cda08777ba1ee9496a3954d1f787bd41e49868cb7825ccc6"
 metafile = true
 
 [[files]]
@@ -2659,6 +2685,11 @@ metafile = true
 [[files]]
 file = "mods/searchables.pw.toml"
 hash = "faf1f8648904bd6ba375e621731feca5019c3264a20bbdc4f9e352866440b7e8"
+metafile = true
+
+[[files]]
+file = "mods/shods-legendary-survival-overhaul-integration.pw.toml"
+hash = "358571d1e46951cb9b1a38a625bcf9fc6bd1f8b1235a6fbc89920b872311f468"
 metafile = true
 
 [[files]]
