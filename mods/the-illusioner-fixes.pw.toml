@@ -1,0 +1,12 @@
+name = "The Illusioner Fixes"
+filename = "illusioner-fixes-1.7.0-1.21.1-neoforge.jar"
+side = "both"
+
+[download]
+hash = "fc38139ddaa1981c4201848c7096e6af6a3d76e0"
+hash-format = "sha1"
+mode = "metadata:curseforge"
+
+[update.curseforge]
+file-id = 10344935
+project-id = 1817831

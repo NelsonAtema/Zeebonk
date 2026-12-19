@@ -70,7 +70,7 @@ hash = "2150a9e5f1bf77a33843d3a9d290efad799e7aaf338b1f6d0bedfae190864aa8"
 
 [[files]]
 file = "config/apotheosis/enchantments.cfg"
-hash = "37b3ac9621bc4f6b40bee414c8c7414d577866f5f83da07b9ff7ced0ed520bda"
+hash = "306495fb9d2f13261a85b8f2dc54582007f6d689a59015ec2ec3aea784e5b93f"
 
 [[files]]
 file = "config/apotheosis/name_generation.cfg"
@@ -710,7 +710,7 @@ hash = "04bb6d8a49b34188b987742c980ffa641574f98c363e735059c54fa7d085ec3e"
 
 [[files]]
 file = "config/fabric/indigo-renderer.properties"
-hash = "34f149a8113e3af02383bf19a62175920ac7459f9f29fae6a19c55bbc136e751"
+hash = "1ac65d91254d71c422ed90afc3dde79500d1bb79d104914325aacaecfb84b783"
 
 [[files]]
 file = "config/fancytabsections-client.toml"
@@ -854,7 +854,7 @@ hash = "6b4c60cd7bda07b8b151d9f2293454024b7a9ba719069a888d33769c09b2e372"
 
 [[files]]
 file = "config/handson_delight.properties"
-hash = "059c265365f8a89eb34f3ba93eb266c15f007b5ac9a9d9ea329def656d201e2e"
+hash = "d48223ebbc5993043324228f5715ea3543355e3f6bb2a105bd37545f97e1dc06"
 
 [[files]]
 file = "config/handson_fishing-client.toml"
@@ -870,7 +870,7 @@ hash = "44744ee6ea22a7175c2bd52ce6f019994ef45337bc87e436526f1b8ca02d250c"
 
 [[files]]
 file = "config/handson_letsdo.properties"
-hash = "7c38f1e088a1c7a0ded42b504a583d3c43d12f410991f7c30431d3507813ef61"
+hash = "5143f9ddbd0cce397f3708f344c48967bda08246fe4fb4c3c161e67ed4023b1c"
 
 [[files]]
 file = "config/herbalbrews-common.toml"
@@ -911,6 +911,10 @@ hash = "47ed1cfaa7ffca04a04ab850b2938fd52c09d1b44cfa3e2980878e166b0cbd87"
 [[files]]
 file = "config/i_want_a_better_font/installed.json"
 hash = "c9d2f5b63b0871b3f210622c02467ccd1869cc13eb0797e2e3a3a7c6c3204953"
+
+[[files]]
+file = "config/illusioner.properties"
+hash = "a75e18aba87edaa6a9bcdc4650226bfa6f0a1e6586999065fc513960e5ea391f"
 
 [[files]]
 file = "config/immediatelyfast.json"
@@ -1074,7 +1078,7 @@ hash = "2e5119684366f75bc8a6df871381c6094a812cadd0d5ed0547405b5f1353f9e1"
 
 [[files]]
 file = "config/jei/client/ingredient-list-mod-sort-order.ini"
-hash = "ba320b5374887e9d18ae28a5499a4b7ff3fc61e528159006ac089e8a7f33de65"
+hash = "6997a8ad1c3d250a01c0ce55f6468d3136a11a60e24d98bc3666ec80fab03666"
 
 [[files]]
 file = "config/jei/client/ingredient-list-type-sort-order.ini"
@@ -2365,7 +2369,7 @@ metafile = true
 
 [[files]]
 file = "mods/islandstructures-1.0.0.jar"
-hash = "ef4d3bf295b3b971ed7ceb57dc382577798481a94d5d17b71cb8349661aa1ab1"
+hash = "666074dc0c49dbd74fb9b40b07e77e78c10f72ad250a6681365e57b3fb47dad6"
 
 [[files]]
 file = "mods/item-descriptions.pw.toml"
@@ -2730,6 +2734,16 @@ metafile = true
 [[files]]
 file = "mods/survival-island.pw.toml"
 hash = "fbecbdaf03626a06e3b2315b52c0f7d4621ae95972b1a6663da569c94675dc2c"
+metafile = true
+
+[[files]]
+file = "mods/the-illusioner-fixes.pw.toml"
+hash = "3ddf40338f50292a00de5d79d7080089e8fe24a10705d45b804eb571f0beafe6"
+metafile = true
+
+[[files]]
+file = "mods/the-illusioner.pw.toml"
+hash = "2a658a8408b495a8fd323762fb0d4d98dd436030937710919a5f2ce910f4ca3d"
 metafile = true
 
 [[files]]

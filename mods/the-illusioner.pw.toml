@@ -1,0 +1,12 @@
+name = "The Illusioner"
+filename = "the-illusioner-1.5.2-1.21.1-neoforge.jar"
+side = "both"
+
+[download]
+hash = "717dc20c406b1dccabc9eeacf95e391916f893bb"
+hash-format = "sha1"
+mode = "metadata:curseforge"
+
+[update.curseforge]
+file-id = 10332394
+project-id = 1805888
