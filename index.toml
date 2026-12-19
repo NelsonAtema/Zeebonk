@@ -710,7 +710,7 @@ hash = "04bb6d8a49b34188b987742c980ffa641574f98c363e735059c54fa7d085ec3e"
 
 [[files]]
 file = "config/fabric/indigo-renderer.properties"
-hash = "7848545a3fa17085785cd9ceac0900fc7fb433a5955ec969a72ff20ba6712349"
+hash = "0856a66af20752cb61b2cefdddea0847decbbfde9bfac946573a7d51051f2391"
 
 [[files]]
 file = "config/fancytabsections-client.toml"
@@ -854,7 +854,7 @@ hash = "6b4c60cd7bda07b8b151d9f2293454024b7a9ba719069a888d33769c09b2e372"
 
 [[files]]
 file = "config/handson_delight.properties"
-hash = "54494be73c70a391dfdcfd1c247bec158fcb1785a5999c988a2ee678780b5ad8"
+hash = "5757c5a3e22eab893a377605e43d6d09a53c868492ee2d9957755b1e63ddfab0"
 
 [[files]]
 file = "config/handson_fishing-client.toml"
@@ -870,7 +870,7 @@ hash = "44744ee6ea22a7175c2bd52ce6f019994ef45337bc87e436526f1b8ca02d250c"
 
 [[files]]
 file = "config/handson_letsdo.properties"
-hash = "2b936a6c9619192f146aaef5fbc08b522b010318116a0643829cdb0ec573936e"
+hash = "01309bc463d15d07d9836c83558ebb395463b25525370d193b4053be8f94328e"
 
 [[files]]
 file = "config/herbalbrews-common.toml"
@@ -2369,7 +2369,7 @@ metafile = true
 
 [[files]]
 file = "mods/islandstructures-1.0.0.jar"
-hash = "872044d41cc42da0b9a9440fa2adec75a4ee9ad791bc1710c3cc0fe87d8d2f5f"
+hash = "277e35abaecb9b9126031e593b26c7731d7d69ab5a89af544878f926c5489940"
 
 [[files]]
 file = "mods/item-descriptions.pw.toml"
