@@ -3353,6 +3353,54 @@
     "maxWaterDepth": 44,
     "implosionChance": 0.36137056
   },
+  "brick_and_mortar:ash_tile_slab": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "brick_and_mortar:ash_tile_stairs": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "brick_and_mortar:ash_tile_wall": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "brick_and_mortar:ash_tiles": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "brick_and_mortar:black_ash_brick_slab": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "brick_and_mortar:black_ash_brick_stairs": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "brick_and_mortar:black_ash_brick_wall": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "brick_and_mortar:black_ash_bricks": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "brick_and_mortar:black_ash_tile_slab": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "brick_and_mortar:black_ash_tile_stairs": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "brick_and_mortar:black_ash_tile_wall": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "brick_and_mortar:black_ash_tiles": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
   "brick_and_mortar:black_brick_slab": {
     "maxWaterDepth": 72,
     "implosionChance": 0.30540898
@@ -3366,6 +3414,38 @@
     "implosionChance": 0.30540898
   },
   "brick_and_mortar:black_bricks": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "brick_and_mortar:black_soul_ash_brick_slab": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "brick_and_mortar:black_soul_ash_brick_stairs": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "brick_and_mortar:black_soul_ash_brick_wall": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "brick_and_mortar:black_soul_ash_bricks": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "brick_and_mortar:black_soul_ash_tile_slab": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "brick_and_mortar:black_soul_ash_tile_stairs": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "brick_and_mortar:black_soul_ash_tile_wall": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "brick_and_mortar:black_soul_ash_tiles": {
     "maxWaterDepth": 72,
     "implosionChance": 0.30540898
   },
@@ -3689,6 +3769,38 @@
     "maxWaterDepth": 72,
     "implosionChance": 0.30540898
   },
+  "brick_and_mortar:gray_ash_brick_slab": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "brick_and_mortar:gray_ash_brick_stairs": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "brick_and_mortar:gray_ash_brick_wall": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "brick_and_mortar:gray_ash_bricks": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "brick_and_mortar:gray_ash_tile_slab": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "brick_and_mortar:gray_ash_tile_stairs": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "brick_and_mortar:gray_ash_tile_wall": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "brick_and_mortar:gray_ash_tiles": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
   "brick_and_mortar:gray_brick_slab": {
     "maxWaterDepth": 72,
     "implosionChance": 0.30540898
@@ -3702,6 +3814,38 @@
     "implosionChance": 0.30540898
   },
   "brick_and_mortar:gray_bricks": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "brick_and_mortar:gray_soul_ash_brick_slab": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "brick_and_mortar:gray_soul_ash_brick_stairs": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "brick_and_mortar:gray_soul_ash_brick_wall": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "brick_and_mortar:gray_soul_ash_bricks": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "brick_and_mortar:gray_soul_ash_tile_slab": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "brick_and_mortar:gray_soul_ash_tile_stairs": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "brick_and_mortar:gray_soul_ash_tile_wall": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "brick_and_mortar:gray_soul_ash_tiles": {
     "maxWaterDepth": 72,
     "implosionChance": 0.30540898
   },
@@ -4109,6 +4253,38 @@
     "maxWaterDepth": 50,
     "implosionChance": 0.30540898
   },
+  "brick_and_mortar:soul_ash_brick_slab": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "brick_and_mortar:soul_ash_brick_stairs": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "brick_and_mortar:soul_ash_brick_wall": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "brick_and_mortar:soul_ash_bricks": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "brick_and_mortar:soul_ash_tile_slab": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "brick_and_mortar:soul_ash_tile_stairs": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "brick_and_mortar:soul_ash_tile_wall": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "brick_and_mortar:soul_ash_tiles": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
   "brick_and_mortar:soul_nether_brick_slab": {
     "maxWaterDepth": 72,
     "implosionChance": 0.30540898
@@ -4218,6 +4394,70 @@
     "implosionChance": 0.30540898
   },
   "brick_and_mortar:tan_tiles": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "brick_and_mortar:white_ash_brick_slab": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "brick_and_mortar:white_ash_brick_stairs": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "brick_and_mortar:white_ash_brick_wall": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "brick_and_mortar:white_ash_bricks": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "brick_and_mortar:white_ash_tile_slab": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "brick_and_mortar:white_ash_tile_stairs": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "brick_and_mortar:white_ash_tile_wall": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "brick_and_mortar:white_ash_tiles": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "brick_and_mortar:white_soul_ash_brick_slab": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "brick_and_mortar:white_soul_ash_brick_stairs": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "brick_and_mortar:white_soul_ash_brick_wall": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "brick_and_mortar:white_soul_ash_bricks": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "brick_and_mortar:white_soul_ash_tile_slab": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "brick_and_mortar:white_soul_ash_tile_stairs": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "brick_and_mortar:white_soul_ash_tile_wall": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "brick_and_mortar:white_soul_ash_tiles": {
     "maxWaterDepth": 72,
     "implosionChance": 0.30540898
   },
@@ -35720,6 +35960,1062 @@
   "struts:girder_strut_structure": {
     "maxWaterDepth": 85,
     "implosionChance": 0.25540897
+  },
+  "supplementaries:ash": {
+    "maxWaterDepth": 17,
+    "implosionChance": 0.585469
+  },
+  "supplementaries:ash_bricks": {
+    "maxWaterDepth": 68,
+    "implosionChance": 0.330409
+  },
+  "supplementaries:ash_bricks_slab": {
+    "maxWaterDepth": 68,
+    "implosionChance": 0.330409
+  },
+  "supplementaries:ash_bricks_stairs": {
+    "maxWaterDepth": 68,
+    "implosionChance": 0.330409
+  },
+  "supplementaries:ash_bricks_wall": {
+    "maxWaterDepth": 68,
+    "implosionChance": 0.330409
+  },
+  "supplementaries:ashen_basalt": {
+    "maxWaterDepth": 42,
+    "implosionChance": 0.37263414
+  },
+  "supplementaries:awning": {
+    "maxWaterDepth": 29,
+    "implosionChance": 0.4806853
+  },
+  "supplementaries:awning_black": {
+    "maxWaterDepth": 29,
+    "implosionChance": 0.4806853
+  },
+  "supplementaries:awning_blue": {
+    "maxWaterDepth": 29,
+    "implosionChance": 0.4806853
+  },
+  "supplementaries:awning_brown": {
+    "maxWaterDepth": 29,
+    "implosionChance": 0.4806853
+  },
+  "supplementaries:awning_cyan": {
+    "maxWaterDepth": 29,
+    "implosionChance": 0.4806853
+  },
+  "supplementaries:awning_gray": {
+    "maxWaterDepth": 29,
+    "implosionChance": 0.4806853
+  },
+  "supplementaries:awning_green": {
+    "maxWaterDepth": 29,
+    "implosionChance": 0.4806853
+  },
+  "supplementaries:awning_light_blue": {
+    "maxWaterDepth": 29,
+    "implosionChance": 0.4806853
+  },
+  "supplementaries:awning_light_gray": {
+    "maxWaterDepth": 29,
+    "implosionChance": 0.4806853
+  },
+  "supplementaries:awning_lime": {
+    "maxWaterDepth": 29,
+    "implosionChance": 0.4806853
+  },
+  "supplementaries:awning_magenta": {
+    "maxWaterDepth": 29,
+    "implosionChance": 0.4806853
+  },
+  "supplementaries:awning_orange": {
+    "maxWaterDepth": 29,
+    "implosionChance": 0.4806853
+  },
+  "supplementaries:awning_pink": {
+    "maxWaterDepth": 29,
+    "implosionChance": 0.4806853
+  },
+  "supplementaries:awning_purple": {
+    "maxWaterDepth": 29,
+    "implosionChance": 0.4806853
+  },
+  "supplementaries:awning_red": {
+    "maxWaterDepth": 29,
+    "implosionChance": 0.4806853
+  },
+  "supplementaries:awning_white": {
+    "maxWaterDepth": 29,
+    "implosionChance": 0.4806853
+  },
+  "supplementaries:awning_yellow": {
+    "maxWaterDepth": 29,
+    "implosionChance": 0.4806853
+  },
+  "supplementaries:bamboo_spikes": {
+    "maxWaterDepth": 40,
+    "implosionChance": 0.39013878
+  },
+  "supplementaries:barnacles": {
+    "maxWaterDepth": 21,
+    "implosionChance": 0.5463528
+  },
+  "supplementaries:bellows": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.31137055
+  },
+  "supplementaries:blackboard": {
+    "maxWaterDepth": 63,
+    "implosionChance": 0.36137056
+  },
+  "supplementaries:blackstone_lamp": {
+    "maxWaterDepth": 68,
+    "implosionChance": 0.330409
+  },
+  "supplementaries:blackstone_tile": {
+    "maxWaterDepth": 68,
+    "implosionChance": 0.330409
+  },
+  "supplementaries:blackstone_tile_slab": {
+    "maxWaterDepth": 68,
+    "implosionChance": 0.330409
+  },
+  "supplementaries:blackstone_tile_stairs": {
+    "maxWaterDepth": 68,
+    "implosionChance": 0.330409
+  },
+  "supplementaries:blackstone_tile_wall": {
+    "maxWaterDepth": 68,
+    "implosionChance": 0.330409
+  },
+  "supplementaries:blaze_rod": {
+    "maxWaterDepth": 17,
+    "implosionChance": 0.5875
+  },
+  "supplementaries:block_generator": {
+    "maxWaterDepth": 25,
+    "implosionChance": 0.6
+  },
+  "supplementaries:book_pile": {
+    "maxWaterDepth": 23,
+    "implosionChance": 0.5344535
+  },
+  "supplementaries:book_pile_horizontal": {
+    "maxWaterDepth": 23,
+    "implosionChance": 0.5344535
+  },
+  "supplementaries:breeze_rod": {
+    "maxWaterDepth": 21,
+    "implosionChance": 0.5875
+  },
+  "supplementaries:bubble_block": {
+    "maxWaterDepth": 15,
+    "implosionChance": 0.6
+  },
+  "supplementaries:bunting_black": {
+    "maxWaterDepth": 15,
+    "implosionChance": 0.6
+  },
+  "supplementaries:bunting_blue": {
+    "maxWaterDepth": 15,
+    "implosionChance": 0.6
+  },
+  "supplementaries:bunting_brown": {
+    "maxWaterDepth": 15,
+    "implosionChance": 0.6
+  },
+  "supplementaries:bunting_cyan": {
+    "maxWaterDepth": 15,
+    "implosionChance": 0.6
+  },
+  "supplementaries:bunting_gray": {
+    "maxWaterDepth": 15,
+    "implosionChance": 0.6
+  },
+  "supplementaries:bunting_green": {
+    "maxWaterDepth": 15,
+    "implosionChance": 0.6
+  },
+  "supplementaries:bunting_light_blue": {
+    "maxWaterDepth": 15,
+    "implosionChance": 0.6
+  },
+  "supplementaries:bunting_light_gray": {
+    "maxWaterDepth": 15,
+    "implosionChance": 0.6
+  },
+  "supplementaries:bunting_lime": {
+    "maxWaterDepth": 15,
+    "implosionChance": 0.6
+  },
+  "supplementaries:bunting_magenta": {
+    "maxWaterDepth": 15,
+    "implosionChance": 0.6
+  },
+  "supplementaries:bunting_orange": {
+    "maxWaterDepth": 15,
+    "implosionChance": 0.6
+  },
+  "supplementaries:bunting_pink": {
+    "maxWaterDepth": 15,
+    "implosionChance": 0.6
+  },
+  "supplementaries:bunting_purple": {
+    "maxWaterDepth": 15,
+    "implosionChance": 0.6
+  },
+  "supplementaries:bunting_red": {
+    "maxWaterDepth": 15,
+    "implosionChance": 0.6
+  },
+  "supplementaries:bunting_wall_black": {
+    "maxWaterDepth": 15,
+    "implosionChance": 0.6
+  },
+  "supplementaries:bunting_wall_blue": {
+    "maxWaterDepth": 15,
+    "implosionChance": 0.6
+  },
+  "supplementaries:bunting_wall_brown": {
+    "maxWaterDepth": 15,
+    "implosionChance": 0.6
+  },
+  "supplementaries:bunting_wall_cyan": {
+    "maxWaterDepth": 15,
+    "implosionChance": 0.6
+  },
+  "supplementaries:bunting_wall_gray": {
+    "maxWaterDepth": 15,
+    "implosionChance": 0.6
+  },
+  "supplementaries:bunting_wall_green": {
+    "maxWaterDepth": 15,
+    "implosionChance": 0.6
+  },
+  "supplementaries:bunting_wall_light_blue": {
+    "maxWaterDepth": 15,
+    "implosionChance": 0.6
+  },
+  "supplementaries:bunting_wall_light_gray": {
+    "maxWaterDepth": 15,
+    "implosionChance": 0.6
+  },
+  "supplementaries:bunting_wall_lime": {
+    "maxWaterDepth": 15,
+    "implosionChance": 0.6
+  },
+  "supplementaries:bunting_wall_magenta": {
+    "maxWaterDepth": 15,
+    "implosionChance": 0.6
+  },
+  "supplementaries:bunting_wall_orange": {
+    "maxWaterDepth": 15,
+    "implosionChance": 0.6
+  },
+  "supplementaries:bunting_wall_pink": {
+    "maxWaterDepth": 15,
+    "implosionChance": 0.6
+  },
+  "supplementaries:bunting_wall_purple": {
+    "maxWaterDepth": 15,
+    "implosionChance": 0.6
+  },
+  "supplementaries:bunting_wall_red": {
+    "maxWaterDepth": 15,
+    "implosionChance": 0.6
+  },
+  "supplementaries:bunting_wall_white": {
+    "maxWaterDepth": 15,
+    "implosionChance": 0.6
+  },
+  "supplementaries:bunting_wall_yellow": {
+    "maxWaterDepth": 15,
+    "implosionChance": 0.6
+  },
+  "supplementaries:bunting_white": {
+    "maxWaterDepth": 15,
+    "implosionChance": 0.6
+  },
+  "supplementaries:bunting_yellow": {
+    "maxWaterDepth": 15,
+    "implosionChance": 0.6
+  },
+  "supplementaries:cage": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "supplementaries:candle_holder": {
+    "maxWaterDepth": 15,
+    "implosionChance": 0.6
+  },
+  "supplementaries:candle_holder_black": {
+    "maxWaterDepth": 15,
+    "implosionChance": 0.6
+  },
+  "supplementaries:candle_holder_blue": {
+    "maxWaterDepth": 15,
+    "implosionChance": 0.6
+  },
+  "supplementaries:candle_holder_brown": {
+    "maxWaterDepth": 15,
+    "implosionChance": 0.6
+  },
+  "supplementaries:candle_holder_cyan": {
+    "maxWaterDepth": 15,
+    "implosionChance": 0.6
+  },
+  "supplementaries:candle_holder_gray": {
+    "maxWaterDepth": 15,
+    "implosionChance": 0.6
+  },
+  "supplementaries:candle_holder_green": {
+    "maxWaterDepth": 15,
+    "implosionChance": 0.6
+  },
+  "supplementaries:candle_holder_light_blue": {
+    "maxWaterDepth": 15,
+    "implosionChance": 0.6
+  },
+  "supplementaries:candle_holder_light_gray": {
+    "maxWaterDepth": 15,
+    "implosionChance": 0.6
+  },
+  "supplementaries:candle_holder_lime": {
+    "maxWaterDepth": 15,
+    "implosionChance": 0.6
+  },
+  "supplementaries:candle_holder_magenta": {
+    "maxWaterDepth": 15,
+    "implosionChance": 0.6
+  },
+  "supplementaries:candle_holder_orange": {
+    "maxWaterDepth": 15,
+    "implosionChance": 0.6
+  },
+  "supplementaries:candle_holder_pink": {
+    "maxWaterDepth": 15,
+    "implosionChance": 0.6
+  },
+  "supplementaries:candle_holder_purple": {
+    "maxWaterDepth": 15,
+    "implosionChance": 0.6
+  },
+  "supplementaries:candle_holder_red": {
+    "maxWaterDepth": 15,
+    "implosionChance": 0.6
+  },
+  "supplementaries:candle_holder_white": {
+    "maxWaterDepth": 15,
+    "implosionChance": 0.6
+  },
+  "supplementaries:candle_holder_yellow": {
+    "maxWaterDepth": 15,
+    "implosionChance": 0.6
+  },
+  "supplementaries:cannon": {
+    "maxWaterDepth": 130,
+    "implosionChance": 0.05
+  },
+  "supplementaries:cannonball": {
+    "maxWaterDepth": 101,
+    "implosionChance": 0.15540898
+  },
+  "supplementaries:checker_block": {
+    "maxWaterDepth": 68,
+    "implosionChance": 0.330409
+  },
+  "supplementaries:checker_slab": {
+    "maxWaterDepth": 68,
+    "implosionChance": 0.330409
+  },
+  "supplementaries:clock_block": {
+    "maxWaterDepth": 54,
+    "implosionChance": 0.25540897
+  },
+  "supplementaries:cog_block": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "supplementaries:confetti_litter": {
+    "maxWaterDepth": 15,
+    "implosionChance": 0.6
+  },
+  "supplementaries:copper_sconce": {
+    "maxWaterDepth": 15,
+    "implosionChance": 0.6
+  },
+  "supplementaries:copper_wall_sconce": {
+    "maxWaterDepth": 15,
+    "implosionChance": 0.6
+  },
+  "supplementaries:crank": {
+    "maxWaterDepth": 37,
+    "implosionChance": 0.52299964
+  },
+  "supplementaries:crystal_display": {
+    "maxWaterDepth": 35,
+    "implosionChance": 0.5344535
+  },
+  "supplementaries:daub": {
+    "maxWaterDepth": 41,
+    "implosionChance": 0.38637057
+  },
+  "supplementaries:daub_brace": {
+    "maxWaterDepth": 41,
+    "implosionChance": 0.38637057
+  },
+  "supplementaries:daub_cross_brace": {
+    "maxWaterDepth": 41,
+    "implosionChance": 0.38637057
+  },
+  "supplementaries:daub_frame": {
+    "maxWaterDepth": 41,
+    "implosionChance": 0.38637057
+  },
+  "supplementaries:deepslate_lamp": {
+    "maxWaterDepth": 84,
+    "implosionChance": 0.23040898
+  },
+  "supplementaries:doormat": {
+    "maxWaterDepth": 17,
+    "implosionChance": 0.585469
+  },
+  "supplementaries:end_stone_lamp": {
+    "maxWaterDepth": 86,
+    "implosionChance": 0.2197415
+  },
+  "supplementaries:enderman_head": {
+    "maxWaterDepth": 44,
+    "implosionChance": 0.4806853
+  },
+  "supplementaries:enderman_wall_head": {
+    "maxWaterDepth": 44,
+    "implosionChance": 0.4806853
+  },
+  "supplementaries:exposed_copper_sconce": {
+    "maxWaterDepth": 15,
+    "implosionChance": 0.6
+  },
+  "supplementaries:exposed_copper_wall_sconce": {
+    "maxWaterDepth": 15,
+    "implosionChance": 0.6
+  },
+  "supplementaries:faucet": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.2742142
+  },
+  "supplementaries:feather_block": {
+    "maxWaterDepth": 23,
+    "implosionChance": 0.5344535
+  },
+  "supplementaries:fine_wood": {
+    "maxWaterDepth": 44,
+    "implosionChance": 0.36137056
+  },
+  "supplementaries:fine_wood_slab": {
+    "maxWaterDepth": 44,
+    "implosionChance": 0.36137056
+  },
+  "supplementaries:fine_wood_stairs": {
+    "maxWaterDepth": 44,
+    "implosionChance": 0.36137056
+  },
+  "supplementaries:fire_pit": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "supplementaries:flag_black": {
+    "maxWaterDepth": 32,
+    "implosionChance": 0.4806853
+  },
+  "supplementaries:flag_blue": {
+    "maxWaterDepth": 32,
+    "implosionChance": 0.4806853
+  },
+  "supplementaries:flag_brown": {
+    "maxWaterDepth": 32,
+    "implosionChance": 0.4806853
+  },
+  "supplementaries:flag_cyan": {
+    "maxWaterDepth": 32,
+    "implosionChance": 0.4806853
+  },
+  "supplementaries:flag_gray": {
+    "maxWaterDepth": 32,
+    "implosionChance": 0.4806853
+  },
+  "supplementaries:flag_green": {
+    "maxWaterDepth": 32,
+    "implosionChance": 0.4806853
+  },
+  "supplementaries:flag_light_blue": {
+    "maxWaterDepth": 32,
+    "implosionChance": 0.4806853
+  },
+  "supplementaries:flag_light_gray": {
+    "maxWaterDepth": 32,
+    "implosionChance": 0.4806853
+  },
+  "supplementaries:flag_lime": {
+    "maxWaterDepth": 32,
+    "implosionChance": 0.4806853
+  },
+  "supplementaries:flag_magenta": {
+    "maxWaterDepth": 32,
+    "implosionChance": 0.4806853
+  },
+  "supplementaries:flag_orange": {
+    "maxWaterDepth": 32,
+    "implosionChance": 0.4806853
+  },
+  "supplementaries:flag_pink": {
+    "maxWaterDepth": 32,
+    "implosionChance": 0.4806853
+  },
+  "supplementaries:flag_purple": {
+    "maxWaterDepth": 32,
+    "implosionChance": 0.4806853
+  },
+  "supplementaries:flag_red": {
+    "maxWaterDepth": 32,
+    "implosionChance": 0.4806853
+  },
+  "supplementaries:flag_white": {
+    "maxWaterDepth": 32,
+    "implosionChance": 0.4806853
+  },
+  "supplementaries:flag_yellow": {
+    "maxWaterDepth": 32,
+    "implosionChance": 0.4806853
+  },
+  "supplementaries:flax": {
+    "maxWaterDepth": 15,
+    "implosionChance": 0.6
+  },
+  "supplementaries:flax_block": {
+    "maxWaterDepth": 23,
+    "implosionChance": 0.5344535
+  },
+  "supplementaries:flint_block": {
+    "maxWaterDepth": 75,
+    "implosionChance": 0.2859934
+  },
+  "supplementaries:flower_box": {
+    "maxWaterDepth": 27,
+    "implosionChance": 0.5344535
+  },
+  "supplementaries:fodder": {
+    "maxWaterDepth": 17,
+    "implosionChance": 0.585469
+  },
+  "supplementaries:globe": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.33905622
+  },
+  "supplementaries:globe_sepia": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.33905622
+  },
+  "supplementaries:goblet": {
+    "maxWaterDepth": 60,
+    "implosionChance": 0.41513878
+  },
+  "supplementaries:gold_bars": {
+    "maxWaterDepth": 101,
+    "implosionChance": 0.15540898
+  },
+  "supplementaries:gold_door": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "supplementaries:gold_gate": {
+    "maxWaterDepth": 101,
+    "implosionChance": 0.15540898
+  },
+  "supplementaries:gold_trapdoor": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "supplementaries:gravel_bricks": {
+    "maxWaterDepth": 37,
+    "implosionChance": 0.52299964
+  },
+  "supplementaries:grouper": {
+    "maxWaterDepth": 68,
+    "implosionChance": 0.330409
+  },
+  "supplementaries:gunpowder": {
+    "maxWaterDepth": 15,
+    "implosionChance": 0.6
+  },
+  "supplementaries:hourglass": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.33905622
+  },
+  "supplementaries:iron_gate": {
+    "maxWaterDepth": 101,
+    "implosionChance": 0.15540898
+  },
+  "supplementaries:item_shelf": {
+    "maxWaterDepth": 25,
+    "implosionChance": 0.552969
+  },
+  "supplementaries:jar": {
+    "maxWaterDepth": 26,
+    "implosionChance": 0.50568527
+  },
+  "supplementaries:jar_boat": {
+    "maxWaterDepth": 28,
+    "implosionChance": 0.55876356
+  },
+  "supplementaries:lapis_bricks": {
+    "maxWaterDepth": 40,
+    "implosionChance": 0.39013878
+  },
+  "supplementaries:lapis_bricks_slab": {
+    "maxWaterDepth": 40,
+    "implosionChance": 0.39013878
+  },
+  "supplementaries:lapis_bricks_stairs": {
+    "maxWaterDepth": 40,
+    "implosionChance": 0.39013878
+  },
+  "supplementaries:lapis_bricks_wall": {
+    "maxWaterDepth": 40,
+    "implosionChance": 0.39013878
+  },
+  "supplementaries:lock_block": {
+    "maxWaterDepth": 99,
+    "implosionChance": 0.17082405
+  },
+  "supplementaries:lumisene": {
+    "maxWaterDepth": 70,
+    "implosionChance": 0.13848795
+  },
+  "supplementaries:lunch_basket": {
+    "maxWaterDepth": 15,
+    "implosionChance": 0.6
+  },
+  "supplementaries:moving_pulley_block": {
+    "maxWaterDepth": 25,
+    "implosionChance": 0.6
+  },
+  "supplementaries:moving_slidy_block": {
+    "maxWaterDepth": 25,
+    "implosionChance": 0.6
+  },
+  "supplementaries:moving_slidy_block_source": {
+    "maxWaterDepth": 25,
+    "implosionChance": 0.6
+  },
+  "supplementaries:netherite_door": {
+    "maxWaterDepth": 400,
+    "implosionChance": 0.05
+  },
+  "supplementaries:netherite_trapdoor": {
+    "maxWaterDepth": 400,
+    "implosionChance": 0.05
+  },
+  "supplementaries:notice_board": {
+    "maxWaterDepth": 45,
+    "implosionChance": 0.3497237
+  },
+  "supplementaries:oxidized_copper_sconce": {
+    "maxWaterDepth": 15,
+    "implosionChance": 0.6
+  },
+  "supplementaries:oxidized_copper_wall_sconce": {
+    "maxWaterDepth": 15,
+    "implosionChance": 0.6
+  },
+  "supplementaries:pancake": {
+    "maxWaterDepth": 23,
+    "implosionChance": 0.5344535
+  },
+  "supplementaries:pedestal": {
+    "maxWaterDepth": 68,
+    "implosionChance": 0.330409
+  },
+  "supplementaries:pignata_anchor": {
+    "maxWaterDepth": 15,
+    "implosionChance": 0.6
+  },
+  "supplementaries:planter": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "supplementaries:potted_flax": {
+    "maxWaterDepth": 25,
+    "implosionChance": 0.6
+  },
+  "supplementaries:present": {
+    "maxWaterDepth": 23,
+    "implosionChance": 0.5344535
+  },
+  "supplementaries:present_black": {
+    "maxWaterDepth": 23,
+    "implosionChance": 0.5344535
+  },
+  "supplementaries:present_blue": {
+    "maxWaterDepth": 23,
+    "implosionChance": 0.5344535
+  },
+  "supplementaries:present_brown": {
+    "maxWaterDepth": 23,
+    "implosionChance": 0.5344535
+  },
+  "supplementaries:present_cyan": {
+    "maxWaterDepth": 23,
+    "implosionChance": 0.5344535
+  },
+  "supplementaries:present_gray": {
+    "maxWaterDepth": 23,
+    "implosionChance": 0.5344535
+  },
+  "supplementaries:present_green": {
+    "maxWaterDepth": 23,
+    "implosionChance": 0.5344535
+  },
+  "supplementaries:present_light_blue": {
+    "maxWaterDepth": 23,
+    "implosionChance": 0.5344535
+  },
+  "supplementaries:present_light_gray": {
+    "maxWaterDepth": 23,
+    "implosionChance": 0.5344535
+  },
+  "supplementaries:present_lime": {
+    "maxWaterDepth": 23,
+    "implosionChance": 0.5344535
+  },
+  "supplementaries:present_magenta": {
+    "maxWaterDepth": 23,
+    "implosionChance": 0.5344535
+  },
+  "supplementaries:present_orange": {
+    "maxWaterDepth": 23,
+    "implosionChance": 0.5344535
+  },
+  "supplementaries:present_pink": {
+    "maxWaterDepth": 23,
+    "implosionChance": 0.5344535
+  },
+  "supplementaries:present_purple": {
+    "maxWaterDepth": 23,
+    "implosionChance": 0.5344535
+  },
+  "supplementaries:present_red": {
+    "maxWaterDepth": 23,
+    "implosionChance": 0.5344535
+  },
+  "supplementaries:present_white": {
+    "maxWaterDepth": 23,
+    "implosionChance": 0.5344535
+  },
+  "supplementaries:present_yellow": {
+    "maxWaterDepth": 23,
+    "implosionChance": 0.5344535
+  },
+  "supplementaries:pulley_block": {
+    "maxWaterDepth": 45,
+    "implosionChance": 0.3497237
+  },
+  "supplementaries:raked_gravel": {
+    "maxWaterDepth": 24,
+    "implosionChance": 0.52299964
+  },
+  "supplementaries:redstone_illuminator": {
+    "maxWaterDepth": 28,
+    "implosionChance": 0.55876356
+  },
+  "supplementaries:redstone_lantern": {
+    "maxWaterDepth": 54,
+    "implosionChance": 0.27459225
+  },
+  "supplementaries:relayer": {
+    "maxWaterDepth": 71,
+    "implosionChance": 0.31137055
+  },
+  "supplementaries:rope": {
+    "maxWaterDepth": 19,
+    "implosionChance": 0.56518567
+  },
+  "supplementaries:rope_buntings": {
+    "maxWaterDepth": 19,
+    "implosionChance": 0.56518567
+  },
+  "supplementaries:rope_knot": {
+    "maxWaterDepth": 44,
+    "implosionChance": 0.36137056
+  },
+  "supplementaries:rope_tomatoes": {
+    "maxWaterDepth": 15,
+    "implosionChance": 0.6
+  },
+  "supplementaries:sack": {
+    "maxWaterDepth": 27,
+    "implosionChance": 0.50122136
+  },
+  "supplementaries:safe": {
+    "maxWaterDepth": 400,
+    "implosionChance": 0.05
+  },
+  "supplementaries:sconce": {
+    "maxWaterDepth": 15,
+    "implosionChance": 0.6
+  },
+  "supplementaries:sconce_green": {
+    "maxWaterDepth": 15,
+    "implosionChance": 0.6
+  },
+  "supplementaries:sconce_lever": {
+    "maxWaterDepth": 15,
+    "implosionChance": 0.6
+  },
+  "supplementaries:sconce_soul": {
+    "maxWaterDepth": 15,
+    "implosionChance": 0.6
+  },
+  "supplementaries:sconce_wall": {
+    "maxWaterDepth": 15,
+    "implosionChance": 0.6
+  },
+  "supplementaries:sconce_wall_green": {
+    "maxWaterDepth": 15,
+    "implosionChance": 0.6
+  },
+  "supplementaries:sconce_wall_soul": {
+    "maxWaterDepth": 15,
+    "implosionChance": 0.6
+  },
+  "supplementaries:slidy_block": {
+    "maxWaterDepth": 47,
+    "implosionChance": 0.330409
+  },
+  "supplementaries:soap_block": {
+    "maxWaterDepth": 42,
+    "implosionChance": 0.37655622
+  },
+  "supplementaries:speaker_block": {
+    "maxWaterDepth": 36,
+    "implosionChance": 0.44013876
+  },
+  "supplementaries:spider_head": {
+    "maxWaterDepth": 44,
+    "implosionChance": 0.4806853
+  },
+  "supplementaries:spider_wall_head": {
+    "maxWaterDepth": 44,
+    "implosionChance": 0.4806853
+  },
+  "supplementaries:spring_launcher": {
+    "maxWaterDepth": 91,
+    "implosionChance": 0.22082405
+  },
+  "supplementaries:spring_launcher_arm": {
+    "maxWaterDepth": 400,
+    "implosionChance": 0.05
+  },
+  "supplementaries:spring_launcher_head": {
+    "maxWaterDepth": 91,
+    "implosionChance": 0.22082405
+  },
+  "supplementaries:statue": {
+    "maxWaterDepth": 59,
+    "implosionChance": 0.39013878
+  },
+  "supplementaries:stick": {
+    "maxWaterDepth": 21,
+    "implosionChance": 0.5875
+  },
+  "supplementaries:stick_tomatoes": {
+    "maxWaterDepth": 15,
+    "implosionChance": 0.6
+  },
+  "supplementaries:stone_lamp": {
+    "maxWaterDepth": 68,
+    "implosionChance": 0.330409
+  },
+  "supplementaries:stone_tile": {
+    "maxWaterDepth": 68,
+    "implosionChance": 0.330409
+  },
+  "supplementaries:stone_tile_slab": {
+    "maxWaterDepth": 68,
+    "implosionChance": 0.330409
+  },
+  "supplementaries:stone_tile_stairs": {
+    "maxWaterDepth": 68,
+    "implosionChance": 0.330409
+  },
+  "supplementaries:stone_tile_wall": {
+    "maxWaterDepth": 68,
+    "implosionChance": 0.330409
+  },
+  "supplementaries:structure_temp": {
+    "maxWaterDepth": 25,
+    "implosionChance": 0.6
+  },
+  "supplementaries:sugar_cube": {
+    "maxWaterDepth": 23,
+    "implosionChance": 0.5344535
+  },
+  "supplementaries:suspicious_gravel_bricks": {
+    "maxWaterDepth": 37,
+    "implosionChance": 0.52299964
+  },
+  "supplementaries:tater_in_a_jar": {
+    "maxWaterDepth": 19,
+    "implosionChance": 0.56518567
+  },
+  "supplementaries:timber_brace": {
+    "maxWaterDepth": 15,
+    "implosionChance": 0.6
+  },
+  "supplementaries:timber_cross_brace": {
+    "maxWaterDepth": 15,
+    "implosionChance": 0.6
+  },
+  "supplementaries:timber_frame": {
+    "maxWaterDepth": 15,
+    "implosionChance": 0.6
+  },
+  "supplementaries:trapped_present": {
+    "maxWaterDepth": 23,
+    "implosionChance": 0.5344535
+  },
+  "supplementaries:trapped_present_black": {
+    "maxWaterDepth": 23,
+    "implosionChance": 0.5344535
+  },
+  "supplementaries:trapped_present_blue": {
+    "maxWaterDepth": 23,
+    "implosionChance": 0.5344535
+  },
+  "supplementaries:trapped_present_brown": {
+    "maxWaterDepth": 23,
+    "implosionChance": 0.5344535
+  },
+  "supplementaries:trapped_present_cyan": {
+    "maxWaterDepth": 23,
+    "implosionChance": 0.5344535
+  },
+  "supplementaries:trapped_present_gray": {
+    "maxWaterDepth": 23,
+    "implosionChance": 0.5344535
+  },
+  "supplementaries:trapped_present_green": {
+    "maxWaterDepth": 23,
+    "implosionChance": 0.5344535
+  },
+  "supplementaries:trapped_present_light_blue": {
+    "maxWaterDepth": 23,
+    "implosionChance": 0.5344535
+  },
+  "supplementaries:trapped_present_light_gray": {
+    "maxWaterDepth": 23,
+    "implosionChance": 0.5344535
+  },
+  "supplementaries:trapped_present_lime": {
+    "maxWaterDepth": 23,
+    "implosionChance": 0.5344535
+  },
+  "supplementaries:trapped_present_magenta": {
+    "maxWaterDepth": 23,
+    "implosionChance": 0.5344535
+  },
+  "supplementaries:trapped_present_orange": {
+    "maxWaterDepth": 23,
+    "implosionChance": 0.5344535
+  },
+  "supplementaries:trapped_present_pink": {
+    "maxWaterDepth": 23,
+    "implosionChance": 0.5344535
+  },
+  "supplementaries:trapped_present_purple": {
+    "maxWaterDepth": 23,
+    "implosionChance": 0.5344535
+  },
+  "supplementaries:trapped_present_red": {
+    "maxWaterDepth": 23,
+    "implosionChance": 0.5344535
+  },
+  "supplementaries:trapped_present_white": {
+    "maxWaterDepth": 23,
+    "implosionChance": 0.5344535
+  },
+  "supplementaries:trapped_present_yellow": {
+    "maxWaterDepth": 23,
+    "implosionChance": 0.5344535
+  },
+  "supplementaries:turn_table": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.45263878
+  },
+  "supplementaries:urn": {
+    "maxWaterDepth": 16,
+    "implosionChance": 0.595
+  },
+  "supplementaries:waxed_copper_sconce": {
+    "maxWaterDepth": 15,
+    "implosionChance": 0.6
+  },
+  "supplementaries:waxed_copper_wall_sconce": {
+    "maxWaterDepth": 15,
+    "implosionChance": 0.6
+  },
+  "supplementaries:waxed_exposed_copper_sconce": {
+    "maxWaterDepth": 15,
+    "implosionChance": 0.6
+  },
+  "supplementaries:waxed_exposed_copper_wall_sconce": {
+    "maxWaterDepth": 15,
+    "implosionChance": 0.6
+  },
+  "supplementaries:waxed_oxidized_copper_sconce": {
+    "maxWaterDepth": 15,
+    "implosionChance": 0.6
+  },
+  "supplementaries:waxed_oxidized_copper_wall_sconce": {
+    "maxWaterDepth": 15,
+    "implosionChance": 0.6
+  },
+  "supplementaries:waxed_weathered_copper_sconce": {
+    "maxWaterDepth": 15,
+    "implosionChance": 0.6
+  },
+  "supplementaries:waxed_weathered_copper_wall_sconce": {
+    "maxWaterDepth": 15,
+    "implosionChance": 0.6
+  },
+  "supplementaries:way_sign": {
+    "maxWaterDepth": 44,
+    "implosionChance": 0.36137056
+  },
+  "supplementaries:way_sign_wall": {
+    "maxWaterDepth": 32,
+    "implosionChance": 0.4806853
+  },
+  "supplementaries:weathered_copper_sconce": {
+    "maxWaterDepth": 15,
+    "implosionChance": 0.6
+  },
+  "supplementaries:weathered_copper_wall_sconce": {
+    "maxWaterDepth": 15,
+    "implosionChance": 0.6
+  },
+  "supplementaries:wicker_fence": {
+    "maxWaterDepth": 23,
+    "implosionChance": 0.5344535
+  },
+  "supplementaries:wild_flax": {
+    "maxWaterDepth": 15,
+    "implosionChance": 0.6
+  },
+  "supplementaries:wind_vane": {
+    "maxWaterDepth": 101,
+    "implosionChance": 0.15540898
   },
   "tinymultiblocklib:diamond_structure": {
     "maxWaterDepth": 101,

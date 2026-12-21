@@ -74,7 +74,7 @@ hash = "306495fb9d2f13261a85b8f2dc54582007f6d689a59015ec2ec3aea784e5b93f"
 
 [[files]]
 file = "config/apotheosis/name_generation.cfg"
-hash = "5cb7a77c91767df22fdc910e76f5b9e4772f6f96adeaa0b1a2227bfe13e66adc"
+hash = "c49f9f90ecd08f744e8be69bed6cb7a8e8a2e942bf73c599b93314036e14fdd9"
 
 [[files]]
 file = "config/apothic_spawners.cfg"
@@ -710,7 +710,7 @@ hash = "04bb6d8a49b34188b987742c980ffa641574f98c363e735059c54fa7d085ec3e"
 
 [[files]]
 file = "config/fabric/indigo-renderer.properties"
-hash = "a5da23934319fae530165ba22a13efa5fe741d0ace9bbaa56940e48408d91e4a"
+hash = "7a0d7a7a5ac76090617b9212e504b45bb11f5e352fc89490b51e80ec1d0e3f3e"
 
 [[files]]
 file = "config/fancytabsections-client.toml"
@@ -854,7 +854,7 @@ hash = "6b4c60cd7bda07b8b151d9f2293454024b7a9ba719069a888d33769c09b2e372"
 
 [[files]]
 file = "config/handson_delight.properties"
-hash = "b00f7988b39207de7da4ee13feb14ead1f6f123c38cd7c162fff4cc1b39e3476"
+hash = "128c2c72a9769e8a587a99d5e413754a9eb9f2a05ec70830f5da99b4483cae24"
 
 [[files]]
 file = "config/handson_fishing-client.toml"
@@ -870,7 +870,7 @@ hash = "44744ee6ea22a7175c2bd52ce6f019994ef45337bc87e436526f1b8ca02d250c"
 
 [[files]]
 file = "config/handson_letsdo.properties"
-hash = "6afcabf081bb9109560283564e8302cb80f7e19ee893213840fe58fccec0d5cf"
+hash = "4947ed97c0152414841a1e9a97573dbef9a9fba873e4dcedc439727edb6ac0c2"
 
 [[files]]
 file = "config/herbalbrews-common.toml"
@@ -1050,11 +1050,11 @@ hash = "f9f68a1557cdfab8394d2f4b54a2756d96451dcdddea4f5e04cb912b516ffa05"
 
 [[files]]
 file = "config/jade/plugins.json"
-hash = "f9ec3b39269525c8b2ae72e480b95b52ebd4f3e7401b3d4df09da353dcf7d18b"
+hash = "434b185de29c3fafdd3b33fa690053e64a7a8d09a018993db4c5bedd685b17ad"
 
 [[files]]
 file = "config/jade/sort-order.json"
-hash = "358bd44903aaba4805e311e149ee7de50b75f455a50220fa7c495a556ba8ca7f"
+hash = "e5ecc7a9cad2c0b390f1ab6f29202af6dfe3ae61448042dc31fec85dd7a94c41"
 
 [[files]]
 file = "config/jei/blacklist.json"
@@ -1078,7 +1078,7 @@ hash = "2e5119684366f75bc8a6df871381c6094a812cadd0d5ed0547405b5f1353f9e1"
 
 [[files]]
 file = "config/jei/client/ingredient-list-mod-sort-order.ini"
-hash = "6997a8ad1c3d250a01c0ce55f6468d3136a11a60e24d98bc3666ec80fab03666"
+hash = "fc4ab2cbbed5250faea8b0b0bfcc3702d4edd6313c2d132094bca4c0757a8b09"
 
 [[files]]
 file = "config/jei/client/ingredient-list-type-sort-order.ini"
@@ -1646,7 +1646,15 @@ hash = "226681316073734a0fb4c2b4772f1b89d0640a9fecc87c5daa6e3c5aa4ae1338"
 
 [[files]]
 file = "config/submarine_hull.json"
-hash = "16e5b166044ee321765b4e9a4724dbee93280021fd9d1a0f4fa6fc1791b3411c"
+hash = "61b1ecc225d30ecf5fad6a3de6ec88834c6096a6ced56f471930c0abad93c687"
+
+[[files]]
+file = "config/supplementaries-client.toml"
+hash = "6cdc1e654ec009f8aee1d01d85792d3455981faac8df0d84c9dad4f8bc3d5a82"
+
+[[files]]
+file = "config/supplementaries-common.toml"
+hash = "1a0468fcbdf0d87b7920aa0381cd6a3a48982f067c4d7c62276d1684cc06c2ae"
 
 [[files]]
 file = "config/survivalisland.json"
@@ -2369,7 +2377,7 @@ metafile = true
 
 [[files]]
 file = "mods/islandstructures-1.0.0.jar"
-hash = "d2a184c75721fcc5f83020744bba986bc2f2b7ffa052d21fae39a90860248479"
+hash = "07b02ca5ae53125e48713e73038bfa8b607c7955e0fdab3df9ff96e08907e26c"
 
 [[files]]
 file = "mods/item-descriptions.pw.toml"
@@ -2729,6 +2737,11 @@ metafile = true
 [[files]]
 file = "mods/strut-your-stuff.pw.toml"
 hash = "dc9575040e842e76576ba659b651a9f2782700614dfc026f529082acbc124923"
+metafile = true
+
+[[files]]
+file = "mods/supplementaries.pw.toml"
+hash = "0ed38b4f2386b1e74b5cf8f7be8897564bdb52097e9e8f8123dc1212765dd46b"
 metafile = true
 
 [[files]]

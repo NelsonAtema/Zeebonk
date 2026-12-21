@@ -90,5 +90,8 @@
   "minecraft:zombie_villager": null,
   "quark:oretoise_eating_cooldown": null,
   "spawn:octopus_chest_lock": null,
-  "spawn:stickbug_as_item": null
+  "spawn:stickbug_as_item": null,
+  "supplementaries:hat_stand": null,
+  "supplementaries:present": null,
+  "supplementaries:safe": null
 }
