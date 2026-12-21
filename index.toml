@@ -70,7 +70,7 @@ hash = "2150a9e5f1bf77a33843d3a9d290efad799e7aaf338b1f6d0bedfae190864aa8"
 
 [[files]]
 file = "config/apotheosis/enchantments.cfg"
-hash = "306495fb9d2f13261a85b8f2dc54582007f6d689a59015ec2ec3aea784e5b93f"
+hash = "36abc1a7576db4041c1e614c051e71c5a6b6aa17b8d24697d9748fea1e1a55ec"
 
 [[files]]
 file = "config/apotheosis/name_generation.cfg"
@@ -710,7 +710,7 @@ hash = "04bb6d8a49b34188b987742c980ffa641574f98c363e735059c54fa7d085ec3e"
 
 [[files]]
 file = "config/fabric/indigo-renderer.properties"
-hash = "f34a90ce0584d82c65594a59116a1dfead49b2ab39d39d86801e885a197ef7b6"
+hash = "a1981ed3e2c0c8118ba8c469a409843e70ae5728b0a682c1c4a93d4742fe1737"
 
 [[files]]
 file = "config/fancytabsections-client.toml"
@@ -854,7 +854,7 @@ hash = "6b4c60cd7bda07b8b151d9f2293454024b7a9ba719069a888d33769c09b2e372"
 
 [[files]]
 file = "config/handson_delight.properties"
-hash = "e9ddc55181f7e7654268c1d932b55721e452c26b2296827a36f05aad8257c7de"
+hash = "85b16d6a0b4bdb49fbaa521133f1f700cdbae765e2bb5248c5bac10866cacc73"
 
 [[files]]
 file = "config/handson_fishing-client.toml"
@@ -870,7 +870,7 @@ hash = "44744ee6ea22a7175c2bd52ce6f019994ef45337bc87e436526f1b8ca02d250c"
 
 [[files]]
 file = "config/handson_letsdo.properties"
-hash = "670bd42cab77cca6ecb5a518cdb4256075970dedfffcfdba0517f54f53f69edc"
+hash = "a406006fe9bae03f8591cef745dd7d5860126023710cc4b5155b177cf8e898e6"
 
 [[files]]
 file = "config/herbalbrews-common.toml"
@@ -2377,7 +2377,7 @@ metafile = true
 
 [[files]]
 file = "mods/islandstructures-1.0.0.jar"
-hash = "562038e5a0a3f932c636fe182f507d5e756e7d4ba17ad2d5db66b48d3a8d9b41"
+hash = "806a52b54d14c81bb1e4e13048816a12eb199c4bfc357f2ef5fbd234118aacab"
 
 [[files]]
 file = "mods/item-descriptions.pw.toml"
