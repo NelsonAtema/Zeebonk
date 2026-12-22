@@ -46,5 +46,9 @@
   "_starterComment": "With 'removeWildOnStarter', farm animals that roam the starter island by themselves are taken away. Named, leashed, tamed, saddled, ridden and bred ones, young ones, and ones in a pen (fences round them) stay.",
   "removeWildOnStarter": true,
   "_starterRabbitsComment": "Rabbits live on the starter island: while a player is near spawn they are topped up to 'starterRabbits' (0: none are placed).",
-  "starterRabbits": 6
+  "starterRabbits": 6,
+  "_wildComment": "Pigeons near each island's shore and trees and bats in its caves: every 'wildEverySeconds' round each player they are topped up to 'pigeonsPerIsland' and 'batsPerIsland' (0: none are placed).",
+  "wildEverySeconds": 30,
+  "pigeonsPerIsland": 6,
+  "batsPerIsland": 6
 }
