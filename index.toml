@@ -710,7 +710,7 @@ hash = "04bb6d8a49b34188b987742c980ffa641574f98c363e735059c54fa7d085ec3e"
 
 [[files]]
 file = "config/fabric/indigo-renderer.properties"
-hash = "a1981ed3e2c0c8118ba8c469a409843e70ae5728b0a682c1c4a93d4742fe1737"
+hash = "52befbaa263eb662145bf158d35e55c721df32c2eedd61ea4fe19d9a8cc7c652"
 
 [[files]]
 file = "config/fancytabsections-client.toml"
@@ -854,7 +854,7 @@ hash = "6b4c60cd7bda07b8b151d9f2293454024b7a9ba719069a888d33769c09b2e372"
 
 [[files]]
 file = "config/handson_delight.properties"
-hash = "85b16d6a0b4bdb49fbaa521133f1f700cdbae765e2bb5248c5bac10866cacc73"
+hash = "086ab17b7817974a5ce01926990a073bc87911b4582155be671b38cb8a65d619"
 
 [[files]]
 file = "config/handson_fishing-client.toml"
@@ -870,7 +870,7 @@ hash = "44744ee6ea22a7175c2bd52ce6f019994ef45337bc87e436526f1b8ca02d250c"
 
 [[files]]
 file = "config/handson_letsdo.properties"
-hash = "a406006fe9bae03f8591cef745dd7d5860126023710cc4b5155b177cf8e898e6"
+hash = "b33106fdea2a458ab701ffb7124d324808b8f0909c01ead6283ba1035f4d1270"
 
 [[files]]
 file = "config/herbalbrews-common.toml"
@@ -2143,7 +2143,7 @@ metafile = true
 
 [[files]]
 file = "mods/create-sound-of-steam.pw.toml"
-hash = "a982d4eb2db72bbb1d90c11f42721854f674f90ed1cce0e3a4928c52c04d4b4c"
+hash = "4fdf8dd63b93de9e9b73c47eec864425f43770e9d4d9eeaf0f906099baf9f358"
 metafile = true
 
 [[files]]
