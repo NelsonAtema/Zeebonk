@@ -314,7 +314,7 @@ hash = "f6df47d3f1002fde8d9e59c8068acbc39e976b3392e8fd528dc9b38b2856c5a0"
 
 [[files]]
 file = "config/contraptionlights-client.toml"
-hash = "54157cc75851bbdd5d3cc58b87114eb55484530754487c9661cc39db825b4add"
+hash = "e33f16660b77db2deaaaa0765633270ca16222eb9ac3f2a41eb589a70b65de37"
 
 [[files]]
 file = "config/contraptionlights-server.toml"
@@ -710,7 +710,7 @@ hash = "04bb6d8a49b34188b987742c980ffa641574f98c363e735059c54fa7d085ec3e"
 
 [[files]]
 file = "config/fabric/indigo-renderer.properties"
-hash = "52befbaa263eb662145bf158d35e55c721df32c2eedd61ea4fe19d9a8cc7c652"
+hash = "027a4cf38dd760de4d58fb4263a2237d0de907eaa069665685e719a070e1ae98"
 
 [[files]]
 file = "config/fancytabsections-client.toml"
@@ -854,7 +854,7 @@ hash = "6b4c60cd7bda07b8b151d9f2293454024b7a9ba719069a888d33769c09b2e372"
 
 [[files]]
 file = "config/handson_delight.properties"
-hash = "086ab17b7817974a5ce01926990a073bc87911b4582155be671b38cb8a65d619"
+hash = "ac96ce4b2d86e73cea9d8a319c6fa42dc903501442e63fd434e8003dfd594797"
 
 [[files]]
 file = "config/handson_fishing-client.toml"
@@ -870,7 +870,7 @@ hash = "44744ee6ea22a7175c2bd52ce6f019994ef45337bc87e436526f1b8ca02d250c"
 
 [[files]]
 file = "config/handson_letsdo.properties"
-hash = "b33106fdea2a458ab701ffb7124d324808b8f0909c01ead6283ba1035f4d1270"
+hash = "e95d6d7084545220538664ec0eee9eb4fc2d303dcd443913d4274f49bdeb9636"
 
 [[files]]
 file = "config/herbalbrews-common.toml"
@@ -1010,7 +1010,7 @@ hash = "6c234b8812ec2eb418f290c7bdb4f6fc7fc5fb40b8c437eb2a51a801331baeb6"
 
 [[files]]
 file = "config/islandfertility.json"
-hash = "4fdbd6061cd2c5a3181741142d6352690a9518edf535dd9ec6ba891ba927d46c"
+hash = "1b8cc2f2e838a629c2be4e572b7ee331c6ae9b3f72b9eebe0644b6907aa2ce52"
 
 [[files]]
 file = "config/islandlivestock.json"
@@ -2377,7 +2377,7 @@ metafile = true
 
 [[files]]
 file = "mods/islandstructures-1.0.0.jar"
-hash = "806a52b54d14c81bb1e4e13048816a12eb199c4bfc357f2ef5fbd234118aacab"
+hash = "5fdd1bc88daf970bb38cdb92fffe2851083dfc48f76034e53527aed31dd5e1cc"
 
 [[files]]
 file = "mods/item-descriptions.pw.toml"
