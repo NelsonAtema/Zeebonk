@@ -1,0 +1,14 @@
+{
+  "_comment": "Paddle wheels: a Create water wheel on a Sable ship that is turned by a shaft and has its bottom in the water pushes the ship, opposite to the way the bottom of the wheel moves. Read when the server starts and by /islandwheel reload.",
+  "enabled": true,
+  "_thrustComment": "Push per RPM with the bottom fully in the water. For comparison: an Aeronautics wooden propeller is 1.0 per RPM.",
+  "smallThrustPerRpm": 1.0,
+  "largeThrustPerRpm": 2.5,
+  "_speedComment": "The push fades to nothing as the ship reaches this many blocks per second per RPM (0.1: at 64 RPM the top speed is 6.4). 0: no top speed.",
+  "topSpeedPerRpm": 0.1,
+  "_easeComment": "The push follows the water and the wheel's speed gradually, over about this many seconds, so bobbing on the waves gives no jerks. 0: at once.",
+  "easeSeconds": 0.5,
+  "_stressComment": "Stress (SU per RPM) the wheel costs while its bottom is in the water. 0: free.",
+  "smallStressPerRpm": 4.0,
+  "largeStressPerRpm": 8.0
+}

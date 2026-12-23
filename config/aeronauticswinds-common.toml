@@ -287,7 +287,7 @@
 	# Range: 0.0 ~ 3.0
 	riptideStrength = 1.0
 	#Beaches form: grass and dirt lying at the sea's level turn to sand where the waves wash over them, the first row beside the water in any sea, up to three rows where the sea runs high; a sheltered cove keeps its turf. Ground with a flower, a sapling, a crop or anything built on it is left alone. Which blocks count is the block tag aeronauticswinds:beach_soil.
-	beachFormation = true
+	beachFormation = false
 	#How fast the sea turns a shore to beach. At 1 a shore in an ordinary sea is sand in a day or two of game time, sooner in a storm.
 	# Default: 1.0
 	# Range: 0.0 ~ 20.0
@@ -338,7 +338,7 @@
 	#Rain leaves shallow puddles on open flat ground (grass, dirt, paths, stone, planks) that
 	#dry up once it stops: quickly in sun and heat, slowly in the cold, and they freeze over
 	#in frost. They never replace a block, block a path or touch farmland.
-	enablePuddles = true
+	enablePuddles = false
 	#How many puddles rain leaves. 0 makes none.
 	# Default: 1.0
 	# Range: 0.0 ~ 3.0
