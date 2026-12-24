@@ -31,6 +31,8 @@ MAX_CONFIG_FILE = 2 * 1024 * 1024
 LOCAL_ONLY = re.compile(r"^worldedit", re.I)
 # config files the pack keeps as they are in the pack: the user's own Prism copy is not synced over them
 PINNED = re.compile(r"^flightboost\.json$"  # the pack ships multiplier 3.0; the user plays with their own value
+                    r"|^jei/client/jei-client\.ini$|^legendaryinventory/client\.toml$"  # the user's own window size and scroll bar
+                    r"|^handson_delight-book\.properties$"  # the recipe tabs the user opened last
                     r"|^contraptionlights-client\.toml$", re.I)  # the pack keeps contraption lights on; the user turned them off for themselves
 
 
