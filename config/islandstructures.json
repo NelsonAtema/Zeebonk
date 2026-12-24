@@ -10,7 +10,7 @@
   "starterChest": [
     "create:blaze_burner 2"
   ],
-  "_appleTreesComment": "Oak and dark oak leaves drop no apples; instead 'starterAppleTrees' apple trees ('starterAppleTree', a tree feature: Bountiful Fares' apple tree, whose apples hang under the leaves and grow back) are planted on grass 10 to 40 blocks from world spawn, once per world. Worlds made before this get them the next time the server starts; 0 plants none.",
+  "_appleTreesComment": "Oak and dark oak leaves drop no apples; instead 'starterAppleTrees' apple trees ('starterAppleTree', a tree feature: Bountiful Fares' apple tree, whose apples hang under the leaves and grow back) are planted on open ground near world spawn, clear of the structures there, once per world. Worlds made before this get them the next time the server starts; 0 plants none.",
   "starterAppleTrees": 3,
   "starterAppleTree": "bountifulfares:apple",
   "_seasonTemperatureComment": "Legendary Survival Overhaul only knows the seasons of Serene Seasons and Ecliptic Seasons. With 'seasonTemperatureToLSO', Create Atmospherics' seasons count towards LSO's temperature: Atmospherics' seasonal shift of the air where the player stands (about +18 C at midsummer, -24 C at midwinter, less in the tropics) times 'seasonTemperatureScale' (0.5 gives about +7 and -10, close to LSO's own season settings), fading out underground. Takes effect when the server starts.",
