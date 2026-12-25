@@ -22,16 +22,20 @@ COPIED = ["config", "defaultconfigs"]
 SKIP = re.compile(r"(^|/)(spark|backups?|logs?|cache)(/|$)|\.(hprof|log|bak|old)$|resourceful-config-web\.json$"
                   r"|^iris\.properties$"
                   r"|^islandstructures-satchel-order\.txt$"  # each player's own satchel order (Z-014)
+                  r"|^islandstructures-pinned-quests\.json$"  # each player's own pinned quests (Z-188)
                   r"|^diegesis-book\.properties$"  # where each player left the Diegesis 3D book (written by the game)
                   r"|(^|/)worldedit(/|$)"  # WorldEdit is the user's own tool (LOCAL_ONLY)
                   r"|^jei/world/"  # JEI's bookmarks and lookup history, per world and server
                   r"|(^|/)voicechat/(voicechat-client\.properties|player-volumes\.properties|category-volumes\.properties|username-cache\.json)$", re.I)
 MAX_CONFIG_FILE = 2 * 1024 * 1024
 # the user's own tools, never shipped to friends (mods and their config folders)
-LOCAL_ONLY = re.compile(r"^worldedit", re.I)
+LOCAL_ONLY = re.compile(r"^worldedit"
+                        r"|^create-?metallurgy", re.I)  # not tested on the server yet (2026-12-25); take this out, and the line in PINNED, to ship it
 # config files the pack keeps as they are in the pack: the user's own Prism copy is not synced over them
 PINNED = re.compile(r"^flightboost\.json$"  # the pack ships multiplier 3.0; the user plays with their own value
                     r"|^jei/client/jei-client\.ini$|^legendaryinventory/client\.toml$"  # the user's own window size and scroll bar
+                    r"|^jade/sort-order\.json$|^jei/client/[a-z-]+-sort-order\.ini$|^submarine_hull\.json$"  # they list Create Metallurgy (see LOCAL_ONLY)
+                    r"|^islandstructures-client\.json$"  # each player's own choices in our mod (Z-220)
                     r"|^handson_delight-book\.properties$"  # the recipe tabs the user opened last
                     r"|^contraptionlights-client\.toml$", re.I)  # the pack keeps contraption lights on; the user turned them off for themselves
 
