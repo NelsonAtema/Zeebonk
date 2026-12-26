@@ -404,6 +404,17 @@
 	#A deciduous tree's leaves leave their bare twigs behind when they fall, so the crown keeps its
 	#shape through the winter; spring puts the same leaves back on them. Off: the leaves just go.
 	winterBareBranches = true
+	#How much snow a cold season's snowfall lays on the ground where the land is not snowy by nature, and
+	#how deep (1 + 2 x this layers: three as set). It lies only while it is snowing there and thaws a layer
+	#at a time once it is above freezing. 0 lays none: snowy biomes keep the game's own snow.
+	# Default: 1.0
+	# Range: 0.0 ~ 3.0
+	seasonalSnowfall = 1.0
+	#The chance wild cotton grows a stage each time the game ticks it at random. 0.06 takes about two days
+	#from picked to in bloom again; it used to be 0.2, picked again by the afternoon.
+	# Default: 0.06
+	# Range: 0.005 ~ 1.0
+	cottonGrowthChance = 0.06
 
 [heat_and_steam]
 	#Enable player thermal comfort, cold breath condensation, and freezing risk.
@@ -454,6 +465,13 @@
 	boilerFeedCooling = true
 	#Let the Nether's heat and the End's cold wear a player down and hurt them as a heatwave or a deep freeze does. Off, only the weather, hot or cold water and fire do: nobody is burnt or frozen just for being in the Nether or the End.
 	dimensionAirHurts = false
+	#How warm worn things keep a player, in degrees C of cold kept out, for armour and for anything in a Curios
+	#slot (gloves, capes, clothes). Entries are parted by semicolons, each 'item = degrees': an item's id, a
+	##tag, or namespace:* for all of a mod's. What is written here wins over the built-in values (armour by its
+	#material, a full leather set 44; the Captain's Hat 8; Weavers Paradise's clothes, wool warmest), first
+	#entry first; 0 makes a thing count for nothing. For example 'minecraft:leather_chestplate = 20;
+	##c:armors/wool = 6; mymod:* = 4'. With Cold Sweat or Legendary Survival Overhaul, their own settings count.
+	itemWarmth = ""
 
 [flight]
 	#Enable wind glider aerodynamics for players using the Wind Rider item.
@@ -562,7 +580,7 @@
 	# Default: 7.0
 	# Range: 0.0 ~ 30.0
 	maxExternalDisasterUpdraft = 7.0
-	#With the Living Wind mod installed: its wind blows the way this mod's does where the players are, so its vanes, windmills and leaves, and the sails of Create: Deep Seas that it drives, face the same way as the sails and vanes here (and as hard, with livingWindFollowsStrength). Its gusts stay its own. Off, Living Wind blows its own way. Does nothing without Living Wind.
+	#With the Living Wind mod installed: its wind blows the way this mod's does where the players are, so its vanes, windmills and leaves, and the sails of Create: Deep Seas that it drives, face the same way as the sails and vanes here (and as hard, with livingWindFollowsStrength). Its gusts stay its own. Off, Living Wind blows its own way. Does nothing without Living Wind. Living Wind 1.5.1 and later can do the opposite and does by default: its own createAtmospherics.enabled hands this mod its wind (one wind for the whole world, as a /atmospherics wind set does), and this setting then does nothing. Turn that off in Living Wind's config for it to follow this mod instead.
 	livingWindFollowsWind = true
 	#With Living Wind installed (and livingWindFollowsWind on), set its wind's strength from this mod's wind too,
 	#so its windmills, vanes and sails turn harder in this mod's storms and lie still in its calms.
@@ -1019,7 +1037,7 @@
 	altitudeCoolingMost = 300.0
 
 [dimensions]
-	#The air of other dimensions, for worlds that aren't the Overworld's kind of place: a moon with no air, a planet whose thin air blows fast and pushes at nothing. Entries are parted by semicolons, each 'dimension = key:value, key:value', and a * in the dimension's name stands for anything. Keys: air (none, thin, thick or normal: a ready-made set), wind_speed and wind_force (times the Overworld's; the force is how hard a wind of the same speed pushes), weather and seasons (true or false), temperature (a fixed reading, degrees C) and temperature_offset. For example 'mymod:moon = air:none; mymod:*_orbit = air:none; mymod:mars = wind_speed:1.6, wind_force:0.017, weather:false'. Data packs can say the same in data/<namespace>/aeronauticswinds/dimension_air/<name>.json, which is how the mod knows Create: Northstar's and Ad Astra's worlds already; what is written here wins. '/atmospherics info' tells what is in force where you stand.
+	#The air of other dimensions, for worlds that aren't the Overworld's kind of place: a moon with no air, a planet whose thin air blows fast and pushes at nothing. Entries are parted by semicolons, each 'dimension = key:value, key:value', and a * in the dimension's name stands for anything. Keys: air (none, thin, thick or normal: a ready-made set), wind_speed and wind_force (times the Overworld's; the force is how hard a wind of the same speed pushes), weather and seasons (true or false), temperature (a fixed reading, degrees C), temperature_offset, storminess (how stormy its weather is, times the world's) and without (kinds of weather it never has, parted by /, each giving way to the next milder). For example 'mymod:moon = air:none; mymod:*_orbit = air:none; mymod:mars = wind_speed:1.6, wind_force:0.017, weather:false; minecraft:overworld = storminess:1.5, without:blizzard/hail'. Data packs can say the same in data/<namespace>/aeronauticswinds/dimension_air/<name>.json, which is how the mod knows Create: Northstar's and Ad Astra's worlds already; what is written here wins. '/atmospherics info' tells what is in force where you stand.
 	dimensionAir = ""
 
 [masts]
@@ -1063,3 +1081,11 @@
 	# Default: 1.0
 	# Range: 0.25 ~ 3.0
 	heaveDamping = 1.0
+	#Most chain an anchor winch's drum holds [blocks]: how deep a ship can anchor. A drum already holding more than this keeps it, and takes no more.
+	# Default: 128
+	# Range: 16 ~ 1024
+	anchorChainLength = 128
+	#Furthest an anchor winch may stand from the fairlead it leads its chain through [blocks, between their middles].
+	# Default: 5
+	# Range: 2 ~ 24
+	anchorWinchReach = 5

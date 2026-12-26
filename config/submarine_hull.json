@@ -397,6 +397,10 @@
     "maxWaterDepth": 45,
     "implosionChance": 0.3497237
   },
+  "aeronauticswinds:mast_cap": {
+    "maxWaterDepth": 70,
+    "implosionChance": 0.3497237
+  },
   "aeronauticswinds:mast_hoop": {
     "maxWaterDepth": 45,
     "implosionChance": 0.3497237
@@ -432,6 +436,10 @@
   "aeronauticswinds:thermometer": {
     "maxWaterDepth": 57,
     "implosionChance": 0.43337092
+  },
+  "aeronauticswinds:tiller": {
+    "maxWaterDepth": 40,
+    "implosionChance": 0.40137056
   },
   "aeronauticswinds:tsunami_water": {
     "maxWaterDepth": 400,
@@ -14072,6 +14080,230 @@
   "creategoggles:leather_backtank": {
     "maxWaterDepth": 85,
     "implosionChance": 0.25540897
+  },
+  "createmetallurgy:black_light_bulb": {
+    "maxWaterDepth": 28,
+    "implosionChance": 0.55876356
+  },
+  "createmetallurgy:blue_light_bulb": {
+    "maxWaterDepth": 28,
+    "implosionChance": 0.55876356
+  },
+  "createmetallurgy:brown_light_bulb": {
+    "maxWaterDepth": 28,
+    "implosionChance": 0.55876356
+  },
+  "createmetallurgy:casting_basin": {
+    "maxWaterDepth": 73,
+    "implosionChance": 0.330409
+  },
+  "createmetallurgy:casting_table": {
+    "maxWaterDepth": 73,
+    "implosionChance": 0.330409
+  },
+  "createmetallurgy:coke_block": {
+    "maxWaterDepth": 96,
+    "implosionChance": 0.15540898
+  },
+  "createmetallurgy:cyan_light_bulb": {
+    "maxWaterDepth": 28,
+    "implosionChance": 0.55876356
+  },
+  "createmetallurgy:faucet": {
+    "maxWaterDepth": 73,
+    "implosionChance": 0.330409
+  },
+  "createmetallurgy:foundry_basin": {
+    "maxWaterDepth": 73,
+    "implosionChance": 0.330409
+  },
+  "createmetallurgy:foundry_lid": {
+    "maxWaterDepth": 73,
+    "implosionChance": 0.330409
+  },
+  "createmetallurgy:foundry_mixer": {
+    "maxWaterDepth": 68,
+    "implosionChance": 0.330409
+  },
+  "createmetallurgy:gray_light_bulb": {
+    "maxWaterDepth": 28,
+    "implosionChance": 0.55876356
+  },
+  "createmetallurgy:green_light_bulb": {
+    "maxWaterDepth": 28,
+    "implosionChance": 0.55876356
+  },
+  "createmetallurgy:industrial_crucible": {
+    "maxWaterDepth": 84,
+    "implosionChance": 0.23040898
+  },
+  "createmetallurgy:labeling_station": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "createmetallurgy:light_blue_light_bulb": {
+    "maxWaterDepth": 28,
+    "implosionChance": 0.55876356
+  },
+  "createmetallurgy:light_gray_light_bulb": {
+    "maxWaterDepth": 28,
+    "implosionChance": 0.55876356
+  },
+  "createmetallurgy:lime_light_bulb": {
+    "maxWaterDepth": 28,
+    "implosionChance": 0.55876356
+  },
+  "createmetallurgy:magenta_light_bulb": {
+    "maxWaterDepth": 28,
+    "implosionChance": 0.55876356
+  },
+  "createmetallurgy:mechanical_belt_grinder": {
+    "maxWaterDepth": 68,
+    "implosionChance": 0.330409
+  },
+  "createmetallurgy:molten_aluminum": {
+    "maxWaterDepth": 400,
+    "implosionChance": 0.05
+  },
+  "createmetallurgy:molten_brass": {
+    "maxWaterDepth": 400,
+    "implosionChance": 0.05
+  },
+  "createmetallurgy:molten_bronze": {
+    "maxWaterDepth": 400,
+    "implosionChance": 0.05
+  },
+  "createmetallurgy:molten_constantan": {
+    "maxWaterDepth": 400,
+    "implosionChance": 0.05
+  },
+  "createmetallurgy:molten_copper": {
+    "maxWaterDepth": 400,
+    "implosionChance": 0.05
+  },
+  "createmetallurgy:molten_electrum": {
+    "maxWaterDepth": 400,
+    "implosionChance": 0.05
+  },
+  "createmetallurgy:molten_gold": {
+    "maxWaterDepth": 400,
+    "implosionChance": 0.05
+  },
+  "createmetallurgy:molten_invar": {
+    "maxWaterDepth": 400,
+    "implosionChance": 0.05
+  },
+  "createmetallurgy:molten_iron": {
+    "maxWaterDepth": 400,
+    "implosionChance": 0.05
+  },
+  "createmetallurgy:molten_lead": {
+    "maxWaterDepth": 400,
+    "implosionChance": 0.05
+  },
+  "createmetallurgy:molten_lithium": {
+    "maxWaterDepth": 400,
+    "implosionChance": 0.05
+  },
+  "createmetallurgy:molten_necromium": {
+    "maxWaterDepth": 400,
+    "implosionChance": 0.05
+  },
+  "createmetallurgy:molten_netherite": {
+    "maxWaterDepth": 400,
+    "implosionChance": 0.05
+  },
+  "createmetallurgy:molten_nickel": {
+    "maxWaterDepth": 400,
+    "implosionChance": 0.05
+  },
+  "createmetallurgy:molten_obdurium": {
+    "maxWaterDepth": 400,
+    "implosionChance": 0.05
+  },
+  "createmetallurgy:molten_osmium": {
+    "maxWaterDepth": 400,
+    "implosionChance": 0.05
+  },
+  "createmetallurgy:molten_silver": {
+    "maxWaterDepth": 400,
+    "implosionChance": 0.05
+  },
+  "createmetallurgy:molten_slag": {
+    "maxWaterDepth": 400,
+    "implosionChance": 0.05
+  },
+  "createmetallurgy:molten_steel": {
+    "maxWaterDepth": 400,
+    "implosionChance": 0.05
+  },
+  "createmetallurgy:molten_tin": {
+    "maxWaterDepth": 400,
+    "implosionChance": 0.05
+  },
+  "createmetallurgy:molten_tungsten": {
+    "maxWaterDepth": 400,
+    "implosionChance": 0.05
+  },
+  "createmetallurgy:molten_void_steel": {
+    "maxWaterDepth": 400,
+    "implosionChance": 0.05
+  },
+  "createmetallurgy:molten_zinc": {
+    "maxWaterDepth": 400,
+    "implosionChance": 0.05
+  },
+  "createmetallurgy:obdurium_block": {
+    "maxWaterDepth": 101,
+    "implosionChance": 0.15540898
+  },
+  "createmetallurgy:orange_light_bulb": {
+    "maxWaterDepth": 28,
+    "implosionChance": 0.55876356
+  },
+  "createmetallurgy:pink_light_bulb": {
+    "maxWaterDepth": 28,
+    "implosionChance": 0.55876356
+  },
+  "createmetallurgy:purple_light_bulb": {
+    "maxWaterDepth": 28,
+    "implosionChance": 0.55876356
+  },
+  "createmetallurgy:raw_wolframite_block": {
+    "maxWaterDepth": 96,
+    "implosionChance": 0.15540898
+  },
+  "createmetallurgy:red_light_bulb": {
+    "maxWaterDepth": 28,
+    "implosionChance": 0.55876356
+  },
+  "createmetallurgy:refractory_mortar": {
+    "maxWaterDepth": 24,
+    "implosionChance": 0.52299964
+  },
+  "createmetallurgy:slag_block": {
+    "maxWaterDepth": 42,
+    "implosionChance": 0.37263414
+  },
+  "createmetallurgy:steel_block": {
+    "maxWaterDepth": 101,
+    "implosionChance": 0.15540898
+  },
+  "createmetallurgy:tungsten_block": {
+    "maxWaterDepth": 101,
+    "implosionChance": 0.15540898
+  },
+  "createmetallurgy:white_light_bulb": {
+    "maxWaterDepth": 28,
+    "implosionChance": 0.55876356
+  },
+  "createmetallurgy:wolframite_ore": {
+    "maxWaterDepth": 71,
+    "implosionChance": 0.31137055
+  },
+  "createmetallurgy:yellow_light_bulb": {
+    "maxWaterDepth": 28,
+    "implosionChance": 0.55876356
   },
   "createthrusters:acc_display": {
     "maxWaterDepth": 65,

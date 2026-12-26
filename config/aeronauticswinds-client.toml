@@ -67,6 +67,10 @@
 	#say (rain drumming on glass, metal or leaves). The rain still falls only where this mod's
 	#weather has it. On by itself when Cool Rain is installed.
 	shareRainSounds = false
+	#Leaves and vines take part in the sway. Off, they hold still and the rest still sways.
+	leavesSway = true
+	#Grass, flowers, crops and saplings take part in the sway. Off, they hold still and the leaves still sway.
+	plantsSway = true
 
 [ocean]
 	#Draw the waves on the water itself, shader packs included.
@@ -257,6 +261,16 @@
 	mapRiverCurrents = true
 	#Draw the wind as arrows on JourneyMap and Xaero's minimap and world map, a few to the screen.
 	mapWind = true
+	#With Ars Nouveau installed and a shader pack on, keep its skyweave renderer. Its sky, drawn again for the
+	#skyweave blocks, tears this mod's cloud layers into bands of sky and scatters stray clouds over them, so
+	#while a shader pack is on it is switched off (Ars Nouveau's own disable_skyweave, for the session only:
+	#its file is left alone, and it comes back when the shader pack goes off).
+	arsSkyweaveWithShaders = false
+	#How big the wind and current arrows are drawn on the maps, against their own size: 2 is twice as big
+	#(for a high-resolution screen, or a map zoomed out).
+	# Default: 1.0
+	# Range: 0.5 ~ 4.0
+	mapArrowSize = 1.0
 
 [look]
 	#SMOOTH: rolling waves and softly billowing sails and flags. BLOCKY, nearer vanilla: the sea
@@ -300,6 +314,13 @@
 	# Default: 1.0
 	# Range: 0.0 ~ 3.0
 	wakeFlecks = 1.0
+	#Draw the sea near you as one smooth sheet of water (rounder waves, water running up the beach
+	#and lying on it). Off: the game's own water blocks carry the waves everywhere, as with the
+	#blocky look or a shader pack: lighter on a slow machine, and the sea looks the same near and far.
+	liquidSea = true
+	#The lava seas of the Nether (and any hot dimension) heave in a slow, heavy swell, the crests
+	#skinning over dark. Off with a shader pack, which draws its own lava.
+	lavaWaves = true
 
 [sea_marks]
 	#How much spray a wave throws up a rock, a cliff or a quay it runs at. 0 throws none.
@@ -380,3 +401,10 @@
 	# Default: 0
 	# Range: -400 ~ 400
 	gliderHudOffsetY = 0
+
+[rigging]
+	#When you take hold of a tarred rope to climb it. GRAB: by jumping at it, or falling past it;
+	#walking about the deck you pass the rigging by. ALWAYS: whenever a rope passes close, on deck
+	#too (it slows you there as a ladder does). NEVER: ropes are not climbed.
+	#Allowed Values: GRAB, ALWAYS, NEVER
+	ropeGrip = "GRAB"

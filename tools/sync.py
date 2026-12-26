@@ -29,12 +29,11 @@ SKIP = re.compile(r"(^|/)(spark|backups?|logs?|cache)(/|$)|\.(hprof|log|bak|old)
                   r"|(^|/)voicechat/(voicechat-client\.properties|player-volumes\.properties|category-volumes\.properties|username-cache\.json)$", re.I)
 MAX_CONFIG_FILE = 2 * 1024 * 1024
 # the user's own tools, never shipped to friends (mods and their config folders)
-LOCAL_ONLY = re.compile(r"^worldedit"
-                        r"|^create-?metallurgy", re.I)  # not tested on the server yet (2026-12-25); take this out, and the line in PINNED, to ship it
+LOCAL_ONLY = re.compile(r"^worldedit", re.I)
 # config files the pack keeps as they are in the pack: the user's own Prism copy is not synced over them
 PINNED = re.compile(r"^flightboost\.json$"  # the pack ships multiplier 3.0; the user plays with their own value
                     r"|^jei/client/jei-client\.ini$|^legendaryinventory/client\.toml$"  # the user's own window size and scroll bar
-                    r"|^jade/sort-order\.json$|^jei/client/[a-z-]+-sort-order\.ini$|^submarine_hull\.json$"  # they list Create Metallurgy (see LOCAL_ONLY)
+                    r"|^voxyworldgenv2\.json$"  # switched off in the user's own game for a test (2026-12-26); the pack keeps it on until they decide
                     r"|^islandstructures-client\.json$"  # each player's own choices in our mod (Z-220)
                     r"|^handson_delight-book\.properties$"  # the recipe tabs the user opened last
                     r"|^contraptionlights-client\.toml$", re.I)  # the pack keeps contraption lights on; the user turned them off for themselves

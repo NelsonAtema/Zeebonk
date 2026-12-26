@@ -16,6 +16,8 @@
   "_seasonTemperatureComment": "Legendary Survival Overhaul only knows the seasons of Serene Seasons and Ecliptic Seasons. With 'seasonTemperatureToLSO', Create Atmospherics' seasons count towards LSO's temperature: Atmospherics' seasonal shift of the air where the player stands (about +18 C at midsummer, -24 C at midwinter, less in the tropics) times 'seasonTemperatureScale' (0.5 gives about +7 and -10, close to LSO's own season settings), fading out underground. Takes effect when the server starts.",
   "seasonTemperatureToLSO": true,
   "seasonTemperatureScale": 0.5,
+  "_boatRuddersComment": "With 'boatRuddersIgnoreWind', Create Atmospherics' rudders steer on the air only on airships. Off, rudder blocks above the water also turn a boat into the wind.",
+  "boatRuddersIgnoreWind": true,
   "_starterSpringComment": "With 'starterIslandSpring', Create Atmospherics' seasons skip the starter island and the sea round it (as far as the island's own area reaches): it stays in mid spring all year while the rest of the world has its seasons (crops, frost, snow, leaves, colours and temperature all follow). A season forced by command still counts there too. Takes effect when the server starts.",
   "starterIslandSpring": true,
   "_starterDrainComment": "Hunger and thirst (Legendary Survival Overhaul) drain at 'starterIslandDrainScale' of their usual speed while a player is on the starter island or the sea round it (0.6: 40% slower, 1: as elsewhere). Works out the same area as 'starterIslandSpring', even with that off.",
@@ -118,6 +120,16 @@
   "farOnlyMods": {
     "treasures_of_the_dead": 5000
   },
+  "_stillSeaComment": "With 'skipStillSeaChecks', sea water in newly loaded chunks that has nowhere to flow is not checked by the game, so sailing stutters less. Water next to air, plants or unfinished blocks is always checked. If water somewhere stays still when it should flow, set this to false and restart.",
+  "skipStillSeaChecks": true,
+  "_logFreezesComment": "With 'logFreezes', the server log gets a line for each time the server stands still for a quarter of a second or more, with what it was doing, and at most one line a minute when it is slow.",
+  "logFreezes": true,
+  "_deepRailWaitsComment": "With 'deepRailWaits', the Deep Rail is built more slowly while the server is behind, and at full speed again once it has caught up or a player comes near. It is always finished.",
+  "deepRailWaits": true,
+  "_sableSkipsMissingChunksComment": "With 'sableSkipsMissingChunks', a block that changes at the edge of the loaded world no longer makes the server wait for the land next to it. Sable looks at that block again once the land is there. If ships behave oddly near the edge, set this to false and restart.",
+  "sableSkipsMissingChunks": true,
+  "_joinDeepRailTrackOnceComment": "With 'joinDeepRailTrackOnce', new Deep Rail track is put on Create's rail network piece by piece over several ticks, instead of all at once in one long freeze. If a new station or train cannot find its track, set this to false and restart.",
+  "joinDeepRailTrackOnce": true,
   "_discoveryComment": "The first player to step ashore on an island discovers it: everyone hears 'discoverySound' (a sound id; empty for a goat horn) and the discoverer names the island. Players who land there later see its name and who discovered it.",
   "islandDiscovery": true,
   "discoverySound": "islandstructures:foghorn"
