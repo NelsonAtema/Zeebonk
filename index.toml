@@ -710,7 +710,7 @@ hash = "04bb6d8a49b34188b987742c980ffa641574f98c363e735059c54fa7d085ec3e"
 
 [[files]]
 file = "config/fabric/indigo-renderer.properties"
-hash = "3320b083ae6ce944615b70cd3626075a10396c02bc388e23498fb2dc8f2fba72"
+hash = "72c4c24b704e317c14f01e35fbea080a01f222f5a0f09e5492012258a6ef4579"
 
 [[files]]
 file = "config/fancytabsections-client.toml"
@@ -854,7 +854,7 @@ hash = "6b4c60cd7bda07b8b151d9f2293454024b7a9ba719069a888d33769c09b2e372"
 
 [[files]]
 file = "config/handson_delight.properties"
-hash = "d4f174df8da338da9e2e7495e8e5c13470b78feba136c53e91846c28178af6c6"
+hash = "04a43cefaf6860d80f68b677d8fa0d82d0e8be20a45d69a3e3f4c61bcfb91999"
 
 [[files]]
 file = "config/handson_fishing-client.toml"
@@ -870,7 +870,7 @@ hash = "44744ee6ea22a7175c2bd52ce6f019994ef45337bc87e436526f1b8ca02d250c"
 
 [[files]]
 file = "config/handson_letsdo.properties"
-hash = "c406d9a41e51ed62aaa68e847deabd949c2b0edb6a6b07e0dc286c93174f2eff"
+hash = "da52c3da20bfadb8b7bf10dca80bd33fc23249e08e28d19def7d9f93049149d4"
 
 [[files]]
 file = "config/herbalbrews-common.toml"
@@ -1174,11 +1174,11 @@ hash = "ce8ab190281862b0554c92043c2bf8af106fbe4116bcd6dab433f6506781dbc0"
 
 [[files]]
 file = "config/loconautics-client.toml"
-hash = "7b4511666c59569d069406bf10cc7c70006dfb1632aa76fe560b25b989f1830d"
+hash = "6791aaccbc84ad0e291e221f2bebe87d2e6a65d1fa4f4fa81969c13477f543b4"
 
 [[files]]
 file = "config/loconautics-experimental.toml"
-hash = "bbf6784af03b256ae4ab06fb5de4b7985b5603d304c7314abb7ba084f19df657"
+hash = "9f77824cf3d515bf98261ec62a98b28be54513b3339109886b63c38ea7a44a32"
 
 [[files]]
 file = "config/loconautics-server.toml"
@@ -1650,7 +1650,7 @@ hash = "226681316073734a0fb4c2b4772f1b89d0640a9fecc87c5daa6e3c5aa4ae1338"
 
 [[files]]
 file = "config/submarine_hull.json"
-hash = "c9a4a05bde1676f1907a8398eb3359290ca89df5a4ea21c3e9eef0e06544c8cb"
+hash = "46612f2c45a00b33031e94b373cdc2dc02eeaa79af5cef056b7a4e4e2df1d981"
 
 [[files]]
 file = "config/supplementaries-client.toml"
@@ -2534,8 +2534,8 @@ hash = "cd634df62121d122d45db615e0d1962c0e04b7f5544a62a7658ad794bbe5fa3b"
 metafile = true
 
 [[files]]
-file = "mods/loconautics-0-1-3beta-vedzqxha.pw.toml"
-hash = "6091adf80f95c0ffdff04cbb2789c6530a4d845d8aabf3ffe060d1bc8e0cf496"
+file = "mods/loconautics.pw.toml"
+hash = "b7a1065f8547ec943c72a6a4705f81061d887e485cdd3018ac4914d52d91b35d"
 metafile = true
 
 [[files]]

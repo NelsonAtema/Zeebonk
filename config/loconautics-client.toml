@@ -23,3 +23,34 @@
 	#Rolling bogeys keep the roll of the car instead.
 	#Allowed Values: CLASSIC, ROLLING
 	renderStyle = "ROLLING"
+
+[headlights]
+	#Draws the light beams of headlights.
+	beams = true
+	#Swaps the beams for plain Minecraft light from 0 to 15, set by the redstone signal. No shaders.
+	vanillaLight = false
+	#Most beams drawn at once, the nearest ones win. Lower is faster.
+	# Default: 16
+	# Range: 1 ~ 32
+	maxBeams = 16
+	#Beam quality. HIGH draws the lit spot at full resolution and the haze at half, MEDIUM draws both at half, LOW at quarter with the fewest samples.
+	#Allowed Values: LOW, MEDIUM, HIGH
+	quality = "MEDIUM"
+	#Lights the ground under a beam with a real light. Has no effect while Iris is installed.
+	groundLights = true
+	#Lets blocks and trains cast shadows in the lit spot of a beam. Costs some fps.
+	shadows = false
+	#A beam farther from the camera than this many blocks plus its own length is not drawn.
+	# Default: 96
+	# Range: 16 ~ 256
+	maxDistance = 96
+	#Draws a glare with a soft glow and a colored ring when you look into a headlight.
+	glare = true
+	#Size of the headlight glare. 0 hides it, 2 is twice as big.
+	# Default: 1.0
+	# Range: 0.0 ~ 2.0
+	glareSize = 1.0
+	#How much drifting haze, uneven edges and soft flicker the beams and glare get. 0 turns it off.
+	# Default: 0.5
+	# Range: 0.0 ~ 1.0
+	beamNoise = 0.5

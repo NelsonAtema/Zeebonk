@@ -22329,7 +22329,15 @@
     "maxWaterDepth": 82,
     "implosionChance": 0.27459225
   },
+  "loconautics:andesite_framed_firebox": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
   "loconautics:andesite_paneled_boiler_body": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:andesite_paneled_firebox": {
     "maxWaterDepth": 82,
     "implosionChance": 0.27459225
   },
@@ -22337,7 +22345,15 @@
     "maxWaterDepth": 82,
     "implosionChance": 0.27459225
   },
+  "loconautics:andesite_plated_firebox": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
   "loconautics:andesite_ribbed_boiler_body": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:andesite_ribbed_firebox": {
     "maxWaterDepth": 82,
     "implosionChance": 0.27459225
   },
@@ -22345,9 +22361,21 @@
     "maxWaterDepth": 82,
     "implosionChance": 0.27459225
   },
+  "loconautics:andesite_slatted_firebox": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
   "loconautics:ball": {
     "maxWaterDepth": 23,
     "implosionChance": 0.5344535
+  },
+  "loconautics:balloon_smokestack": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:balloon_smokestack_segment": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
   },
   "loconautics:barrel_pipe_connector": {
     "maxWaterDepth": 82,
@@ -22357,7 +22385,59 @@
     "maxWaterDepth": 82,
     "implosionChance": 0.27459225
   },
+  "loconautics:bellmouth_smokestack": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:bellmouth_smokestack_segment": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
   "loconautics:black_analog_controller": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:black_balloon_smokestack": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:black_balloon_smokestack_segment": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:black_bellmouth_smokestack": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:black_bellmouth_smokestack_segment": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:black_big_headlight": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:black_bolted_casing": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:black_bolted_encased_cogwheel": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:black_bolted_encased_fluid_pipe": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:black_bolted_encased_large_cogwheel": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:black_bolted_encased_shaft": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:black_brace_grate": {
     "maxWaterDepth": 82,
     "implosionChance": 0.27459225
   },
@@ -22365,7 +22445,31 @@
     "maxWaterDepth": 82,
     "implosionChance": 0.27459225
   },
+  "loconautics:black_crown_smokestack": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:black_crown_smokestack_segment": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
   "loconautics:black_dashboard": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:black_diamond_smokestack": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:black_diamond_smokestack_segment": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:black_double_headlight": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:black_frame_grate": {
     "maxWaterDepth": 82,
     "implosionChance": 0.27459225
   },
@@ -22373,7 +22477,59 @@
     "maxWaterDepth": 82,
     "implosionChance": 0.27459225
   },
+  "loconautics:black_framed_firebox": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:black_giesl_smokestack": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:black_giesl_smokestack_segment": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:black_grille_grate": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:black_kobel_smokestack": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:black_kobel_smokestack_segment": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:black_lattice_grate": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:black_medium_headlight": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:black_mesh_grate": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:black_net_grate": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:black_nozzle_socket": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
   "loconautics:black_paneled_boiler_body": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:black_paneled_firebox": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:black_plain_grate": {
     "maxWaterDepth": 82,
     "implosionChance": 0.27459225
   },
@@ -22381,7 +22537,27 @@
     "maxWaterDepth": 82,
     "implosionChance": 0.27459225
   },
+  "loconautics:black_plated_firebox": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:black_raincap_smokestack": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:black_raincap_smokestack_segment": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
   "loconautics:black_ribbed_boiler_body": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:black_ribbed_firebox": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:black_scaffold_grate": {
     "maxWaterDepth": 82,
     "implosionChance": 0.27459225
   },
@@ -22389,7 +22565,15 @@
     "maxWaterDepth": 82,
     "implosionChance": 0.27459225
   },
+  "loconautics:black_slatted_firebox": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
   "loconautics:black_small_combustion_engine": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:black_small_headlight": {
     "maxWaterDepth": 82,
     "implosionChance": 0.27459225
   },
@@ -22397,7 +22581,59 @@
     "maxWaterDepth": 82,
     "implosionChance": 0.27459225
   },
+  "loconautics:blue_balloon_smokestack": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:blue_balloon_smokestack_segment": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:blue_bellmouth_smokestack": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:blue_bellmouth_smokestack_segment": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:blue_big_headlight": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:blue_bolted_casing": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:blue_bolted_encased_cogwheel": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:blue_bolted_encased_fluid_pipe": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:blue_bolted_encased_large_cogwheel": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:blue_bolted_encased_shaft": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:blue_brace_grate": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
   "loconautics:blue_buffer": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:blue_crown_smokestack": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:blue_crown_smokestack_segment": {
     "maxWaterDepth": 82,
     "implosionChance": 0.27459225
   },
@@ -22405,7 +22641,67 @@
     "maxWaterDepth": 82,
     "implosionChance": 0.27459225
   },
+  "loconautics:blue_diamond_smokestack": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:blue_diamond_smokestack_segment": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:blue_double_headlight": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:blue_frame_grate": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
   "loconautics:blue_framed_boiler_body": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:blue_framed_firebox": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:blue_giesl_smokestack": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:blue_giesl_smokestack_segment": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:blue_grille_grate": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:blue_kobel_smokestack": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:blue_kobel_smokestack_segment": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:blue_lattice_grate": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:blue_medium_headlight": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:blue_mesh_grate": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:blue_net_grate": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:blue_nozzle_socket": {
     "maxWaterDepth": 82,
     "implosionChance": 0.27459225
   },
@@ -22413,7 +22709,27 @@
     "maxWaterDepth": 82,
     "implosionChance": 0.27459225
   },
+  "loconautics:blue_paneled_firebox": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:blue_plain_grate": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
   "loconautics:blue_plated_boiler_body": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:blue_plated_firebox": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:blue_raincap_smokestack": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:blue_raincap_smokestack_segment": {
     "maxWaterDepth": 82,
     "implosionChance": 0.27459225
   },
@@ -22421,7 +22737,19 @@
     "maxWaterDepth": 82,
     "implosionChance": 0.27459225
   },
+  "loconautics:blue_ribbed_firebox": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:blue_scaffold_grate": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
   "loconautics:blue_slatted_boiler_body": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:blue_slatted_firebox": {
     "maxWaterDepth": 82,
     "implosionChance": 0.27459225
   },
@@ -22429,7 +22757,19 @@
     "maxWaterDepth": 82,
     "implosionChance": 0.27459225
   },
+  "loconautics:blue_small_headlight": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:boiler_bogey": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
   "loconautics:brass_framed_boiler_body": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:brass_framed_firebox": {
     "maxWaterDepth": 82,
     "implosionChance": 0.27459225
   },
@@ -22437,7 +22777,15 @@
     "maxWaterDepth": 82,
     "implosionChance": 0.27459225
   },
+  "loconautics:brass_paneled_firebox": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
   "loconautics:brass_plated_boiler_body": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:brass_plated_firebox": {
     "maxWaterDepth": 82,
     "implosionChance": 0.27459225
   },
@@ -22445,7 +22793,15 @@
     "maxWaterDepth": 82,
     "implosionChance": 0.27459225
   },
+  "loconautics:brass_ribbed_firebox": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
   "loconautics:brass_slatted_boiler_body": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:brass_slatted_firebox": {
     "maxWaterDepth": 82,
     "implosionChance": 0.27459225
   },
@@ -22453,7 +22809,59 @@
     "maxWaterDepth": 82,
     "implosionChance": 0.27459225
   },
+  "loconautics:brown_balloon_smokestack": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:brown_balloon_smokestack_segment": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:brown_bellmouth_smokestack": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:brown_bellmouth_smokestack_segment": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:brown_big_headlight": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:brown_bolted_casing": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:brown_bolted_encased_cogwheel": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:brown_bolted_encased_fluid_pipe": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:brown_bolted_encased_large_cogwheel": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:brown_bolted_encased_shaft": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:brown_brace_grate": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
   "loconautics:brown_buffer": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:brown_crown_smokestack": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:brown_crown_smokestack_segment": {
     "maxWaterDepth": 82,
     "implosionChance": 0.27459225
   },
@@ -22461,7 +22869,67 @@
     "maxWaterDepth": 82,
     "implosionChance": 0.27459225
   },
+  "loconautics:brown_diamond_smokestack": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:brown_diamond_smokestack_segment": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:brown_double_headlight": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:brown_frame_grate": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
   "loconautics:brown_framed_boiler_body": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:brown_framed_firebox": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:brown_giesl_smokestack": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:brown_giesl_smokestack_segment": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:brown_grille_grate": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:brown_kobel_smokestack": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:brown_kobel_smokestack_segment": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:brown_lattice_grate": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:brown_medium_headlight": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:brown_mesh_grate": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:brown_net_grate": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:brown_nozzle_socket": {
     "maxWaterDepth": 82,
     "implosionChance": 0.27459225
   },
@@ -22469,7 +22937,27 @@
     "maxWaterDepth": 82,
     "implosionChance": 0.27459225
   },
+  "loconautics:brown_paneled_firebox": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:brown_plain_grate": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
   "loconautics:brown_plated_boiler_body": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:brown_plated_firebox": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:brown_raincap_smokestack": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:brown_raincap_smokestack_segment": {
     "maxWaterDepth": 82,
     "implosionChance": 0.27459225
   },
@@ -22477,11 +22965,27 @@
     "maxWaterDepth": 82,
     "implosionChance": 0.27459225
   },
+  "loconautics:brown_ribbed_firebox": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:brown_scaffold_grate": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
   "loconautics:brown_slatted_boiler_body": {
     "maxWaterDepth": 82,
     "implosionChance": 0.27459225
   },
+  "loconautics:brown_slatted_firebox": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
   "loconautics:brown_small_combustion_engine": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:brown_small_headlight": {
     "maxWaterDepth": 82,
     "implosionChance": 0.27459225
   },
@@ -22497,7 +23001,15 @@
     "maxWaterDepth": 82,
     "implosionChance": 0.27459225
   },
+  "loconautics:copper_framed_firebox": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
   "loconautics:copper_paneled_boiler_body": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:copper_paneled_firebox": {
     "maxWaterDepth": 82,
     "implosionChance": 0.27459225
   },
@@ -22505,7 +23017,15 @@
     "maxWaterDepth": 82,
     "implosionChance": 0.27459225
   },
+  "loconautics:copper_plated_firebox": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
   "loconautics:copper_ribbed_boiler_body": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:copper_ribbed_firebox": {
     "maxWaterDepth": 82,
     "implosionChance": 0.27459225
   },
@@ -22513,7 +23033,23 @@
     "maxWaterDepth": 82,
     "implosionChance": 0.27459225
   },
+  "loconautics:copper_slatted_firebox": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
   "loconautics:copycat_headstock": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:copycat_light": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:crown_smokestack": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:crown_smokestack_segment": {
     "maxWaterDepth": 82,
     "implosionChance": 0.27459225
   },
@@ -22521,7 +23057,59 @@
     "maxWaterDepth": 82,
     "implosionChance": 0.27459225
   },
+  "loconautics:cyan_balloon_smokestack": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:cyan_balloon_smokestack_segment": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:cyan_bellmouth_smokestack": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:cyan_bellmouth_smokestack_segment": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:cyan_big_headlight": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:cyan_bolted_casing": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:cyan_bolted_encased_cogwheel": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:cyan_bolted_encased_fluid_pipe": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:cyan_bolted_encased_large_cogwheel": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:cyan_bolted_encased_shaft": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:cyan_brace_grate": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
   "loconautics:cyan_buffer": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:cyan_crown_smokestack": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:cyan_crown_smokestack_segment": {
     "maxWaterDepth": 82,
     "implosionChance": 0.27459225
   },
@@ -22529,7 +23117,67 @@
     "maxWaterDepth": 82,
     "implosionChance": 0.27459225
   },
+  "loconautics:cyan_diamond_smokestack": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:cyan_diamond_smokestack_segment": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:cyan_double_headlight": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:cyan_frame_grate": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
   "loconautics:cyan_framed_boiler_body": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:cyan_framed_firebox": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:cyan_giesl_smokestack": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:cyan_giesl_smokestack_segment": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:cyan_grille_grate": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:cyan_kobel_smokestack": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:cyan_kobel_smokestack_segment": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:cyan_lattice_grate": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:cyan_medium_headlight": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:cyan_mesh_grate": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:cyan_net_grate": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:cyan_nozzle_socket": {
     "maxWaterDepth": 82,
     "implosionChance": 0.27459225
   },
@@ -22537,7 +23185,27 @@
     "maxWaterDepth": 82,
     "implosionChance": 0.27459225
   },
+  "loconautics:cyan_paneled_firebox": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:cyan_plain_grate": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
   "loconautics:cyan_plated_boiler_body": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:cyan_plated_firebox": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:cyan_raincap_smokestack": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:cyan_raincap_smokestack_segment": {
     "maxWaterDepth": 82,
     "implosionChance": 0.27459225
   },
@@ -22545,7 +23213,19 @@
     "maxWaterDepth": 82,
     "implosionChance": 0.27459225
   },
+  "loconautics:cyan_ribbed_firebox": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:cyan_scaffold_grate": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
   "loconautics:cyan_slatted_boiler_body": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:cyan_slatted_firebox": {
     "maxWaterDepth": 82,
     "implosionChance": 0.27459225
   },
@@ -22553,7 +23233,15 @@
     "maxWaterDepth": 82,
     "implosionChance": 0.27459225
   },
-  "loconautics:firebox": {
+  "loconautics:cyan_small_headlight": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:diamond_smokestack": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:diamond_smokestack_segment": {
     "maxWaterDepth": 82,
     "implosionChance": 0.27459225
   },
@@ -22561,15 +23249,63 @@
     "maxWaterDepth": 82,
     "implosionChance": 0.27459225
   },
-  "loconautics:fluid_hatch_gray": {
-    "maxWaterDepth": 82,
-    "implosionChance": 0.27459225
-  },
   "loconautics:ghost_wheel": {
     "maxWaterDepth": 196,
     "implosionChance": 0.05
   },
+  "loconautics:giesl_smokestack": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:giesl_smokestack_segment": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
   "loconautics:gray_analog_controller": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:gray_balloon_smokestack": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:gray_balloon_smokestack_segment": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:gray_bellmouth_smokestack": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:gray_bellmouth_smokestack_segment": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:gray_big_headlight": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:gray_bolted_casing": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:gray_bolted_encased_cogwheel": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:gray_bolted_encased_fluid_pipe": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:gray_bolted_encased_large_cogwheel": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:gray_bolted_encased_shaft": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:gray_brace_grate": {
     "maxWaterDepth": 82,
     "implosionChance": 0.27459225
   },
@@ -22577,7 +23313,31 @@
     "maxWaterDepth": 82,
     "implosionChance": 0.27459225
   },
+  "loconautics:gray_crown_smokestack": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:gray_crown_smokestack_segment": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
   "loconautics:gray_dashboard": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:gray_diamond_smokestack": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:gray_diamond_smokestack_segment": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:gray_double_headlight": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:gray_frame_grate": {
     "maxWaterDepth": 82,
     "implosionChance": 0.27459225
   },
@@ -22585,7 +23345,59 @@
     "maxWaterDepth": 82,
     "implosionChance": 0.27459225
   },
+  "loconautics:gray_framed_firebox": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:gray_giesl_smokestack": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:gray_giesl_smokestack_segment": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:gray_grille_grate": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:gray_kobel_smokestack": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:gray_kobel_smokestack_segment": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:gray_lattice_grate": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:gray_medium_headlight": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:gray_mesh_grate": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:gray_net_grate": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:gray_nozzle_socket": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
   "loconautics:gray_paneled_boiler_body": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:gray_paneled_firebox": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:gray_plain_grate": {
     "maxWaterDepth": 82,
     "implosionChance": 0.27459225
   },
@@ -22593,7 +23405,27 @@
     "maxWaterDepth": 82,
     "implosionChance": 0.27459225
   },
+  "loconautics:gray_plated_firebox": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:gray_raincap_smokestack": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:gray_raincap_smokestack_segment": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
   "loconautics:gray_ribbed_boiler_body": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:gray_ribbed_firebox": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:gray_scaffold_grate": {
     "maxWaterDepth": 82,
     "implosionChance": 0.27459225
   },
@@ -22601,7 +23433,15 @@
     "maxWaterDepth": 82,
     "implosionChance": 0.27459225
   },
+  "loconautics:gray_slatted_firebox": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
   "loconautics:gray_small_combustion_engine": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:gray_small_headlight": {
     "maxWaterDepth": 82,
     "implosionChance": 0.27459225
   },
@@ -22609,7 +23449,59 @@
     "maxWaterDepth": 82,
     "implosionChance": 0.27459225
   },
+  "loconautics:green_balloon_smokestack": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:green_balloon_smokestack_segment": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:green_bellmouth_smokestack": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:green_bellmouth_smokestack_segment": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:green_big_headlight": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:green_bolted_casing": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:green_bolted_encased_cogwheel": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:green_bolted_encased_fluid_pipe": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:green_bolted_encased_large_cogwheel": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:green_bolted_encased_shaft": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:green_brace_grate": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
   "loconautics:green_buffer": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:green_crown_smokestack": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:green_crown_smokestack_segment": {
     "maxWaterDepth": 82,
     "implosionChance": 0.27459225
   },
@@ -22617,7 +23509,67 @@
     "maxWaterDepth": 82,
     "implosionChance": 0.27459225
   },
+  "loconautics:green_diamond_smokestack": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:green_diamond_smokestack_segment": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:green_double_headlight": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:green_frame_grate": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
   "loconautics:green_framed_boiler_body": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:green_framed_firebox": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:green_giesl_smokestack": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:green_giesl_smokestack_segment": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:green_grille_grate": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:green_kobel_smokestack": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:green_kobel_smokestack_segment": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:green_lattice_grate": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:green_medium_headlight": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:green_mesh_grate": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:green_net_grate": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:green_nozzle_socket": {
     "maxWaterDepth": 82,
     "implosionChance": 0.27459225
   },
@@ -22625,7 +23577,27 @@
     "maxWaterDepth": 82,
     "implosionChance": 0.27459225
   },
+  "loconautics:green_paneled_firebox": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:green_plain_grate": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
   "loconautics:green_plated_boiler_body": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:green_plated_firebox": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:green_raincap_smokestack": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:green_raincap_smokestack_segment": {
     "maxWaterDepth": 82,
     "implosionChance": 0.27459225
   },
@@ -22633,11 +23605,27 @@
     "maxWaterDepth": 82,
     "implosionChance": 0.27459225
   },
+  "loconautics:green_ribbed_firebox": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:green_scaffold_grate": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
   "loconautics:green_slatted_boiler_body": {
     "maxWaterDepth": 82,
     "implosionChance": 0.27459225
   },
+  "loconautics:green_slatted_firebox": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
   "loconautics:green_small_combustion_engine": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:green_small_headlight": {
     "maxWaterDepth": 82,
     "implosionChance": 0.27459225
   },
@@ -22657,11 +23645,43 @@
     "maxWaterDepth": 82,
     "implosionChance": 0.27459225
   },
+  "loconautics:industrial_bolted_casing": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:industrial_bolted_encased_cogwheel": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:industrial_bolted_encased_fluid_pipe": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:industrial_bolted_encased_large_cogwheel": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:industrial_bolted_encased_shaft": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:industrial_brace_grate": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
   "loconautics:industrial_fluid_tank": {
     "maxWaterDepth": 76,
     "implosionChance": 0.31137055
   },
+  "loconautics:industrial_frame_grate": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
   "loconautics:industrial_framed_boiler_body": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:industrial_framed_firebox": {
     "maxWaterDepth": 82,
     "implosionChance": 0.27459225
   },
@@ -22669,7 +23689,31 @@
     "maxWaterDepth": 76,
     "implosionChance": 0.31137055
   },
+  "loconautics:industrial_grille_grate": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:industrial_lattice_grate": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:industrial_mesh_grate": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:industrial_net_grate": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:industrial_nozzle_socket": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
   "loconautics:industrial_paneled_boiler_body": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:industrial_paneled_firebox": {
     "maxWaterDepth": 82,
     "implosionChance": 0.27459225
   },
@@ -22677,7 +23721,15 @@
     "maxWaterDepth": 76,
     "implosionChance": 0.31137055
   },
+  "loconautics:industrial_plain_grate": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
   "loconautics:industrial_plated_boiler_body": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:industrial_plated_firebox": {
     "maxWaterDepth": 82,
     "implosionChance": 0.27459225
   },
@@ -22689,7 +23741,19 @@
     "maxWaterDepth": 82,
     "implosionChance": 0.27459225
   },
+  "loconautics:industrial_ribbed_firebox": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:industrial_scaffold_grate": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
   "loconautics:industrial_slatted_boiler_body": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:industrial_slatted_firebox": {
     "maxWaterDepth": 82,
     "implosionChance": 0.27459225
   },
@@ -22705,7 +23769,59 @@
     "maxWaterDepth": 82,
     "implosionChance": 0.27459225
   },
+  "loconautics:kobel_smokestack": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:kobel_smokestack_segment": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
   "loconautics:light_blue_analog_controller": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:light_blue_balloon_smokestack": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:light_blue_balloon_smokestack_segment": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:light_blue_bellmouth_smokestack": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:light_blue_bellmouth_smokestack_segment": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:light_blue_big_headlight": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:light_blue_bolted_casing": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:light_blue_bolted_encased_cogwheel": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:light_blue_bolted_encased_fluid_pipe": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:light_blue_bolted_encased_large_cogwheel": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:light_blue_bolted_encased_shaft": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:light_blue_brace_grate": {
     "maxWaterDepth": 82,
     "implosionChance": 0.27459225
   },
@@ -22713,7 +23829,31 @@
     "maxWaterDepth": 82,
     "implosionChance": 0.27459225
   },
+  "loconautics:light_blue_crown_smokestack": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:light_blue_crown_smokestack_segment": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
   "loconautics:light_blue_dashboard": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:light_blue_diamond_smokestack": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:light_blue_diamond_smokestack_segment": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:light_blue_double_headlight": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:light_blue_frame_grate": {
     "maxWaterDepth": 82,
     "implosionChance": 0.27459225
   },
@@ -22721,7 +23861,59 @@
     "maxWaterDepth": 82,
     "implosionChance": 0.27459225
   },
+  "loconautics:light_blue_framed_firebox": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:light_blue_giesl_smokestack": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:light_blue_giesl_smokestack_segment": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:light_blue_grille_grate": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:light_blue_kobel_smokestack": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:light_blue_kobel_smokestack_segment": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:light_blue_lattice_grate": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:light_blue_medium_headlight": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:light_blue_mesh_grate": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:light_blue_net_grate": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:light_blue_nozzle_socket": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
   "loconautics:light_blue_paneled_boiler_body": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:light_blue_paneled_firebox": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:light_blue_plain_grate": {
     "maxWaterDepth": 82,
     "implosionChance": 0.27459225
   },
@@ -22729,7 +23921,27 @@
     "maxWaterDepth": 82,
     "implosionChance": 0.27459225
   },
+  "loconautics:light_blue_plated_firebox": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:light_blue_raincap_smokestack": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:light_blue_raincap_smokestack_segment": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
   "loconautics:light_blue_ribbed_boiler_body": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:light_blue_ribbed_firebox": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:light_blue_scaffold_grate": {
     "maxWaterDepth": 82,
     "implosionChance": 0.27459225
   },
@@ -22737,7 +23949,15 @@
     "maxWaterDepth": 82,
     "implosionChance": 0.27459225
   },
+  "loconautics:light_blue_slatted_firebox": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
   "loconautics:light_blue_small_combustion_engine": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:light_blue_small_headlight": {
     "maxWaterDepth": 82,
     "implosionChance": 0.27459225
   },
@@ -22745,7 +23965,59 @@
     "maxWaterDepth": 82,
     "implosionChance": 0.27459225
   },
+  "loconautics:light_gray_balloon_smokestack": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:light_gray_balloon_smokestack_segment": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:light_gray_bellmouth_smokestack": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:light_gray_bellmouth_smokestack_segment": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:light_gray_big_headlight": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:light_gray_bolted_casing": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:light_gray_bolted_encased_cogwheel": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:light_gray_bolted_encased_fluid_pipe": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:light_gray_bolted_encased_large_cogwheel": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:light_gray_bolted_encased_shaft": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:light_gray_brace_grate": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
   "loconautics:light_gray_buffer": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:light_gray_crown_smokestack": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:light_gray_crown_smokestack_segment": {
     "maxWaterDepth": 82,
     "implosionChance": 0.27459225
   },
@@ -22753,7 +24025,67 @@
     "maxWaterDepth": 82,
     "implosionChance": 0.27459225
   },
+  "loconautics:light_gray_diamond_smokestack": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:light_gray_diamond_smokestack_segment": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:light_gray_double_headlight": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:light_gray_frame_grate": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
   "loconautics:light_gray_framed_boiler_body": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:light_gray_framed_firebox": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:light_gray_giesl_smokestack": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:light_gray_giesl_smokestack_segment": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:light_gray_grille_grate": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:light_gray_kobel_smokestack": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:light_gray_kobel_smokestack_segment": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:light_gray_lattice_grate": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:light_gray_medium_headlight": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:light_gray_mesh_grate": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:light_gray_net_grate": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:light_gray_nozzle_socket": {
     "maxWaterDepth": 82,
     "implosionChance": 0.27459225
   },
@@ -22761,7 +24093,27 @@
     "maxWaterDepth": 82,
     "implosionChance": 0.27459225
   },
+  "loconautics:light_gray_paneled_firebox": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:light_gray_plain_grate": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
   "loconautics:light_gray_plated_boiler_body": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:light_gray_plated_firebox": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:light_gray_raincap_smokestack": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:light_gray_raincap_smokestack_segment": {
     "maxWaterDepth": 82,
     "implosionChance": 0.27459225
   },
@@ -22769,7 +24121,19 @@
     "maxWaterDepth": 82,
     "implosionChance": 0.27459225
   },
+  "loconautics:light_gray_ribbed_firebox": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:light_gray_scaffold_grate": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
   "loconautics:light_gray_slatted_boiler_body": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:light_gray_slatted_firebox": {
     "maxWaterDepth": 82,
     "implosionChance": 0.27459225
   },
@@ -22777,7 +24141,55 @@
     "maxWaterDepth": 82,
     "implosionChance": 0.27459225
   },
+  "loconautics:light_gray_small_headlight": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
   "loconautics:lime_analog_controller": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:lime_balloon_smokestack": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:lime_balloon_smokestack_segment": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:lime_bellmouth_smokestack": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:lime_bellmouth_smokestack_segment": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:lime_big_headlight": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:lime_bolted_casing": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:lime_bolted_encased_cogwheel": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:lime_bolted_encased_fluid_pipe": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:lime_bolted_encased_large_cogwheel": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:lime_bolted_encased_shaft": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:lime_brace_grate": {
     "maxWaterDepth": 82,
     "implosionChance": 0.27459225
   },
@@ -22785,7 +24197,31 @@
     "maxWaterDepth": 82,
     "implosionChance": 0.27459225
   },
+  "loconautics:lime_crown_smokestack": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:lime_crown_smokestack_segment": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
   "loconautics:lime_dashboard": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:lime_diamond_smokestack": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:lime_diamond_smokestack_segment": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:lime_double_headlight": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:lime_frame_grate": {
     "maxWaterDepth": 82,
     "implosionChance": 0.27459225
   },
@@ -22793,7 +24229,59 @@
     "maxWaterDepth": 82,
     "implosionChance": 0.27459225
   },
+  "loconautics:lime_framed_firebox": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:lime_giesl_smokestack": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:lime_giesl_smokestack_segment": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:lime_grille_grate": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:lime_kobel_smokestack": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:lime_kobel_smokestack_segment": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:lime_lattice_grate": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:lime_medium_headlight": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:lime_mesh_grate": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:lime_net_grate": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:lime_nozzle_socket": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
   "loconautics:lime_paneled_boiler_body": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:lime_paneled_firebox": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:lime_plain_grate": {
     "maxWaterDepth": 82,
     "implosionChance": 0.27459225
   },
@@ -22801,7 +24289,27 @@
     "maxWaterDepth": 82,
     "implosionChance": 0.27459225
   },
+  "loconautics:lime_plated_firebox": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:lime_raincap_smokestack": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:lime_raincap_smokestack_segment": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
   "loconautics:lime_ribbed_boiler_body": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:lime_ribbed_firebox": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:lime_scaffold_grate": {
     "maxWaterDepth": 82,
     "implosionChance": 0.27459225
   },
@@ -22809,7 +24317,15 @@
     "maxWaterDepth": 82,
     "implosionChance": 0.27459225
   },
+  "loconautics:lime_slatted_firebox": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
   "loconautics:lime_small_combustion_engine": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:lime_small_headlight": {
     "maxWaterDepth": 82,
     "implosionChance": 0.27459225
   },
@@ -22821,7 +24337,59 @@
     "maxWaterDepth": 82,
     "implosionChance": 0.27459225
   },
+  "loconautics:magenta_balloon_smokestack": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:magenta_balloon_smokestack_segment": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:magenta_bellmouth_smokestack": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:magenta_bellmouth_smokestack_segment": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:magenta_big_headlight": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:magenta_bolted_casing": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:magenta_bolted_encased_cogwheel": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:magenta_bolted_encased_fluid_pipe": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:magenta_bolted_encased_large_cogwheel": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:magenta_bolted_encased_shaft": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:magenta_brace_grate": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
   "loconautics:magenta_buffer": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:magenta_crown_smokestack": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:magenta_crown_smokestack_segment": {
     "maxWaterDepth": 82,
     "implosionChance": 0.27459225
   },
@@ -22829,7 +24397,67 @@
     "maxWaterDepth": 82,
     "implosionChance": 0.27459225
   },
+  "loconautics:magenta_diamond_smokestack": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:magenta_diamond_smokestack_segment": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:magenta_double_headlight": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:magenta_frame_grate": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
   "loconautics:magenta_framed_boiler_body": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:magenta_framed_firebox": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:magenta_giesl_smokestack": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:magenta_giesl_smokestack_segment": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:magenta_grille_grate": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:magenta_kobel_smokestack": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:magenta_kobel_smokestack_segment": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:magenta_lattice_grate": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:magenta_medium_headlight": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:magenta_mesh_grate": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:magenta_net_grate": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:magenta_nozzle_socket": {
     "maxWaterDepth": 82,
     "implosionChance": 0.27459225
   },
@@ -22837,7 +24465,27 @@
     "maxWaterDepth": 82,
     "implosionChance": 0.27459225
   },
+  "loconautics:magenta_paneled_firebox": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:magenta_plain_grate": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
   "loconautics:magenta_plated_boiler_body": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:magenta_plated_firebox": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:magenta_raincap_smokestack": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:magenta_raincap_smokestack_segment": {
     "maxWaterDepth": 82,
     "implosionChance": 0.27459225
   },
@@ -22845,7 +24493,19 @@
     "maxWaterDepth": 82,
     "implosionChance": 0.27459225
   },
+  "loconautics:magenta_ribbed_firebox": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:magenta_scaffold_grate": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
   "loconautics:magenta_slatted_boiler_body": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:magenta_slatted_firebox": {
     "maxWaterDepth": 82,
     "implosionChance": 0.27459225
   },
@@ -22853,7 +24513,55 @@
     "maxWaterDepth": 82,
     "implosionChance": 0.27459225
   },
+  "loconautics:magenta_small_headlight": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
   "loconautics:orange_analog_controller": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:orange_balloon_smokestack": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:orange_balloon_smokestack_segment": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:orange_bellmouth_smokestack": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:orange_bellmouth_smokestack_segment": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:orange_big_headlight": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:orange_bolted_casing": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:orange_bolted_encased_cogwheel": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:orange_bolted_encased_fluid_pipe": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:orange_bolted_encased_large_cogwheel": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:orange_bolted_encased_shaft": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:orange_brace_grate": {
     "maxWaterDepth": 82,
     "implosionChance": 0.27459225
   },
@@ -22861,7 +24569,31 @@
     "maxWaterDepth": 82,
     "implosionChance": 0.27459225
   },
+  "loconautics:orange_crown_smokestack": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:orange_crown_smokestack_segment": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
   "loconautics:orange_dashboard": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:orange_diamond_smokestack": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:orange_diamond_smokestack_segment": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:orange_double_headlight": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:orange_frame_grate": {
     "maxWaterDepth": 82,
     "implosionChance": 0.27459225
   },
@@ -22869,7 +24601,59 @@
     "maxWaterDepth": 82,
     "implosionChance": 0.27459225
   },
+  "loconautics:orange_framed_firebox": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:orange_giesl_smokestack": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:orange_giesl_smokestack_segment": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:orange_grille_grate": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:orange_kobel_smokestack": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:orange_kobel_smokestack_segment": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:orange_lattice_grate": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:orange_medium_headlight": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:orange_mesh_grate": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:orange_net_grate": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:orange_nozzle_socket": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
   "loconautics:orange_paneled_boiler_body": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:orange_paneled_firebox": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:orange_plain_grate": {
     "maxWaterDepth": 82,
     "implosionChance": 0.27459225
   },
@@ -22877,7 +24661,27 @@
     "maxWaterDepth": 82,
     "implosionChance": 0.27459225
   },
+  "loconautics:orange_plated_firebox": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:orange_raincap_smokestack": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:orange_raincap_smokestack_segment": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
   "loconautics:orange_ribbed_boiler_body": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:orange_ribbed_firebox": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:orange_scaffold_grate": {
     "maxWaterDepth": 82,
     "implosionChance": 0.27459225
   },
@@ -22885,7 +24689,15 @@
     "maxWaterDepth": 82,
     "implosionChance": 0.27459225
   },
+  "loconautics:orange_slatted_firebox": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
   "loconautics:orange_small_combustion_engine": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:orange_small_headlight": {
     "maxWaterDepth": 82,
     "implosionChance": 0.27459225
   },
@@ -22893,7 +24705,59 @@
     "maxWaterDepth": 82,
     "implosionChance": 0.27459225
   },
+  "loconautics:pink_balloon_smokestack": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:pink_balloon_smokestack_segment": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:pink_bellmouth_smokestack": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:pink_bellmouth_smokestack_segment": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:pink_big_headlight": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:pink_bolted_casing": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:pink_bolted_encased_cogwheel": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:pink_bolted_encased_fluid_pipe": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:pink_bolted_encased_large_cogwheel": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:pink_bolted_encased_shaft": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:pink_brace_grate": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
   "loconautics:pink_buffer": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:pink_crown_smokestack": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:pink_crown_smokestack_segment": {
     "maxWaterDepth": 82,
     "implosionChance": 0.27459225
   },
@@ -22901,7 +24765,67 @@
     "maxWaterDepth": 82,
     "implosionChance": 0.27459225
   },
+  "loconautics:pink_diamond_smokestack": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:pink_diamond_smokestack_segment": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:pink_double_headlight": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:pink_frame_grate": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
   "loconautics:pink_framed_boiler_body": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:pink_framed_firebox": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:pink_giesl_smokestack": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:pink_giesl_smokestack_segment": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:pink_grille_grate": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:pink_kobel_smokestack": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:pink_kobel_smokestack_segment": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:pink_lattice_grate": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:pink_medium_headlight": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:pink_mesh_grate": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:pink_net_grate": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:pink_nozzle_socket": {
     "maxWaterDepth": 82,
     "implosionChance": 0.27459225
   },
@@ -22909,7 +24833,27 @@
     "maxWaterDepth": 82,
     "implosionChance": 0.27459225
   },
+  "loconautics:pink_paneled_firebox": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:pink_plain_grate": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
   "loconautics:pink_plated_boiler_body": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:pink_plated_firebox": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:pink_raincap_smokestack": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:pink_raincap_smokestack_segment": {
     "maxWaterDepth": 82,
     "implosionChance": 0.27459225
   },
@@ -22917,7 +24861,19 @@
     "maxWaterDepth": 82,
     "implosionChance": 0.27459225
   },
+  "loconautics:pink_ribbed_firebox": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:pink_scaffold_grate": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
   "loconautics:pink_slatted_boiler_body": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:pink_slatted_firebox": {
     "maxWaterDepth": 82,
     "implosionChance": 0.27459225
   },
@@ -22925,7 +24881,55 @@
     "maxWaterDepth": 82,
     "implosionChance": 0.27459225
   },
+  "loconautics:pink_small_headlight": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
   "loconautics:purple_analog_controller": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:purple_balloon_smokestack": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:purple_balloon_smokestack_segment": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:purple_bellmouth_smokestack": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:purple_bellmouth_smokestack_segment": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:purple_big_headlight": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:purple_bolted_casing": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:purple_bolted_encased_cogwheel": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:purple_bolted_encased_fluid_pipe": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:purple_bolted_encased_large_cogwheel": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:purple_bolted_encased_shaft": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:purple_brace_grate": {
     "maxWaterDepth": 82,
     "implosionChance": 0.27459225
   },
@@ -22933,7 +24937,31 @@
     "maxWaterDepth": 82,
     "implosionChance": 0.27459225
   },
+  "loconautics:purple_crown_smokestack": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:purple_crown_smokestack_segment": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
   "loconautics:purple_dashboard": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:purple_diamond_smokestack": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:purple_diamond_smokestack_segment": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:purple_double_headlight": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:purple_frame_grate": {
     "maxWaterDepth": 82,
     "implosionChance": 0.27459225
   },
@@ -22941,7 +24969,59 @@
     "maxWaterDepth": 82,
     "implosionChance": 0.27459225
   },
+  "loconautics:purple_framed_firebox": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:purple_giesl_smokestack": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:purple_giesl_smokestack_segment": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:purple_grille_grate": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:purple_kobel_smokestack": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:purple_kobel_smokestack_segment": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:purple_lattice_grate": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:purple_medium_headlight": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:purple_mesh_grate": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:purple_net_grate": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:purple_nozzle_socket": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
   "loconautics:purple_paneled_boiler_body": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:purple_paneled_firebox": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:purple_plain_grate": {
     "maxWaterDepth": 82,
     "implosionChance": 0.27459225
   },
@@ -22949,7 +25029,27 @@
     "maxWaterDepth": 82,
     "implosionChance": 0.27459225
   },
+  "loconautics:purple_plated_firebox": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:purple_raincap_smokestack": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:purple_raincap_smokestack_segment": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
   "loconautics:purple_ribbed_boiler_body": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:purple_ribbed_firebox": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:purple_scaffold_grate": {
     "maxWaterDepth": 82,
     "implosionChance": 0.27459225
   },
@@ -22957,7 +25057,23 @@
     "maxWaterDepth": 82,
     "implosionChance": 0.27459225
   },
+  "loconautics:purple_slatted_firebox": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
   "loconautics:purple_small_combustion_engine": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:purple_small_headlight": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:raincap_smokestack": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:raincap_smokestack_segment": {
     "maxWaterDepth": 82,
     "implosionChance": 0.27459225
   },
@@ -22965,7 +25081,59 @@
     "maxWaterDepth": 82,
     "implosionChance": 0.27459225
   },
+  "loconautics:red_balloon_smokestack": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:red_balloon_smokestack_segment": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:red_bellmouth_smokestack": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:red_bellmouth_smokestack_segment": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:red_big_headlight": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:red_bolted_casing": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:red_bolted_encased_cogwheel": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:red_bolted_encased_fluid_pipe": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:red_bolted_encased_large_cogwheel": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:red_bolted_encased_shaft": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:red_brace_grate": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
   "loconautics:red_buffer": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:red_crown_smokestack": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:red_crown_smokestack_segment": {
     "maxWaterDepth": 82,
     "implosionChance": 0.27459225
   },
@@ -22973,7 +25141,67 @@
     "maxWaterDepth": 82,
     "implosionChance": 0.27459225
   },
+  "loconautics:red_diamond_smokestack": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:red_diamond_smokestack_segment": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:red_double_headlight": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:red_frame_grate": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
   "loconautics:red_framed_boiler_body": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:red_framed_firebox": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:red_giesl_smokestack": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:red_giesl_smokestack_segment": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:red_grille_grate": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:red_kobel_smokestack": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:red_kobel_smokestack_segment": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:red_lattice_grate": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:red_medium_headlight": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:red_mesh_grate": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:red_net_grate": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:red_nozzle_socket": {
     "maxWaterDepth": 82,
     "implosionChance": 0.27459225
   },
@@ -22981,7 +25209,27 @@
     "maxWaterDepth": 82,
     "implosionChance": 0.27459225
   },
+  "loconautics:red_paneled_firebox": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:red_plain_grate": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
   "loconautics:red_plated_boiler_body": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:red_plated_firebox": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:red_raincap_smokestack": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:red_raincap_smokestack_segment": {
     "maxWaterDepth": 82,
     "implosionChance": 0.27459225
   },
@@ -22989,11 +25237,27 @@
     "maxWaterDepth": 82,
     "implosionChance": 0.27459225
   },
+  "loconautics:red_ribbed_firebox": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:red_scaffold_grate": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
   "loconautics:red_slatted_boiler_body": {
     "maxWaterDepth": 82,
     "implosionChance": 0.27459225
   },
+  "loconautics:red_slatted_firebox": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
   "loconautics:red_small_combustion_engine": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:red_small_headlight": {
     "maxWaterDepth": 82,
     "implosionChance": 0.27459225
   },
@@ -23029,7 +25293,59 @@
     "maxWaterDepth": 82,
     "implosionChance": 0.27459225
   },
+  "loconautics:white_balloon_smokestack": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:white_balloon_smokestack_segment": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:white_bellmouth_smokestack": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:white_bellmouth_smokestack_segment": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:white_big_headlight": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:white_bolted_casing": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:white_bolted_encased_cogwheel": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:white_bolted_encased_fluid_pipe": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:white_bolted_encased_large_cogwheel": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:white_bolted_encased_shaft": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:white_brace_grate": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
   "loconautics:white_buffer": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:white_crown_smokestack": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:white_crown_smokestack_segment": {
     "maxWaterDepth": 82,
     "implosionChance": 0.27459225
   },
@@ -23037,7 +25353,67 @@
     "maxWaterDepth": 82,
     "implosionChance": 0.27459225
   },
+  "loconautics:white_diamond_smokestack": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:white_diamond_smokestack_segment": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:white_double_headlight": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:white_frame_grate": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
   "loconautics:white_framed_boiler_body": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:white_framed_firebox": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:white_giesl_smokestack": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:white_giesl_smokestack_segment": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:white_grille_grate": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:white_kobel_smokestack": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:white_kobel_smokestack_segment": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:white_lattice_grate": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:white_medium_headlight": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:white_mesh_grate": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:white_net_grate": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:white_nozzle_socket": {
     "maxWaterDepth": 82,
     "implosionChance": 0.27459225
   },
@@ -23045,7 +25421,27 @@
     "maxWaterDepth": 82,
     "implosionChance": 0.27459225
   },
+  "loconautics:white_paneled_firebox": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:white_plain_grate": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
   "loconautics:white_plated_boiler_body": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:white_plated_firebox": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:white_raincap_smokestack": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:white_raincap_smokestack_segment": {
     "maxWaterDepth": 82,
     "implosionChance": 0.27459225
   },
@@ -23053,7 +25449,19 @@
     "maxWaterDepth": 82,
     "implosionChance": 0.27459225
   },
+  "loconautics:white_ribbed_firebox": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:white_scaffold_grate": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
   "loconautics:white_slatted_boiler_body": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:white_slatted_firebox": {
     "maxWaterDepth": 82,
     "implosionChance": 0.27459225
   },
@@ -23061,7 +25469,55 @@
     "maxWaterDepth": 82,
     "implosionChance": 0.27459225
   },
+  "loconautics:white_small_headlight": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
   "loconautics:yellow_analog_controller": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:yellow_balloon_smokestack": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:yellow_balloon_smokestack_segment": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:yellow_bellmouth_smokestack": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:yellow_bellmouth_smokestack_segment": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:yellow_big_headlight": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:yellow_bolted_casing": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:yellow_bolted_encased_cogwheel": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:yellow_bolted_encased_fluid_pipe": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:yellow_bolted_encased_large_cogwheel": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:yellow_bolted_encased_shaft": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:yellow_brace_grate": {
     "maxWaterDepth": 82,
     "implosionChance": 0.27459225
   },
@@ -23069,7 +25525,31 @@
     "maxWaterDepth": 82,
     "implosionChance": 0.27459225
   },
+  "loconautics:yellow_crown_smokestack": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:yellow_crown_smokestack_segment": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
   "loconautics:yellow_dashboard": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:yellow_diamond_smokestack": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:yellow_diamond_smokestack_segment": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:yellow_double_headlight": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:yellow_frame_grate": {
     "maxWaterDepth": 82,
     "implosionChance": 0.27459225
   },
@@ -23077,7 +25557,59 @@
     "maxWaterDepth": 82,
     "implosionChance": 0.27459225
   },
+  "loconautics:yellow_framed_firebox": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:yellow_giesl_smokestack": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:yellow_giesl_smokestack_segment": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:yellow_grille_grate": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:yellow_kobel_smokestack": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:yellow_kobel_smokestack_segment": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:yellow_lattice_grate": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:yellow_medium_headlight": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:yellow_mesh_grate": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:yellow_net_grate": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:yellow_nozzle_socket": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
   "loconautics:yellow_paneled_boiler_body": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:yellow_paneled_firebox": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:yellow_plain_grate": {
     "maxWaterDepth": 82,
     "implosionChance": 0.27459225
   },
@@ -23085,7 +25617,27 @@
     "maxWaterDepth": 82,
     "implosionChance": 0.27459225
   },
+  "loconautics:yellow_plated_firebox": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:yellow_raincap_smokestack": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:yellow_raincap_smokestack_segment": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
   "loconautics:yellow_ribbed_boiler_body": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:yellow_ribbed_firebox": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:yellow_scaffold_grate": {
     "maxWaterDepth": 82,
     "implosionChance": 0.27459225
   },
@@ -23093,7 +25645,15 @@
     "maxWaterDepth": 82,
     "implosionChance": 0.27459225
   },
+  "loconautics:yellow_slatted_firebox": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
   "loconautics:yellow_small_combustion_engine": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:yellow_small_headlight": {
     "maxWaterDepth": 82,
     "implosionChance": 0.27459225
   },
@@ -23101,7 +25661,15 @@
     "maxWaterDepth": 82,
     "implosionChance": 0.27459225
   },
+  "loconautics:zinc_framed_firebox": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
   "loconautics:zinc_paneled_boiler_body": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:zinc_paneled_firebox": {
     "maxWaterDepth": 82,
     "implosionChance": 0.27459225
   },
@@ -23109,11 +25677,23 @@
     "maxWaterDepth": 82,
     "implosionChance": 0.27459225
   },
+  "loconautics:zinc_plated_firebox": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
   "loconautics:zinc_ribbed_boiler_body": {
     "maxWaterDepth": 82,
     "implosionChance": 0.27459225
   },
+  "loconautics:zinc_ribbed_firebox": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
   "loconautics:zinc_slatted_boiler_body": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "loconautics:zinc_slatted_firebox": {
     "maxWaterDepth": 82,
     "implosionChance": 0.27459225
   },
