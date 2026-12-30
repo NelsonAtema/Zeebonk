@@ -16,6 +16,9 @@
 	# Default: 2
 	# Range: 1 ~ 16
 	maxBogeysPerCarriage = 2
+	#Keeps the chunks around every car of a coupled train loaded while a player is near one of them.
+	#Off saves server load, but a long train can unload while a player is still near one end.
+	keepCoupledTrainsLoaded = true
 
 	[train.gearing]
 		#Lets a redstone signal into a Bearing Axle shift it into an overdrive gear. Off, every axle stays in gear 0.
@@ -57,6 +60,7 @@
 	[train.relocation]
 		enabled = true
 		derailedOnly = false
+		creativeOnly = true
 
 [track]
 	# Default: 3
@@ -71,7 +75,7 @@
 		maxTiltDegrees = 55.0
 		#On, a strong enough upward push such as the Physics Staff lifts a Train off the rail. Off, nothing can lift it off.
 		derailOnExternalForce = true
-		#Off, a fast curve only lifts the wheels on the outside a little. On, curves are full physics and a car taken too fast tips off.
+		#Off, a car leans outward on its springs in a curve and its wheels stay on the rail. On, the wheels lift from the real overturning force and a car taken too fast tips off.
 		derailOnCurve = false
 		derailAtTrackEnd = true
 		# Default: 0.25
@@ -84,6 +88,20 @@
 		collisionDerailSpeed = 8.0
 		#Lets two Carriages coupled into the same Train derail each other when they hit.
 		coupledCollisionDerail = false
+		#Off, every car rides flat on its rail: no lean on the springs and no wheel lift, so it cannot roll off.
+		carTilt = true
+		#How many times its own weight an upward pull such as a rope must lift a Carriage with, for 5 ticks, before it leaves the rail.
+		# Default: 100.0
+		# Range: 1.0 ~ 1000.0
+		externalLiftRatio = 100.0
+		#The same limit while the Physics Staff drags a Carriage. At 0 the Physics Staff never lifts a Carriage off the rail.
+		# Default: 25.0
+		# Range: 0.0 ~ 1000.0
+		staffLiftRatio = 25.0
+		#A Carriage reaching a track end slower than this, in blocks per second, stops at the end like a Create Train. Faster, it runs off.
+		# Default: 2.0
+		# Range: 0.0 ~ 100.0
+		bufferStopSpeed = 2.0
 
 	[track.rerail]
 		autoRerailEnabled = true
@@ -92,8 +110,6 @@
 		autoRerailMaxSpeed = 0.5
 
 [boiler]
-	#Allowed Values: REALISTIC, ARCADE
-	boilerRealism = "REALISTIC"
 	# Default: 20.0
 	# Range: -100.0 ~ 1000.0
 	ambientTemperatureC = 20.0
@@ -103,12 +119,9 @@
 	# Default: 1800
 	# Range: 20 ~ 72000
 	warmupTicks = 1800
-	# Default: 83.0
-	# Range: 0.0 ~ 100000.0
-	suPerBodyBlock = 83.0
 	#Most body blocks a boiler may span along its length before it stops working.
 	#Longer boilers burn more fuel and draw more water.
-	# Default: 8
+	# Default: 12
 	# Range: 1 ~ 256
 	maxLength = 8
 	# Default: 8000
@@ -117,6 +130,54 @@
 	# Default: 8000
 	# Range: 1000 ~ 1000000
 	injectorTankCapacity = 8000
+	#Extra warmup ticks for each size level above 3.
+	# Default: 333
+	# Range: 0 ~ 72000
+	warmupPerSizeLevelTicks = 333
+	#Stress units a boiler gives for each level at full pressure.
+	# Default: 16384.0
+	# Range: 0.0 ~ 1000000.0
+	suPerLevel = 16384.0
+	#Share of full burn a lit boiler keeps when its master signal is 15.
+	# Default: 0.05
+	# Range: 0.0 ~ 1.0
+	bankedBurnFraction = 0.05
+	#Multiplies how fast a lit boiler burns fuel. Water use and pressure are not changed.
+	# Default: 1.0
+	# Range: 0.05 ~ 20.0
+	burnRateScale = 1.0
+	#Highest level a boiler can reach. The level is the lowest of its size and its fire.
+	# Default: 12
+	# Range: 1 ~ 64
+	maxLevel = 12
+	#Most smokestack blocks in a column before it caps and before smoke stops climbing higher.
+	# Default: 6
+	# Range: 1 ~ 64
+	smokestackMaxHeight = 6
+	#Levels each firebox adds to the fire limit with poor fuel like wood.
+	# Default: 2
+	# Range: 1 ~ 16
+	fireLevelsPoor = 2
+	#Levels each firebox adds to the fire limit with normal fuel like coal.
+	# Default: 3
+	# Range: 1 ~ 16
+	fireLevelsNormal = 3
+	#Levels each firebox adds to the fire limit with premium fuel like coal blocks.
+	# Default: 4
+	# Range: 1 ~ 16
+	fireLevelsPremium = 4
+	#Extra pull and extra pool draw a boiler bogey gets for each wheel pair after the first.
+	# Default: 0.25
+	# Range: 0.0 ~ 2.0
+	wheelPairBonus = 0.25
+	#Fuel that burns this many ticks or less counts as poor, unless a fuel tag says otherwise.
+	# Default: 400
+	# Range: 1 ~ 1000000
+	poorFuelBurnLimit = 400
+	#Fuel that burns longer than this many ticks counts as premium, unless a fuel tag says otherwise.
+	# Default: 3200
+	# Range: 1 ~ 1000000
+	premiumFuelBurnLimit = 3200
 
 	[boiler.pressure]
 		# Default: 0.0015
@@ -133,21 +194,6 @@
 		# Default: 600
 		# Range: 20 ~ 72000
 		crownSheetTicks = 600
-		# Default: 3.0
-		# Range: 0.0 ~ 100.0
-		failureExplosionBase = 3.0
-		# Default: 9.0
-		# Range: 0.0 ~ 100.0
-		failureExplosionMax = 9.0
-
-	[boiler.crash]
-		explodeOnCrash = true
-		# Default: 4.0
-		# Range: 0.0 ~ 1000.0
-		crashImpactThreshold = 4.0
-		# Default: 4.0
-		# Range: 0.0 ~ 100.0
-		explosionPower = 4.0
 
 	[blocks.bearing_axle]
 		#Stress multiplier for a Bearing Axle pushing against the rest of its train.
@@ -169,6 +215,12 @@
 	[blocks.turntable_bearing]
 		#Stress the Turntable Bearing costs per RPM of plate speed.
 		#A turntable driven above its input speed is billed for the speed it turns at, not the speed it is fed.
+		# Default: 4.0
+		# Range: 0.0 ~ 100.0
+		suImpact = 4.0
+
+	[blocks.industrial_pump]
+		#Stress the Industrial Pump costs per RPM, the same as a Mechanical Pump by default.
 		# Default: 4.0
 		# Range: 0.0 ~ 100.0
 		suImpact = 4.0
@@ -201,12 +253,13 @@
 		subLevelPushUpward = 0.3
 
 	[compat.computercraft]
-		#Lets a computer drive any train, signal, point or turntable by id.
+		#Lets a computer drive any signal, point or turntable by id, and any train whose password it knows.
 		#Off keeps control to computers inside the train.
 		remoteControl = true
-
-	[compat.createbigcannons]
-		globalKnockbackEnabled = false
+		#The hardest a computer can speed up or slow down a train, in blocks per second squared.
+		# Default: 12.0
+		# Range: 0.0 ~ 1000.0
+		maxAcceleration = 12.0
 
 		[compat.createbigcannons.derailment]
 			derailEnabled = true
@@ -217,6 +270,7 @@
 [debug]
 	force = false
 	forceLines = false
+	schedule = true
 
 [patch]
 	enableRollerPatch = true

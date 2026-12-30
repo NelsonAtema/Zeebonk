@@ -21673,6 +21673,10 @@
     "maxWaterDepth": 45,
     "implosionChance": 0.3497237
   },
+  "islandstructures:adventurer_hammock": {
+    "maxWaterDepth": 106,
+    "implosionChance": 0.05
+  },
   "islandstructures:adventurer_trunk": {
     "maxWaterDepth": 103,
     "implosionChance": 0.05
@@ -21681,17 +21685,37 @@
     "maxWaterDepth": 29,
     "implosionChance": 0.4806853
   },
+  "islandstructures:cook_hammock": {
+    "maxWaterDepth": 106,
+    "implosionChance": 0.05
+  },
   "islandstructures:cook_trunk": {
     "maxWaterDepth": 103,
+    "implosionChance": 0.05
+  },
+  "islandstructures:delivery_crate": {
+    "maxWaterDepth": 98,
+    "implosionChance": 0.05
+  },
+  "islandstructures:engineer_hammock": {
+    "maxWaterDepth": 106,
     "implosionChance": 0.05
   },
   "islandstructures:engineer_trunk": {
     "maxWaterDepth": 163,
     "implosionChance": 0.05
   },
+  "islandstructures:medic_hammock": {
+    "maxWaterDepth": 106,
+    "implosionChance": 0.05
+  },
   "islandstructures:medic_trunk": {
     "maxWaterDepth": 115,
     "implosionChance": 0.05
+  },
+  "islandstructures:menu_board": {
+    "maxWaterDepth": 32,
+    "implosionChance": 0.4806853
   },
   "islandstructures:soil_analyzer": {
     "maxWaterDepth": 37,

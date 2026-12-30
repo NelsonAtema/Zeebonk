@@ -1,0 +1,248 @@
+{
+  "_how": [
+    "What each quest gives. The first item is the big one on the reward screen, the others follow in this order.",
+    "items: item id and amount (1 to 1000). coins: gold, silver and copper; any quest can have them, with or without items.",
+    "one_of: instead of an item, a list of items, { \"one_of\": [ item, item ] }. Each player gets one of them, picked at random when the reward is given.",
+    "color: may be added to an item that can be dyed (leather armor, chalk), as \"#RRGGBB\". Chalk has its colors in config/chalk-server.toml; without one it is white.",
+    "start: handed over when the quest begins. extra: on a reward screen of its own, just before the last one. Only the quests that have them here can have them.",
+    "steps: handed over when that step of the quest begins, once per player (Sprocket's Little Factory). A step left out gives its default, an empty list gives nothing.",
+    "After a change: /islandquest rewards reload, or restart. What already waits for a player's Claim stays as it was.",
+    "A mistake never costs a reward: that quest then gives what the mod gives by default, and the log says what is wrong (look for [Z-239]).",
+    "A quest left out gives its default too. Delete this file to get all the defaults back. What the quest givers say about a reward does not change by itself."
+  ],
+  "dish_dried_kelp": {
+    "items": [
+      { "id": "supplementaries:bubble_blower", "amount": 1 },
+      { "id": "supplementaries:confetti_popper", "amount": 3 }
+    ]
+  },
+  "dish_fish_delivery": {
+    "items": [
+      { "id": "farmersdelight:iron_knife", "amount": 1 },
+      { "id": "farmersdelight:cutting_board", "amount": 1 }
+    ]
+  },
+  "dish_sliced_fish": {
+    "items": [
+      { "id": "farmersdelight:skillet", "amount": 1 },
+      { "id": "minecraft:campfire", "amount": 1 }
+    ]
+  },
+  "dish_cooked_rabbit": {
+    "items": [
+      { "id": "farmersdelight:stove", "amount": 1 }
+    ]
+  },
+  "dish_apple_cider": {
+    "start": [
+      { "id": "minecraft:glass_bottle", "amount": 1 }
+    ],
+    "items": [
+      { "id": "farmersdelight:cooking_pot", "amount": 1 },
+      { "id": "farmersdelight:stove", "amount": 1 }
+    ]
+  },
+  "dish_coconut_crusted_cod": {
+    "start": [
+      { "id": "minecraft:bowl", "amount": 1 }
+    ],
+    "items": [
+      { "id": "holyhell:candelabra", "amount": 1 },
+      { "id": "supplementaries:goblet", "amount": 2 }
+    ]
+  },
+  "dish_strawberry_tea": {
+    "start": [
+      { "id": "minecraft:bucket", "amount": 1 },
+      { "id": "minecraft:glass_bottle", "amount": 1 }
+    ],
+    "items": [
+      { "id": "legendarysurvivaloverhaul:canteen", "amount": 1 },
+      { "id": "bakery:small_cooking_pot", "amount": 1 }
+    ]
+  },
+  "dish_strawberry_jam": {
+    "start": [
+      { "id": "bakery:jar", "amount": 4 }
+    ],
+    "items": [
+      { "id": "farmersdelight:diamond_knife", "amount": 1 },
+      { "id": "candlelight:cooking_hat", "amount": 1 },
+      { "id": "candlelight:chefs_jacket", "amount": 1 },
+      { "id": "candlelight:chefs_pants", "amount": 1 },
+      { "id": "candlelight:chefs_boots", "amount": 1 }
+    ]
+  },
+  "wreck_vines": {
+    "start": [
+      { "id": "minecraft:shears", "amount": 1 }
+    ],
+    "items": [
+      { "id": "farmersdelight:rope", "amount": 16 }
+    ]
+  },
+  "fishing": {
+    "items": [
+      { "id": "legendarysurvivaloverhaul:plaster", "amount": 1 },
+      { "one_of": [
+        { "id": "chalk:chalk", "amount": 1 },
+        { "id": "chalk:chalk", "amount": 1, "color": "#BDBFBE" },
+        { "id": "chalk:chalk", "amount": 1, "color": "#818285" },
+        { "id": "chalk:chalk", "amount": 1, "color": "#2C2D2E" },
+        { "id": "chalk:chalk", "amount": 1, "color": "#BF7B43" },
+        { "id": "chalk:chalk", "amount": 1, "color": "#F55A49" },
+        { "id": "chalk:chalk", "amount": 1, "color": "#FF9A3D" },
+        { "id": "chalk:chalk", "amount": 1, "color": "#FFDB4A" },
+        { "id": "chalk:chalk", "amount": 1, "color": "#AAF048" },
+        { "id": "chalk:chalk", "amount": 1, "color": "#78C73C" },
+        { "id": "chalk:chalk", "amount": 1, "color": "#37DCD2" },
+        { "id": "chalk:chalk", "amount": 1, "color": "#95E3FD" },
+        { "id": "chalk:chalk", "amount": 1, "color": "#5583F8" },
+        { "id": "chalk:chalk", "amount": 1, "color": "#C061FF" },
+        { "id": "chalk:chalk", "amount": 1, "color": "#F85EC4" },
+        { "id": "chalk:chalk", "amount": 1, "color": "#FF87A9" }
+      ] }
+    ]
+  },
+  "gear_pack": {
+    "items": [
+      { "id": "legendarysurvivaloverhaul:thermometer", "amount": 1 },
+      { "id": "legendarysurvivaloverhaul:plaster", "amount": 4 },
+      { "id": "legendarysurvivaloverhaul:healing_herbs", "amount": 2 }
+    ]
+  },
+  "shipwright": {
+    "start": [
+      { "id": "minecraft:spyglass", "amount": 1 }
+    ],
+    "items": [
+      { "id": "minecraft:spyglass", "amount": 1 }
+    ]
+  },
+  "wishing_well": {
+    "coins": { "gold": 1, "silver": 4, "copper": 12 }
+  },
+  "first_boss": {
+    "coins": { "gold": 3, "silver": 8, "copper": 16 }
+  },
+  "dockworks": {
+    "start": [
+      { "id": "islandstructures:manual_basic", "amount": 1 }
+    ],
+    "extra": [
+      { "id": "createaerophysicsgantry:physics_gantry_carriage", "amount": 2 },
+      { "id": "create:wrench", "amount": 1 },
+      { "id": "minecraft:packed_ice", "amount": 2 }
+    ],
+    "items": [
+      { "id": "create:goggles", "amount": 1 }
+    ]
+  },
+  "workshop": {
+    "start": [
+      { "id": "islandstructures:manual_factory", "amount": 1 }
+    ],
+    "steps": {
+      "sheets": [
+        { "id": "create:mechanical_press", "amount": 1 },
+        { "id": "create:depot", "amount": 1 },
+        { "id": "create:water_wheel", "amount": 1 },
+        { "id": "minecraft:water_bucket", "amount": 1 },
+        { "id": "create:shaft", "amount": 16 },
+        { "id": "create:gearbox", "amount": 1 },
+        { "id": "minecraft:iron_ingot", "amount": 4 }
+      ],
+      "alloy": [
+        { "id": "create:mechanical_mixer", "amount": 1 },
+        { "id": "create:basin", "amount": 1 },
+        { "id": "create:vertical_gearbox", "amount": 1 },
+        { "id": "create:large_cogwheel", "amount": 3 },
+        { "id": "create:cogwheel", "amount": 2 },
+        { "id": "create:shaft", "amount": 4 },
+        { "id": "minecraft:andesite", "amount": 4 },
+        { "id": "minecraft:iron_nugget", "amount": 4 }
+      ],
+      "saw": [
+        { "id": "create:mechanical_saw", "amount": 1 },
+        { "id": "create:encased_chain_drive", "amount": 4 },
+        { "id": "create:shaft", "amount": 4 },
+        { "id": "minecraft:oak_log", "amount": 4 }
+      ],
+      "belt": [
+        { "id": "create:belt_connector", "amount": 2 },
+        { "id": "create:shaft", "amount": 4 }
+      ],
+      "funnel": [
+        { "id": "create:andesite_funnel", "amount": 2 },
+        { "id": "minecraft:chest", "amount": 1 },
+        { "id": "create:andesite_casing", "amount": 1 }
+      ]
+    },
+    "items": [
+      { "id": "islandstructures:manual_advanced", "amount": 1 }
+    ]
+  },
+  "delivery_wool": {
+    "items": [
+      { "id": "create:mechanical_saw", "amount": 2 },
+      { "id": "create:deployer", "amount": 1 }
+    ]
+  },
+  "delivery_tree_farm": {
+    "items": [
+      { "id": "create:mechanical_drill", "amount": 4 },
+      { "id": "create:deployer", "amount": 2 }
+    ]
+  },
+  "delivery_cobble_iron": {
+    "items": [
+      { "id": "create:mechanical_mixer", "amount": 1 },
+      { "id": "create:mechanical_press", "amount": 1 },
+      { "id": "create:basin", "amount": 2 }
+    ]
+  },
+  "delivery_andesite_casing": {
+    "items": [
+      { "id": "create:blaze_burner", "amount": 1 },
+      { "id": "create:mechanical_mixer", "amount": 1 }
+    ]
+  },
+  "delivery_brass": {
+    "items": [
+      { "id": "create:mechanical_crafter", "amount": 12 },
+      { "id": "create:electron_tube", "amount": 3 }
+    ]
+  },
+  "delivery_crushing_wheel": {
+    "items": [
+      { "id": "create:crushing_wheel", "amount": 2 },
+      { "id": "create:gearbox", "amount": 1 }
+    ]
+  },
+  "delivery_powdered_obsidian": {
+    "items": [
+      { "id": "create:deployer", "amount": 3 },
+      { "id": "minecraft:gold_ingot", "amount": 16 }
+    ]
+  },
+  "delivery_speed_controller": {
+    "items": [
+      { "id": "create:packager", "amount": 2 },
+      { "id": "create:item_vault", "amount": 2 }
+    ]
+  },
+  "delivery_packages": {
+    "items": [
+      { "id": "create:factory_gauge", "amount": 8 },
+      { "id": "create:stock_link", "amount": 2 },
+      { "id": "create:packager", "amount": 2 }
+    ]
+  },
+  "delivery_gauge_factory": {
+    "items": [
+      { "id": "create_mobile_packages:portable_stock_ticker", "amount": 1 },
+      { "id": "create_mobile_packages:bee_port", "amount": 1 },
+      { "id": "create_mobile_packages:robo_bee", "amount": 2 }
+    ]
+  }
+}

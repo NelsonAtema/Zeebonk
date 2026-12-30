@@ -710,7 +710,7 @@ hash = "04bb6d8a49b34188b987742c980ffa641574f98c363e735059c54fa7d085ec3e"
 
 [[files]]
 file = "config/fabric/indigo-renderer.properties"
-hash = "72c4c24b704e317c14f01e35fbea080a01f222f5a0f09e5492012258a6ef4579"
+hash = "e362b8fa4b65a573a1f7726a2cb0cc5e67b528c362c4bfb0a7a708df98bc510e"
 
 [[files]]
 file = "config/fancytabsections-client.toml"
@@ -854,7 +854,7 @@ hash = "6b4c60cd7bda07b8b151d9f2293454024b7a9ba719069a888d33769c09b2e372"
 
 [[files]]
 file = "config/handson_delight.properties"
-hash = "04a43cefaf6860d80f68b677d8fa0d82d0e8be20a45d69a3e3f4c61bcfb91999"
+hash = "caa91e6ed03e4db9e19650c847fada57992c815f2139281bf944f6b7adacf478"
 
 [[files]]
 file = "config/handson_fishing-client.toml"
@@ -866,11 +866,11 @@ hash = "92daac065918204963de90da66096ea2a75cc79916b52883f19cb9f110a9c72f"
 
 [[files]]
 file = "config/handson_letsdo-book.properties"
-hash = "44744ee6ea22a7175c2bd52ce6f019994ef45337bc87e436526f1b8ca02d250c"
+hash = "46f01da473f4f59c74e35f8ea18775950bb8eeaaad45509c77fcf776d4227cef"
 
 [[files]]
 file = "config/handson_letsdo.properties"
-hash = "da52c3da20bfadb8b7bf10dca80bd33fc23249e08e28d19def7d9f93049149d4"
+hash = "2ccc1008e25790b91b756c205da9a450dd8dc771653be2bdefa0ad66b99cd802"
 
 [[files]]
 file = "config/herbalbrews-common.toml"
@@ -1017,6 +1017,10 @@ file = "config/islandlivestock.json"
 hash = "79cc709bc63a60ef769fce0436f7fa09ac7ff19a00ee3fd8833c0ddeb24ebc33"
 
 [[files]]
+file = "config/islandrewards.json"
+hash = "8a294967521d440c2c9fbc3450768ca331856e6424f3abe2d47335fa12e9a53b"
+
+[[files]]
 file = "config/islandstructures-client.json"
 hash = "c5e71455c756118de7e6466c3d9daf295ed15f1f7f25fccfb2ad441bb2f1915a"
 
@@ -1086,7 +1090,7 @@ hash = "cdc059267f7847022d091bc2df3623ceb7aae0a368464dc1a15d3727eb7a59f9"
 
 [[files]]
 file = "config/jei/client/ingredient-list-type-sort-order.ini"
-hash = "182c4d386b50097dbae9424ca46cc6fffbd256d2bbfb13fdc3996c08ede54e97"
+hash = "41a8b1592cc58d0fa7785c1bf792a7cecfbd9a0851a63a09a833cf68eb84bf48"
 
 [[files]]
 file = "config/jei/client/jei-client.ini"
@@ -1182,7 +1186,7 @@ hash = "9f77824cf3d515bf98261ec62a98b28be54513b3339109886b63c38ea7a44a32"
 
 [[files]]
 file = "config/loconautics-server.toml"
-hash = "c7dd6b6f3e52f8dde6522499421dad52d3487c3d240d512e5c30c1d781a83a29"
+hash = "dbfefbb7b6b1197d0187183eb27bb16c38f278ad85473f3bedd098f472fa7326"
 
 [[files]]
 file = "config/mezz_config/client/default/settings.ini"
@@ -1650,7 +1654,7 @@ hash = "226681316073734a0fb4c2b4772f1b89d0640a9fecc87c5daa6e3c5aa4ae1338"
 
 [[files]]
 file = "config/submarine_hull.json"
-hash = "46612f2c45a00b33031e94b373cdc2dc02eeaa79af5cef056b7a4e4e2df1d981"
+hash = "812e3f235bbe476d779ad7446b539cec4999e24ad9a3d4e8affb6f98d0287247"
 
 [[files]]
 file = "config/supplementaries-client.toml"
@@ -2386,7 +2390,7 @@ metafile = true
 
 [[files]]
 file = "mods/islandstructures-1.0.0.jar"
-hash = "58b5d1900613edeba338eb0c93fa09817d353d8b395d3a13057170bdb82ae204"
+hash = "baae7afe79f4a4065f8869b2b8f89f7136f4dd3be61eac23cfc8ade5e6d8eb2a"
 
 [[files]]
 file = "mods/item-descriptions.pw.toml"
